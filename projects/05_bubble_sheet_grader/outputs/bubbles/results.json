@@ -1,0 +1,71 @@
+{
+ "train": 42679,
+ "val": 10652,
+ "methods": {
+  "fill-ratio (fixed 0.45)": {
+   "accuracy": 0.8696958317686819,
+   "per_type": {
+    "empty": 1.0,
+    "filled": 0.9988950276243094,
+    "pen rest": 1.0,
+    "check": 0.015647226173541962,
+    "cross": 0.05689900426742532,
+    "straight scribble": 0.9871977240398293,
+    "random scribble": 0.968705547652916
+   },
+   "auc": 0.9836272704545659
+  },
+  "fill-ratio (tuned 0.08)": {
+   "accuracy": 0.9398235073225686,
+   "per_type": {
+    "empty": 0.9836681058757274,
+    "filled": 1.0,
+    "pen rest": 0.9886201991465149,
+    "check": 0.7453769559032717,
+    "cross": 0.4779516358463727,
+    "straight scribble": 1.0,
+    "random scribble": 1.0
+   },
+   "auc": 0.9836272704545659
+  },
+  "features + GBM": {
+   "accuracy": 0.9872324446113406,
+   "per_type": {
+    "empty": 0.9983104937112821,
+    "filled": 1.0,
+    "pen rest": 0.9701280227596017,
+    "check": 0.9672830725462305,
+    "cross": 0.8819345661450925,
+    "straight scribble": 1.0,
+    "random scribble": 1.0
+   },
+   "auc": 0.9990837973077736
+  },
+  "CNN": {
+   "accuracy": 0.99342846413819,
+   "per_type": {
+    "empty": 1.0,
+    "filled": 1.0,
+    "pen rest": 1.0,
+    "check": 0.972972972972973,
+    "cross": 0.9274537695590327,
+    "straight scribble": 1.0,
+    "random scribble": 1.0
+   },
+   "auc": 0.9997038269657301
+  }
+ },
+ "fixed_rule_with_review_flag": {
+  "flagged_share": 0.039898610589560644,
+  "accuracy_on_unflagged": 0.9054463674586878,
+  "flagged_share_per_type": {
+   "empty": 0.0007508916838746011,
+   "filled": 0.0011049723756906078,
+   "pen rest": 0.0,
+   "check": 0.3812233285917496,
+   "cross": 0.17069701280227595,
+   "straight scribble": 0.012802275960170697,
+   "random scribble": 0.031294452347083924
+  }
+ }
+}

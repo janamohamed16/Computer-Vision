@@ -1,9 +1,71 @@
 # 05 · Automated Bubble-Sheet Exam Grader
 
 Grades photographed multiple-choice sheets and produces per-student scores
-and item analysis.
+and item analysis (`grader.py`). Its core decision, *is this bubble
+marked?*, is tested on **10,652 real scanned bubbles** (`bubbles.py`); the
+full-sheet pipeline is tested on generated sheets further down.
 
-## Pipeline
+## Results: the mark decision on real scans (`bubbles.py`)
+
+**Data.** UConn VoterCenter "Voting Bubbles with Marginal Marks" (Zenodo,
+2026): 40x50 crops of oval bubbles from real Connecticut ballots, printed and
+scanned again (laser printer + Fujitsu document scanner). Empty and filled
+bubbles are real voter marks; checks, crosses, scribbles and pen rests (a dot
+where the pen rested) were drawn onto blank bubbles before printing. Labels
+follow election rules: check, cross and scribbles count as marked, a pen rest
+does not. Train 42,679 crops, test the separate validation set of 10,652.
+(A labelled set of real exam sheets exists, but its download page blocks
+automated access, so ballots stand in for exams: same oval bubbles, same
+scanning.)
+
+Real scanned ballot bubbles: trained on 42,679 crops, tested on the separate 10,652.
+
+| decider | accuracy | AUC | empty | filled | pen rest | check | cross | straight scribble | random scribble |
+|---|---|---|---|---|---|---|---|---|---|
+| fill-ratio (fixed 0.45) | 87.0% | 0.984 | 100.0% | 99.9% | 100.0% | 1.6% | 5.7% | 98.7% | 96.9% |
+| fill-ratio (tuned 0.08) | 94.0% | 0.984 | 98.4% | 100.0% | 98.9% | 74.5% | 47.8% | 100.0% | 100.0% |
+| features + GBM | 98.7% | 0.999 | 99.8% | 100.0% | 97.0% | 96.7% | 88.2% | 100.0% | 100.0% |
+| CNN | 99.3% | 1.000 | 100.0% | 100.0% | 100.0% | 97.3% | 92.7% | 100.0% | 100.0% |
+
+grader.py's review flag (fill ratio between 0.15 and 0.45) sends 4.0% of bubbles to a human; on the rest the fixed rule is 90.5% right. Flagged share per type: empty 0%, filled 0%, pen rest 0%, check 38%, cross 17%, straight scribble 1%, random scribble 3%.
+
+| Test crops per mark type (rows: empty, filled, pen rest, check, cross, straight, random scribble) | Fill ratio per mark type |
+|---|---|
+| <img src="outputs/bubbles/examples_by_type.png" width="400"> | <img src="outputs/bubbles/fill_ratio_by_type.png" width="440"> |
+
+The first 16 CNN errors (all checks; faint crosses make up the rest):
+
+<img src="outputs/bubbles/cnn_errors.png" width="820">
+
+**Findings**
+
+* **The fill-ratio rule is right where students follow the instructions**:
+  empty, filled, pen-rest and scribbled bubbles are 97 to 100% correct
+  with the shipped threshold (0.45), on a real scanner, with no training.
+* **It fails on checks and crosses** (2% and 6%): a thin stroke darkens
+  only 5 to 25% of the interior. Lowering the threshold to 0.08 (tuned on
+  the training crops) catches 75% of checks but starts to misread empty
+  bubbles and pen rests. A single darkness number cannot separate "a thin
+  deliberate stroke" from "a dot or smudge".
+* **The review flag does its job**: 38% of checks and 17% of crosses land
+  between 0.15 and 0.45 and go to a human, against 0% of empty or filled
+  bubbles. Only 4% of all bubbles need a look.
+* **Learned deciders close the gap**: 10 hand features + gradient boosting
+  98.7%, a small CNN (about 60k weights, 5 min on a CPU) 99.3%. Remaining
+  errors are faint checks and crosses on grey scans, which a human would also squint
+  at. The CNN is saved as `outputs/bubbles/bubble_cnn.pt` (fp16); swapping it
+  in for `fill_ratio` in `grader.py` is the natural next step if your
+  students do not fill bubbles completely.
+
+```bash
+pip install -r requirements.txt
+python get_data.py                       # 686 MB from Zenodo, keeps the scanned (post-print) crops
+python bubbles.py -o outputs/bubbles     # about 8 min on 2 CPU cores
+```
+
+## Full sheets (`grader.py`, generated sheets)
+
+### Pipeline
 1. `template.py` renders a printable A4 sheet (4 solid corner markers,
    N questions x K choices, 1-4 columns) and saves its layout as JSON.
 2. `grader.py`: find the **4 corner markers** (solid squares) → **homography**
@@ -18,14 +80,14 @@ and item analysis.
 6. **Item analysis**: facility (share correct), discrimination
    (upper 27 % minus lower 27 %), counts per choice → `item_analysis.csv`.
 
-## Run
+### Run
 ```bash
 python template.py --questions 30 --choices 5 -o sheet.png      # print at 100 %
 python grader.py scans/ --key key.txt --layout sheet.json -o outputs/
 python demo.py                                                  # 12 simulated students
 ```
 
-## Results (synthetic data)
+### Results (synthetic data)
 
 12 sheets photographed at an angle with uneven light: every unflagged
 answer read correctly (358/358); the double mark and the erasure were flagged.
@@ -55,7 +117,7 @@ bubble reading accuracy on unflagged questions: 358/358
 
 Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt), [`scores.csv`](outputs/scores.csv), [`item_analysis.csv`](outputs/item_analysis.csv), [`blank_sheet.png`](outputs/blank_sheet.png). Re-running `python demo.py` regenerates all of them.
 
-## Your data
+### Your data
 Print the template, have 10-20 volunteers fill it (pen and pencil, some
 deliberate double marks and erasures), photograph with different phones.
 Report reading accuracy, how many flags were raised and how many were real
