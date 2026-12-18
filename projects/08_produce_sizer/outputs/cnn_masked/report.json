@@ -1,0 +1,82 @@
+{
+  "n": 852,
+  "accuracy": 0.9507042253521126,
+  "balanced_accuracy": 0.9487451361867705,
+  "macro_f1": 0.9478416656105182,
+  "per_class": {
+    "Large": {
+      "precision": 0.994535519125683,
+      "recall": 0.9285714285714286,
+      "f1": 0.9604221635883905,
+      "support": 196
+    },
+    "Medium": {
+      "precision": 0.8677248677248677,
+      "recall": 0.9371428571428572,
+      "f1": 0.9010989010989011,
+      "support": 175
+    },
+    "Small": {
+      "precision": 0.9391304347826087,
+      "recall": 0.9642857142857143,
+      "f1": 0.9515418502202643,
+      "support": 224
+    },
+    "Spoiled": {
+      "precision": 0.992,
+      "recall": 0.9649805447470817,
+      "f1": 0.9783037475345168,
+      "support": 257
+    }
+  },
+  "confusion_matrix": [
+    [
+      182,
+      14,
+      0,
+      0
+    ],
+    [
+      0,
+      164,
+      11,
+      0
+    ],
+    [
+      0,
+      6,
+      216,
+      2
+    ],
+    [
+      1,
+      5,
+      3,
+      248
+    ]
+  ],
+  "class_names": [
+    "Large",
+    "Medium",
+    "Small",
+    "Spoiled"
+  ],
+  "arch": "resnet18",
+  "img_size": 112,
+  "head_epochs": 40,
+  "fine_tune_epochs": 4,
+  "unfreeze_blocks": 2,
+  "balance": "none",
+  "split_sizes": {
+    "train": 4352,
+    "val": 806,
+    "test": 852
+  },
+  "train_minutes": 4.7,
+  "head_minutes": 0.5,
+  "frozen_backbone_test": {
+    "accuracy": 0.9084507042253521,
+    "balanced_accuracy": 0.9052633655602319,
+    "macro_f1": 0.9035310559017662
+  }
+}
