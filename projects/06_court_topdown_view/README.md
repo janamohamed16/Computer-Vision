@@ -22,9 +22,27 @@ python court.py frame.jpg --sport basketball --points "412,530;700,610" -o outpu
 python court.py frame.jpg --corners "x,y;x,y;x,y;x,y"     # manual corners if detection fails
 ```
 
-## Synthetic results
+## Results (synthetic data)
+
 Broadcast-style views with players and a crowd: corner error ≤ 3.4 px,
 projected player positions within 0.04 m (basketball) and 0.16 m (futsal).
+
+| Basketball: fitted court lines | Basketball: top-down view |
+|---|---|
+| <img src="outputs/basketball_fit.jpg" width="420"> | <img src="outputs/basketball_topdown.jpg" width="420"> |
+
+| Futsal: fitted court lines | Futsal: players on the tactical diagram |
+|---|---|
+| <img src="outputs/futsal_fit.jpg" width="420"> | <img src="outputs/futsal_diagram.png" width="420"> |
+
+Console output of `python demo.py`:
+
+```text
+basketball: max corner error 0.9px, player position error mean 0.02 m / max 0.03 m
+futsal: max corner error 3.4px, player position error mean 0.14 m / max 0.16 m
+```
+
+Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt). Re-running `python demo.py` regenerates all of them.
 
 ## Your data
 Photograph the campus court from the stands or a fixed camera, ideally with

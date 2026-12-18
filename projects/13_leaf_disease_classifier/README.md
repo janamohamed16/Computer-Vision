@@ -26,8 +26,39 @@ python demo.py          # synthetic leaves, small CNN, ~1 min on CPU
 Data layout: one folder per class (`data/healthy/*.jpg`, `data/early_blight/*.jpg`, ...),
 or `train/` and `val/` sub-folders.
 
-## Synthetic results (pipeline check only)
+## Results (synthetic data: a pipeline check, not a benchmark)
+
 5 synthetic classes: kNN 0.85, small CNN 1.00 (delta +0.15).
+
+| kNN confusion matrix | CNN confusion matrix |
+|---|---|
+| <img src="outputs/compare/knn/confusion_matrix.png" width="420"> | <img src="outputs/compare/cnn/confusion_matrix.png" width="420"> |
+
+| CNN training curves |
+|---|
+| <img src="outputs/compare/cnn/history.png" width="420"> |
+
+Console output of `python demo.py`:
+
+```text
+classes: ['early_blight', 'healthy', 'late_blight', 'leaf_mold', 'powdery_mildew'] | train 160 | val 40
+val accuracy 1.000 | balanced 1.000 | macro-F1 1.000
+| model | accuracy | balanced acc. | macro-F1 |
+|---|---|---|---|
+| kNN (colour + LBP + GLCM) | 0.850 | 0.850 | 0.848 |
+| CNN (smallcnn, trained from scratch) | 1.000 | 1.000 | 1.000 |
+**Accuracy delta (CNN - kNN): +0.150** on 40 validation images.
+Per-class recall:
+| class | kNN | CNN |
+|---|---|---|
+| early_blight | 0.88 | 1.00 |
+| healthy | 0.75 | 1.00 |
+| late_blight | 0.62 | 1.00 |
+| leaf_mold | 1.00 | 1.00 |
+| powdery_mildew | 1.00 | 1.00 |
+```
+
+Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt), [`compare/comparison.md`](outputs/compare/comparison.md), [`compare/cnn/model.pt`](outputs/compare/cnn/model.pt), [`compare/knn/knn.joblib`](outputs/compare/knn/knn.joblib). Re-running `python demo.py` regenerates all of them.
 
 ## Your data
 PlantVillage (Kaggle) tomato subset for training; add 50-100 self-captured
@@ -37,6 +68,6 @@ that gap (and what fine-tuning on a few local images does) is the
 interesting result. Report accuracy, macro-F1 and the confusion matrix.
 
 ### Hugging Face Space
-Create a Gradio Space, upload `app.py`, the `cvcommon/` folder, `model.pt`
+Create a Gradio Space, upload `app.py`, the `cvcommon/` folder (inside this project), `model.pt`
 and a `requirements.txt` with `torch torchvision opencv-python-headless gradio`;
 set `MODEL_PATH=model.pt`.

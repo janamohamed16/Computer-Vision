@@ -1,0 +1,99 @@
+{
+  "default_threshold": {
+    "n": 123,
+    "accuracy": 0.8617886178861789,
+    "balanced_accuracy": 0.8482142857142857,
+    "macro_f1": 0.8542349250609969,
+    "per_class": {
+      "normal": {
+        "precision": 0.7976190476190477,
+        "recall": 1.0,
+        "f1": 0.8874172185430463,
+        "support": 67
+      },
+      "abnormal": {
+        "precision": 1.0,
+        "recall": 0.6964285714285714,
+        "f1": 0.8210526315789474,
+        "support": 56
+      }
+    },
+    "confusion_matrix": [
+      [
+        67,
+        0
+      ],
+      [
+        17,
+        39
+      ]
+    ],
+    "class_names": [
+      "normal",
+      "abnormal"
+    ],
+    "sensitivity": 0.6964285714285714,
+    "specificity": 1.0,
+    "roc_auc": 0.9088486140724946
+  },
+  "threshold_for_sensitivity_0.95": {
+    "threshold": 0.13437004387378693,
+    "n": 123,
+    "accuracy": 0.6747967479674797,
+    "balanced_accuracy": 0.6985607675906184,
+    "macro_f1": 0.6607832322118037,
+    "per_class": {
+      "normal": {
+        "precision": 0.9354838709677419,
+        "recall": 0.43283582089552236,
+        "f1": 0.5918367346938775,
+        "support": 67
+      },
+      "abnormal": {
+        "precision": 0.5869565217391305,
+        "recall": 0.9642857142857143,
+        "f1": 0.7297297297297297,
+        "support": 56
+      }
+    },
+    "confusion_matrix": [
+      [
+        29,
+        38
+      ],
+      [
+        2,
+        54
+      ]
+    ],
+    "class_names": [
+      "normal",
+      "abnormal"
+    ],
+    "sensitivity": 0.9642857142857143,
+    "specificity": 0.43283582089552236,
+    "roc_auc": 0.9088486140724946
+  },
+  "by_grade": {
+    "grade_0": {
+      "n": 67,
+      "specificity (correctly normal)": 1.0
+    },
+    "grade_1": {
+      "n": 17,
+      "recall (flagged abnormal)": 0.0
+    },
+    "grade_2": {
+      "n": 20,
+      "recall (flagged abnormal)": 1.0
+    },
+    "grade_3": {
+      "n": 10,
+      "recall (flagged abnormal)": 1.0
+    },
+    "grade_4": {
+      "n": 9,
+      "recall (flagged abnormal)": 1.0
+    }
+  }
+}

@@ -4,7 +4,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # repo root, for cvcommon
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # this folder, for cvcommon/
 
 import cv2
 import numpy as np

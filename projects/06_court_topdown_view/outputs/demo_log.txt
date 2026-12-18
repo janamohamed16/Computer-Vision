@@ -1,0 +1,2 @@
+basketball: max corner error 0.9px, player position error mean 0.02 m / max 0.03 m
+futsal: max corner error 3.4px, player position error mean 0.14 m / max 0.16 m

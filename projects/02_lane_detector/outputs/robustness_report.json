@@ -1,0 +1,20 @@
+[
+  {
+    "source": "/home/user/computer-vision/projects/02_lane_detector/outputs/synthetic_day.mp4",
+    "frames": 90,
+    "both_lanes_rate": 1.0,
+    "departure_frames": 60,
+    "mean_abs_offset_m": 0.5245262778726678,
+    "offset_std_m": 0.5788517565426248,
+    "mean_offset_error_m": 0.11968666327509203
+  },
+  {
+    "source": "/home/user/computer-vision/projects/02_lane_detector/outputs/synthetic_night.mp4",
+    "frames": 90,
+    "both_lanes_rate": 0.9888888888888889,
+    "departure_frames": 59,
+    "mean_abs_offset_m": 0.5257521193391965,
+    "offset_std_m": 0.5809177959194036,
+    "mean_offset_error_m": 0.12156554145591668
+  }
+]

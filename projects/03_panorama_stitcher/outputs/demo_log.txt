@@ -1,0 +1,2 @@
+feather: 1969x508, detected order [0, 2, 1, 3], true order [0, 2, 1, 3] (or reversed)
+multiband: 1969x508, detected order [0, 2, 1, 3], true order [0, 2, 1, 3] (or reversed)

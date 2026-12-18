@@ -6,7 +6,7 @@ For real results download a PlantVillage subset and run compare.py with
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # repo root, for cvcommon
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # this folder, for cvcommon/
 import shutil
 
 import compare

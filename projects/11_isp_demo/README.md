@@ -25,11 +25,35 @@ Real camera RAWs (DNG, CR2, NEF, ARW) load through `rawpy` (`pip install rawpy`)
 Stretch goal: upload the phone's own JPEG of the same shot in the app (or
 `--reference`) for a side-by-side comparison.
 
-## Synthetic results
+## Results (synthetic data)
+
 Sunset scene: 30.7 dB (bilinear), 34.0 dB (edge-aware), 33.2 dB (VNG);
 skipping white balance drops it to 13 dB. The colour chart's fine-line area
 shows demosaicing moiré clearly (5.9 dB bilinear vs 9.1 dB VNG).
 
+| Stage 0: raw Bayer | Stage 2: demosaiced |
+|---|---|
+| <img src="outputs/sunset_scene_stage0.png" width="420"> | <img src="outputs/sunset_scene_stage2.png" width="420"> |
+
+| Stage 4: final | Colour chart, final |
+|---|---|
+| <img src="outputs/sunset_scene_stage4.png" width="420"> | <img src="outputs/colour_chart_stage4.png" width="420"> |
+
+Console output of `python demo.py`:
+
+```text
+colour_chart  bilinear PSNR patches+sweep 22.01 dB, fine-line moire area 5.93 dB
+colour_chart  ea       PSNR patches+sweep 22.16 dB, fine-line moire area 5.80 dB
+colour_chart  vng      PSNR patches+sweep 23.82 dB, fine-line moire area 9.10 dB
+colour_chart  without white balance:  10.82 dB
+sunset_scene  bilinear PSNR vs ground truth: 30.70 dB
+sunset_scene  ea       PSNR vs ground truth: 33.97 dB
+sunset_scene  vng      PSNR vs ground truth: 33.23 dB
+sunset_scene  without white balance:  13.04 dB
+```
+
+Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt). Re-running `python demo.py` regenerates all of them.
+
 ## Deploy
-Push the folder plus `cvcommon/` to a free Streamlit Community Cloud or
+Push this folder to a free Streamlit Community Cloud or
 Hugging Face Space (Streamlit SDK) with `requirements.txt`.

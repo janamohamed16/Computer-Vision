@@ -1,0 +1,3 @@
+card 0: corner error 0.9px, text IoU before 0.29 -> after 0.83
+card 1: corner error 0.7px, text IoU before 0.25 -> after 0.84
+card 2: corner error 0.8px, text IoU before 0.29 -> after 0.82

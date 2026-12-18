@@ -1,0 +1,1 @@
+135 marker poses, translation error mean 6.0 mm, max 16.4 mm (camera ~1.1 m away)

@@ -1,0 +1,2 @@
+day: both lanes 100% of frames, mean offset error 0.12 m, departure frames 60
+night: both lanes 99% of frames, mean offset error 0.12 m, departure frames 59

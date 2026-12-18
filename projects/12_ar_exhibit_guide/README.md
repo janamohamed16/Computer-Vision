@@ -23,9 +23,22 @@ python demo.py
 ```
 `content.json`: `{"0": {"title": "Main Library", "body": ["Opened 1996", "..."], "color": [180, 90, 20]}}`
 
-## Synthetic results
+## Results (synthetic data)
+
 45-frame camera sweep past 3 markers on a brick wall about 1.1 m away:
 mean translation error 6 mm (max 16 mm).
+
+| AR overlay on a marker |
+|---|
+| <img src="outputs/ar_frame.jpg" width="420"> |
+
+Console output of `python demo.py`:
+
+```text
+135 marker poses, translation error mean 6.0 mm, max 16.4 mm (camera ~1.1 m away)
+```
+
+Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt), [`ar_demo.mp4`](outputs/ar_demo.mp4). Re-running `python demo.py` regenerates all of them.
 
 ## Your data
 Print markers (measure the printed black square), place them next to exhibits

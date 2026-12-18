@@ -26,9 +26,25 @@ python coins.py photo.jpg --marker-mm 40 -o outputs/annotated.jpg --json outputs
 Print `printable/marker_0.png` at 100 % so that the black square measures exactly what you pass
 as `--marker-mm` (measure it after printing).
 
-## Synthetic results
+## Results (synthetic data)
+
 12 coins, 4 denominations: scale 7.99 px/mm (true 8.00), all coins
 classified correctly, total 5.55 EGP exact.
+
+| Input | Detected and valued coins |
+|---|---|
+| <img src="outputs/sample_coins.jpg" width="420"> | <img src="outputs/sample_coins_annotated.jpg" width="420"> |
+
+Console output of `python demo.py`:
+
+```text
+scale 7.99 px/mm (true 8.00)
+detected 12 coins, total 5.55 EGP (truth: 12 coins, 5.55 EGP)
+detected: {'1 EGP': 3, '50 pt': 3, '25 pt': 3, '10 pt': 3}
+truth:    {'1 EGP': 3, '50 pt': 3, '25 pt': 3, '10 pt': 3}
+```
+
+Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt). Re-running `python demo.py` regenerates all of them.
 
 ## Your data
 Photograph coins on a plain, contrasting background from straight above

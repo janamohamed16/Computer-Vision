@@ -7,8 +7,9 @@ FAST = dict(arch="smallcnn", epochs=1, img_size=64, batch_size=16, pretrained=Fa
             log=lambda s: None)
 
 
-def test_cvcommon_models_and_metrics():
-    from cvcommon import dl
+def test_cvcommon_models_and_metrics(load):
+    with load("13_leaf_disease_classifier"):
+        from cvcommon import dl
     m = dl.build_model("resnet18", 3, pretrained=False, freeze_backbone=True, in_chans=1)
     assert m(torch.zeros(2, 1, 64, 64)).shape == (2, 3)
     assert all(not p.requires_grad for n, p in m.named_parameters() if not n.startswith("fc"))

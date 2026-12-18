@@ -1,0 +1,8 @@
+numpy>=1.26
+opencv-contrib-python>=4.8   # opencv-contrib-python-headless on servers
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+pillow>=10.0
+joblib>=1.3
+pytesseract>=0.3.10   # optional: OCR (needs the tesseract binary)

@@ -21,10 +21,28 @@ python stitch.py photos/ -o pano.jpg --blend multiband
 python stitch.py a.jpg b.jpg c.jpg --features orb --blend feather
 ```
 
-## Synthetic results
+## Results (synthetic data)
+
 4 views with small camera rotations and different exposures, given in a
 shuffled order: the order is recovered correctly and the panorama has no
 visible seams with multi-band blending.
+
+| Input 1 of 4 | Input 2 of 4 |
+|---|---|
+| <img src="outputs/input_0.jpg" width="420"> | <img src="outputs/input_1.jpg" width="420"> |
+
+| Multi-band panorama | Feather-blended panorama |
+|---|---|
+| <img src="outputs/panorama_multiband.jpg" width="420"> | <img src="outputs/panorama_feather.jpg" width="420"> |
+
+Console output of `python demo.py`:
+
+```text
+feather: 1969x508, detected order [0, 2, 1, 3], true order [0, 2, 1, 3] (or reversed)
+multiband: 1969x508, detected order [0, 2, 1, 3], true order [0, 2, 1, 3] (or reversed)
+```
+
+Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt). Re-running `python demo.py` regenerates all of them.
 
 ## Your data
 Shoot 4-8 photos of a landmark or the MSA campus, rotating the phone about

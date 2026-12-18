@@ -1,0 +1,71 @@
+{
+  "n": 13,
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "macro_f1": 1.0,
+  "per_class": {
+    "bus": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2
+    },
+    "car": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    },
+    "motorcycle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 3
+    },
+    "truck": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2
+    }
+  },
+  "confusion_matrix": [
+    [
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2
+    ]
+  ],
+  "class_names": [
+    "bus",
+    "car",
+    "motorcycle",
+    "truck"
+  ],
+  "arch": "smallcnn",
+  "pretrained": false,
+  "frozen_backbone": false,
+  "epochs": 15,
+  "fine_tune_epochs": 0,
+  "img_size": 64,
+  "balance": "none"
+}

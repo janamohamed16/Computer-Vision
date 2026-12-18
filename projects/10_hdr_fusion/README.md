@@ -23,12 +23,36 @@ python hdr.py a.jpg b.jpg c.jpg --times 1/1000 1/250 1/60 --deghost
 python demo.py
 ```
 
-## Synthetic results
+## Results (synthetic data)
+
 Synthetic desert scene (sun, sunlit sand and a dark doorway, about 14
 stops), 5 exposures with a person walking through one of them: radiance
 error 0.07 stops; blown-out pixels 14.8 % in the middle exposure vs 0.6 %
 after HDR + Durand, with no crushed shadows; the ghost disappears with
 `--deghost`.
+
+| Longest exposure | Shortest exposure |
+|---|---|
+| <img src="outputs/bracket_0_t0.5000.jpg" width="420"> | <img src="outputs/bracket_4_t0.0020.jpg" width="420"> |
+
+| HDR + Reinhard (ghost visible) | HDR + Durand, de-ghosted |
+|---|---|
+| <img src="outputs/hdr_reinhard.jpg" width="420"> | <img src="outputs/hdr_durand_deghosted.jpg" width="420"> |
+
+| Mertens exposure fusion |
+|---|
+| <img src="outputs/exposure_fusion_mertens.jpg" width="420"> |
+
+Console output of `python demo.py`:
+
+```text
+radiance error (log2 stops): whole image 0.069, ghost region 0.015 -> deghosted 0.012
+middle exposure :  14.8% blown out,   3.3% crushed
+HDR + Reinhard  :   0.5% blown out,   7.7% crushed
+HDR + Durand    :   0.6% blown out,   0.0% crushed
+```
+
+Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt), [`radiance.hdr`](outputs/radiance.hdr). Re-running `python demo.py` regenerates all of them.
 
 ## Your data
 Use a tripod or the phone's bracketing / pro mode (fixed ISO and white

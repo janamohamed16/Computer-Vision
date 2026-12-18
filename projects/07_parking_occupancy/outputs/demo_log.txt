@@ -1,0 +1,2 @@
+edge: per-bay-frame accuracy 97.4%  mean occupancy 43% (truth 43%)
+mog2: per-bay-frame accuracy 97.4%  mean occupancy 43% (truth 43%)

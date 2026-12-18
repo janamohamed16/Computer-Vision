@@ -1,0 +1,7 @@
+found 5 items (truth 5)
+   62.5 x  58.2 mm  red (ripe)
+   55.1 x  52.5 mm  light red / pink
+   48.0 x  45.9 mm  green (unripe)
+   39.5 x  21.4 mm  red (ripe)
+   37.5 x  20.4 mm  red (ripe)
+truth: [(62, 58), (55, 52), (48, 46), (40, 22), (38, 21)]

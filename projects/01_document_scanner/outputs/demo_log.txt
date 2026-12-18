@@ -1,0 +1,4 @@
+sample 0: method=contour  max corner error=0.9px
+sample 1: method=contour  max corner error=0.9px
+sample 2: method=contour  max corner error=1.0px
+PDF (image-only) -> outputs/scans.pdf

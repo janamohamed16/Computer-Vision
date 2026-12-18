@@ -26,9 +26,29 @@ python scanner.py id.jpg --aspect 0.63 --color     # ID-1 card, keep colour
 the size is estimated from the quad, which is only approximate under strong
 perspective.
 
-## Synthetic results
+## Results (synthetic data)
+
 3 perspective photos with lighting gradient and noise: corner error ≤ 1 px
 (see `demo.py`, `tests/test_tier1.py`).
+
+| Input photo | Detected corners |
+|---|---|
+| <img src="outputs/sample_0_photo.jpg" width="420"> | <img src="outputs/sample_0_corners.jpg" width="420"> |
+
+| Rectified scan |
+|---|
+| <img src="outputs/sample_0_scan.png" width="420"> |
+
+Console output of `python demo.py`:
+
+```text
+sample 0: method=contour  max corner error=0.9px
+sample 1: method=contour  max corner error=0.9px
+sample 2: method=contour  max corner error=1.0px
+PDF (image-only) -> outputs/scans.pdf
+```
+
+Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt), [`scans.pdf`](outputs/scans.pdf). Re-running `python demo.py` regenerates all of them.
 
 ## Your data
 Capture 30-50 photos of pages / cards at varied angles, backgrounds and

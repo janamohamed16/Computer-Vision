@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "motorcycle": 3,
+    "car": 6,
+    "bus": 2,
+    "truck": 2
+  },
+  "by_direction": {
+    "B->A": {
+      "motorcycle": 2,
+      "bus": 2,
+      "car": 3
+    },
+    "A->B": {
+      "car": 3,
+      "motorcycle": 1,
+      "truck": 2
+    }
+  },
+  "speeds_kmh": {
+    "motorcycle": [
+      48.6,
+      25.4,
+      45.1
+    ],
+    "car": [
+      49.2,
+      49.5,
+      33.1,
+      44.2,
+      42.2,
+      39.7
+    ],
+    "bus": [
+      39.3,
+      51.1
+    ],
+    "truck": [
+      43.9,
+      28.2
+    ]
+  },
+  "tracks": 13
+}

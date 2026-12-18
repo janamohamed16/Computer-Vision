@@ -1,0 +1,4 @@
+scale 7.99 px/mm (true 8.00)
+detected 12 coins, total 5.55 EGP (truth: 12 coins, 5.55 EGP)
+detected: {'1 EGP': 3, '50 pt': 3, '25 pt': 3, '10 pt': 3}
+truth:    {'1 EGP': 3, '50 pt': 3, '25 pt': 3, '10 pt': 3}

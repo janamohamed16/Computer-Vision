@@ -1,0 +1,9 @@
+{
+  "questions": 30,
+  "choices": 5,
+  "columns": 2,
+  "bubble_r": 17,
+  "pitch_x": 52,
+  "pitch_y": 56,
+  "top": 330
+}

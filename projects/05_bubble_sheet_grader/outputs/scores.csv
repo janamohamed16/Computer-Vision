@@ -1,0 +1,13 @@
+student,score,total,flagged_questions,q1,q2,q3,q4,q5,q6,q7,q8,q9,q10,q11,q12,q13,q14,q15,q16,q17,q18,q19,q20,q21,q22,q23,q24,q25,q26,q27,q28,q29,q30
+student_00,13,30,,A,D,C,B,B,C,B,A,D,B,D,D,C,B,B,D,B,blank,B,E,C,E,B,A,A,A,B,B,D,D
+student_01,24,30,,B,D,C,A,B,A,A,A,A,E,D,E,C,D,E,D,D,C,C,A,B,E,D,blank,B,E,A,A,D,B
+student_02,27,30,,E,C,C,B,B,A,A,A,A,E,D,E,C,D,E,D,D,C,C,E,blank,E,D,A,B,E,A,A,D,D
+student_03,15,30,,E,D,C,B,D,A,C,A,B,C,D,C,E,A,E,E,D,D,C,E,B,B,D,blank,C,E,C,E,C,C
+student_04,22,30,,E,D,C,A,B,A,A,A,A,C,D,E,C,E,blank,D,D,D,C,C,B,E,D,E,B,E,C,D,D,D
+student_05,25,30,4,E,B,C,multiple,B,A,A,A,A,E,D,E,C,A,E,blank,D,D,C,E,B,E,D,A,B,E,C,A,D,D
+student_06,25,30,,E,D,C,C,B,A,A,A,D,E,D,E,C,D,D,D,D,C,C,E,B,E,D,blank,B,E,C,A,D,B
+student_07,21,30,,D,E,C,B,B,A,A,A,A,blank,D,A,E,D,C,E,D,C,C,E,D,E,D,A,B,A,C,A,D,D
+student_08,26,30,8,E,D,A,B,B,A,D,A,A,E,D,E,C,C,E,D,D,blank,C,E,B,E,D,A,B,E,C,A,D,D
+student_09,26,30,,E,A,C,blank,B,A,A,A,A,E,D,E,C,D,E,D,D,C,C,E,B,E,D,A,B,A,C,A,B,D
+student_10,22,30,,E,D,C,B,C,A,A,A,A,B,D,E,blank,D,B,D,D,B,C,E,B,E,D,A,B,E,E,E,D,E
+student_11,27,30,,E,D,C,B,B,A,A,A,A,E,D,E,C,blank,E,D,D,C,C,E,E,E,D,A,B,E,C,E,D,D

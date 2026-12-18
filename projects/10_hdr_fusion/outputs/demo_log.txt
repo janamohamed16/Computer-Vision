@@ -1,0 +1,4 @@
+radiance error (log2 stops): whole image 0.069, ghost region 0.015 -> deghosted 0.012
+middle exposure :  14.8% blown out,   3.3% crushed
+HDR + Reinhard  :   0.5% blown out,   7.7% crushed
+HDR + Durand    :   0.6% blown out,   0.0% crushed

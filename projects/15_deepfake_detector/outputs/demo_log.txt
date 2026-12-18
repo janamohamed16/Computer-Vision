@@ -1,0 +1,11 @@
+classes: ['fake', 'real'] | train 240 | val 60
+val accuracy 1.000 | balanced 1.000 | macro-F1 1.000
+real_0.mp4: real (0/10 frames, mean p_fake 0.29)
+real_1.mp4: real (0/10 frames, mean p_fake 0.28)
+real_2.mp4: fake (7/10 frames, mean p_fake 0.54)
+real_3.mp4: fake (9/10 frames, mean p_fake 0.61)
+fake_0.mp4: fake (10/10 frames, mean p_fake 0.77)
+fake_1.mp4: fake (10/10 frames, mean p_fake 0.78)
+fake_2.mp4: fake (10/10 frames, mean p_fake 0.78)
+fake_3.mp4: fake (10/10 frames, mean p_fake 0.76)
+video-level accuracy: 0.75  (Grad-CAM / occlusion maps in outputs/explain)

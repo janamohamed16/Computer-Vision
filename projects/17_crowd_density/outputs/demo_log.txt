@@ -1,0 +1,5 @@
+count error on 6 test images (true counts [135, 312, 157, 280, 213, 77]):
+  texture regression   MAE    5.0   RMSE    5.3
+  LoG blobs            MAE   30.0   RMSE   36.4
+single image: true 320, estimated 264, peak 3.8/m2 -> CAUTION
+clip: count 39 -> 306 (true 39 -> 393); surge starts at 15.0 s, first rate alarm at 17.2 s

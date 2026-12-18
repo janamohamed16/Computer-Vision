@@ -26,9 +26,23 @@ The JSON report gives, per clip, the share of frames with both lanes found,
 departure frames and the offset statistics: that is the day/night robustness
 table for the write-up.
 
-## Synthetic results
+## Results (synthetic data)
+
 Day: both lanes in 100 % of frames, mean offset error 0.12 m.
 Night (dark, noisy, headlights): 99 %, 0.12 m.
+
+| Day | Night, with departure warning |
+|---|---|
+| <img src="outputs/day_frame.jpg" width="420"> | <img src="outputs/night_frame.jpg" width="420"> |
+
+Console output of `python demo.py`:
+
+```text
+day: both lanes 100% of frames, mean offset error 0.12 m, departure frames 60
+night: both lanes 99% of frames, mean offset error 0.12 m, departure frames 59
+```
+
+Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt), [`synthetic_day_lanes.mp4`](outputs/synthetic_day_lanes.mp4), [`synthetic_night_lanes.mp4`](outputs/synthetic_night_lanes.mp4), [`robustness_report.json`](outputs/robustness_report.json). Re-running `python demo.py` regenerates all of them.
 
 ## Your data
 Mount a phone on the dashboard (centred), record day and night clips on the

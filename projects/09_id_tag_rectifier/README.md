@@ -25,10 +25,29 @@ python demo.py
 ```
 Every stage is saved (`_input`, `_white_balance`, `_flattened`, `_clahe`, `_binary`).
 
-## Synthetic results
+## Results (synthetic data)
+
 3 cards with a hard diagonal shadow, warm/blue colour casts and sun glare:
 corner error < 1 px; text-mask IoU 0.25-0.29 with Otsu on the raw
 rectified card → 0.82-0.84 after correction.
+
+| Input photo | Rectified card |
+|---|---|
+| <img src="outputs/card_0_photo.jpg" width="420"> | <img src="outputs/card_0_input.png" width="420"> |
+
+| After shadow and colour correction | Binarised text |
+|---|---|
+| <img src="outputs/card_0_clahe.png" width="420"> | <img src="outputs/card_0_binary.png" width="420"> |
+
+Console output of `python demo.py`:
+
+```text
+card 0: corner error 0.9px, text IoU before 0.29 -> after 0.83
+card 1: corner error 0.7px, text IoU before 0.25 -> after 0.84
+card 2: corner error 0.8px, text IoU before 0.29 -> after 0.82
+```
+
+Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt). Re-running `python demo.py` regenerates all of them.
 
 ## Your data
 Photograph ID-style cards and luggage tags outdoors at midday, half in

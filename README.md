@@ -50,6 +50,7 @@ python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\
 pip install -r requirements.txt
 pytest -q                                              # all projects, ~30 s
 cd projects/03_panorama_stitcher && python demo.py     # any project: results in ./outputs/
+# or just one project: cd projects/NN_name && pip install -r requirements.txt && python demo.py
 ```
 
 Tier 1-2 projects only need NumPy + OpenCV. Tier 3 needs PyTorch (CPU is
@@ -58,25 +59,24 @@ fine for the demos; use a GPU or Colab/Kaggle for real training).
 ## Repository layout
 
 ```
-cvcommon/            shared helpers (no project logic)
-  geometry.py        corner ordering, quad detection, Hough-line quads, rectification
-  docquad.py         document/card quad finder (projects 01, 09)
-  calib.py           chessboard calibration, ArUco helpers, plane homographies
-  io.py              image/video IO, labels
-  dl.py              transfer learning: models, training loop, imbalance handling,
-                     metrics, confusion matrix, Grad-CAM, occlusion maps
-projects/NN_name/    one folder per project: pipeline module(s), synthetic.py, demo.py, README.md
+projects/NN_name/    one self-contained folder per project:
+  *.py               pipeline module(s), synthetic.py (data generator), demo.py
+  cvcommon/          local copy of the helpers this project uses
+  requirements.txt   just what this project needs
+  outputs/           committed results of `python demo.py` (images, metrics)
+  README.md          method, results and how to run it on real data
 tests/               pytest suite (synthetic data, CPU)
 ```
 
-Each script adds the repository root to `sys.path`, so `cvcommon` works
-without installing anything. If you split a project into its own repo, copy
-`cvcommon/` alongside it.
+Every project folder runs on its own: copy it anywhere, `pip install -r
+requirements.txt`, then `python demo.py`. Nothing is imported from outside the
+folder.
 
 ## Data
 
-No datasets are committed. Generated demo data and outputs go to
-`projects/*/outputs/` (git-ignored). Public datasets referenced by the briefs:
+No datasets are committed. Each project's demo results are committed in
+`projects/*/outputs/` and shown in its README; re-running `python demo.py`
+regenerates them. Public datasets referenced by the briefs:
 PlantVillage (13), AHCD / Hijja (14), FaceForensics++ (15, requires an access
 request; read its terms), ShanghaiTech (17), APTOS 2019 or Chest X-ray
 Pneumonia (18), all on Kaggle or their official pages. Project 16 and 7 work

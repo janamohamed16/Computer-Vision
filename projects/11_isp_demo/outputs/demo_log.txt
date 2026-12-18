@@ -1,0 +1,8 @@
+colour_chart  bilinear PSNR patches+sweep 22.01 dB, fine-line moire area 5.93 dB
+colour_chart  ea       PSNR patches+sweep 22.16 dB, fine-line moire area 5.80 dB
+colour_chart  vng      PSNR patches+sweep 23.82 dB, fine-line moire area 9.10 dB
+colour_chart  without white balance:  10.82 dB
+sunset_scene  bilinear PSNR vs ground truth: 30.70 dB
+sunset_scene  ea       PSNR vs ground truth: 33.97 dB
+sunset_scene  vng      PSNR vs ground truth: 33.23 dB
+sunset_scene  without white balance:  13.04 dB

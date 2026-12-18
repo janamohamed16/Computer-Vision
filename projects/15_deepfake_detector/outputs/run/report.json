@@ -1,0 +1,44 @@
+{
+  "n": 60,
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "macro_f1": 1.0,
+  "per_class": {
+    "fake": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 30
+    },
+    "real": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 30
+    }
+  },
+  "confusion_matrix": [
+    [
+      30,
+      0
+    ],
+    [
+      0,
+      30
+    ]
+  ],
+  "class_names": [
+    "fake",
+    "real"
+  ],
+  "sensitivity": 1.0,
+  "specificity": 1.0,
+  "roc_auc": 1.0,
+  "arch": "smallcnn",
+  "pretrained": false,
+  "frozen_backbone": false,
+  "epochs": 15,
+  "fine_tune_epochs": 0,
+  "img_size": 96,
+  "balance": "loss"
+}
