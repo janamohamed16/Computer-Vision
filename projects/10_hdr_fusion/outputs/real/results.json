@@ -1,0 +1,56 @@
+{
+ "scenes": 60,
+ "hard_scenes": 31,
+ "summary": {
+  "best single": {
+   "mef_ssim_mean": 0.9392987598281264,
+   "mef_ssim_median": 0.9567166121536039,
+   "wins": 33,
+   "clipped_high_pct": 4.340776912854469,
+   "clipped_low_pct": 0.1173760413955709,
+   "seconds": 0.0,
+   "hard_mef_ssim_mean": 0.922373499098911,
+   "hard_clipped_pct": 7.917327147764766
+  },
+  "mertens": {
+   "mef_ssim_mean": 0.9433124353576275,
+   "mef_ssim_median": 0.9494328277549987,
+   "wins": 27,
+   "clipped_high_pct": 0.675787727286105,
+   "clipped_low_pct": 1.222121008525358,
+   "seconds": 0.11888797283172607,
+   "hard_mef_ssim_mean": 0.942516339380686,
+   "hard_clipped_pct": 2.9383240882456954
+  },
+  "merge+reinhard": {
+   "mef_ssim_mean": 0.8611270388290192,
+   "mef_ssim_median": 0.8794229156736502,
+   "wins": 0,
+   "clipped_high_pct": 0.7515843554057372,
+   "clipped_low_pct": 0.21273063638676568,
+   "seconds": 0.3409463365872701,
+   "hard_mef_ssim_mean": 0.8348698645990773,
+   "hard_clipped_pct": 1.3782990700677353
+  },
+  "merge+durand": {
+   "mef_ssim_mean": 0.7903325028995177,
+   "mef_ssim_median": 0.8126494232750183,
+   "wins": 0,
+   "clipped_high_pct": 0.8187504610497186,
+   "clipped_low_pct": 0.002546040515653775,
+   "seconds": 7.339162846406301,
+   "hard_mef_ssim_mean": 0.76040770194193,
+   "hard_clipped_pct": 0.8867318092240697
+  },
+  "merge+durand, aligned + deghost": {
+   "mef_ssim_mean": 0.7642583023615114,
+   "mef_ssim_median": 0.7959357295333269,
+   "wins": 0,
+   "clipped_high_pct": 0.8247607018423116,
+   "clipped_low_pct": 0.002498465316144874,
+   "seconds": 8.093946210543315,
+   "hard_mef_ssim_mean": 0.7241167914658686,
+   "hard_clipped_pct": 0.9104782592464316
+  }
+ }
+}

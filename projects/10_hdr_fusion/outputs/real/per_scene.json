@@ -1,0 +1,1922 @@
+[
+ {
+  "scene": "0",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9777939113467902,
+   "mertens": 0.9699255055670105,
+   "merge+reinhard": 0.9340801186077707,
+   "merge+durand": 0.8746841310908614,
+   "merge+durand, aligned + deghost": 0.8747216387589741
+  },
+  "clipped_high": {
+   "best single": 0.06437592592592592,
+   "mertens": 9.259259259259259e-07,
+   "merge+reinhard": 0.012381481481481481,
+   "merge+durand": 0.006223148148148148,
+   "merge+durand, aligned + deghost": 0.006237962962962963
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 2.777777777777778e-06,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.1648552417755127,
+   "merge+reinhard": 0.3217282295227051,
+   "merge+durand": 6.073186159133911,
+   "merge+durand, aligned + deghost": 6.769352197647095
+  }
+ },
+ {
+  "scene": "1",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9597514248912206,
+   "mertens": 0.9569545414734362,
+   "merge+reinhard": 0.8242660475314191,
+   "merge+durand": 0.7829298120812787,
+   "merge+durand, aligned + deghost": 0.7766472389365024
+  },
+  "clipped_high": {
+   "best single": 0.022565449852507375,
+   "mertens": 0.0007070427728613569,
+   "merge+reinhard": 0.00029406342182890856,
+   "merge+durand": 0.0006388274336283186,
+   "merge+durand, aligned + deghost": 0.0006388274336283186
+  },
+  "clipped_low": {
+   "best single": 0.0002452064896755162,
+   "mertens": 0.008345317109144542,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11951708793640137,
+   "merge+reinhard": 0.3359665870666504,
+   "merge+durand": 6.157544136047363,
+   "merge+durand, aligned + deghost": 7.108519792556763
+  }
+ },
+ {
+  "scene": "2",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9860530206516412,
+   "mertens": 0.9663825346807396,
+   "merge+reinhard": 0.8503180225543855,
+   "merge+durand": 0.8070141389597635,
+   "merge+durand, aligned + deghost": 0.7974124248526032
+  },
+  "clipped_high": {
+   "best single": 0.026815081120943954,
+   "mertens": 0.0005715339233038348,
+   "merge+reinhard": 0.005310656342182891,
+   "merge+durand": 0.013272492625368731,
+   "merge+durand, aligned + deghost": 0.013231010324483776
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.00034292035398230086,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11764240264892578,
+   "merge+reinhard": 0.3231821060180664,
+   "merge+durand": 6.047065496444702,
+   "merge+durand, aligned + deghost": 6.917199373245239
+  }
+ },
+ {
+  "scene": "3",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9721668991002119,
+   "mertens": 0.9655377235348578,
+   "merge+reinhard": 0.8991223964151933,
+   "merge+durand": 0.8948535525713881,
+   "merge+durand, aligned + deghost": 0.8885820448289745
+  },
+  "clipped_high": {
+   "best single": 0.010340154867256637,
+   "mertens": 0.0024446902654867257,
+   "merge+reinhard": 0.0032817109144542772,
+   "merge+durand": 0.006152286135693215,
+   "merge+durand, aligned + deghost": 0.005953171091445428
+  },
+  "clipped_low": {
+   "best single": 9.218289085545723e-07,
+   "mertens": 0.011397492625368731,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10253286361694336,
+   "merge+reinhard": 0.3309619426727295,
+   "merge+durand": 6.394351959228516,
+   "merge+durand, aligned + deghost": 7.103068590164185
+  }
+ },
+ {
+  "scene": "4",
+  "frames": 6,
+  "best_single_frame": 0,
+  "mef_ssim": {
+   "best single": 0.9563848557747419,
+   "mertens": 0.9126818079185876,
+   "merge+reinhard": 0.9086216542661016,
+   "merge+durand": 0.924451331957342,
+   "merge+durand, aligned + deghost": 0.8117766412409857
+  },
+  "clipped_high": {
+   "best single": 0.010326887661141804,
+   "mertens": 0.0006887661141804788,
+   "merge+reinhard": 0.0013425414364640884,
+   "merge+durand": 0.008050644567219153,
+   "merge+durand, aligned + deghost": 0.004786372007366482
+  },
+  "clipped_low": {
+   "best single": 0.0026860036832412524,
+   "mertens": 0.0036049723756906077,
+   "merge+reinhard": 0.001505524861878453,
+   "merge+durand": 0.0013950276243093922,
+   "merge+durand, aligned + deghost": 0.0013784530386740331
+  },
+  "seconds": {
+   "mertens": 0.10114526748657227,
+   "merge+reinhard": 0.393779993057251,
+   "merge+durand": 6.44283127784729,
+   "merge+durand, aligned + deghost": 7.123351097106934
+  }
+ },
+ {
+  "scene": "5",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9575729891547915,
+   "mertens": 0.9292531626925301,
+   "merge+reinhard": 0.8748189706920134,
+   "merge+durand": 0.8822746090421121,
+   "merge+durand, aligned + deghost": 0.8223164460502315
+  },
+  "clipped_high": {
+   "best single": 0.017099447513812156,
+   "mertens": 0.0008416206261510129,
+   "merge+reinhard": 0.005198895027624309,
+   "merge+durand": 0.020818600368324124,
+   "merge+durand, aligned + deghost": 0.0205414364640884
+  },
+  "clipped_low": {
+   "best single": 0.00013259668508287293,
+   "mertens": 0.0036104972375690606,
+   "merge+reinhard": 1.841620626151013e-06,
+   "merge+durand": 3.683241252302026e-06,
+   "merge+durand, aligned + deghost": 4.604051565377532e-06
+  },
+  "seconds": {
+   "mertens": 0.10953450202941895,
+   "merge+reinhard": 0.3945472240447998,
+   "merge+durand": 6.349870204925537,
+   "merge+durand, aligned + deghost": 6.9495909214019775
+  }
+ },
+ {
+  "scene": "6",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9632661131080588,
+   "mertens": 0.92969273978429,
+   "merge+reinhard": 0.9247106210340577,
+   "merge+durand": 0.8824888322908555,
+   "merge+durand, aligned + deghost": 0.8836070030598024
+  },
+  "clipped_high": {
+   "best single": 0.008213888888888889,
+   "mertens": 0.0005675925925925926,
+   "merge+reinhard": 0.0018851851851851853,
+   "merge+durand": 0.010201851851851853,
+   "merge+durand, aligned + deghost": 0.010174074074074073
+  },
+  "clipped_low": {
+   "best single": 0.00016481481481481482,
+   "mertens": 0.0016583333333333333,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.12238907814025879,
+   "merge+reinhard": 0.40282249450683594,
+   "merge+durand": 6.175873041152954,
+   "merge+durand, aligned + deghost": 6.998083591461182
+  }
+ },
+ {
+  "scene": "7",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9269185095598432,
+   "mertens": 0.9635413230130149,
+   "merge+reinhard": 0.8281262780826487,
+   "merge+durand": 0.8142940389635136,
+   "merge+durand, aligned + deghost": 0.7948073211876145
+  },
+  "clipped_high": {
+   "best single": 0.0029559748427672957,
+   "mertens": 0.0,
+   "merge+reinhard": 0.0037772844987051424,
+   "merge+durand": 0.005348686644469108,
+   "merge+durand, aligned + deghost": 0.005340362560118387
+  },
+  "clipped_low": {
+   "best single": 9.24898261191269e-07,
+   "mertens": 0.007352016278209397,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11691093444824219,
+   "merge+reinhard": 0.3886711597442627,
+   "merge+durand": 6.361396789550781,
+   "merge+durand, aligned + deghost": 7.0729875564575195
+  }
+ },
+ {
+  "scene": "8",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9075682621121324,
+   "mertens": 0.9050312175215267,
+   "merge+reinhard": 0.8894060807917868,
+   "merge+durand": 0.7647066711809443,
+   "merge+durand, aligned + deghost": 0.7408136619288278
+  },
+  "clipped_high": {
+   "best single": 0.008647676991150443,
+   "mertens": 0.0,
+   "merge+reinhard": 0.009144542772861357,
+   "merge+durand": 0.004212758112094395,
+   "merge+durand, aligned + deghost": 0.004336283185840708
+  },
+  "clipped_low": {
+   "best single": 0.0010932890855457227,
+   "mertens": 0.052561762536873155,
+   "merge+reinhard": 0.0007144174041297935,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.12583351135253906,
+   "merge+reinhard": 0.3969285488128662,
+   "merge+durand": 6.3598997592926025,
+   "merge+durand, aligned + deghost": 6.941245794296265
+  }
+ },
+ {
+  "scene": "9",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.858534838964272,
+   "mertens": 0.9444656336098906,
+   "merge+reinhard": 0.8205516466269951,
+   "merge+durand": 0.7390270596204375,
+   "merge+durand, aligned + deghost": 0.6018458101800612
+  },
+  "clipped_high": {
+   "best single": 0.1815027624309392,
+   "mertens": 0.0135,
+   "merge+reinhard": 0.008010128913443831,
+   "merge+durand": 0.004477900552486188,
+   "merge+durand, aligned + deghost": 0.00570902394106814
+  },
+  "clipped_low": {
+   "best single": 9.760589318600369e-05,
+   "mertens": 0.005439226519337016,
+   "merge+reinhard": 7.366482504604052e-06,
+   "merge+durand": 2.762430939226519e-06,
+   "merge+durand, aligned + deghost": 5.524861878453038e-06
+  },
+  "seconds": {
+   "mertens": 0.11597084999084473,
+   "merge+reinhard": 0.39305758476257324,
+   "merge+durand": 6.324627876281738,
+   "merge+durand, aligned + deghost": 6.966956853866577
+  }
+ },
+ {
+  "scene": "10",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.8963583514769341,
+   "mertens": 0.9570335776451384,
+   "merge+reinhard": 0.808990778720211,
+   "merge+durand": 0.7103085963476778,
+   "merge+durand, aligned + deghost": 0.711561311349325
+  },
+  "clipped_high": {
+   "best single": 0.061759156492785794,
+   "mertens": 0.0023427672955974844,
+   "merge+reinhard": 0.017611912689604145,
+   "merge+durand": 0.01008046614872364,
+   "merge+durand, aligned + deghost": 0.009913059563448021
+  },
+  "clipped_low": {
+   "best single": 7.399186089530152e-06,
+   "mertens": 0.00016185719570847206,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.12963533401489258,
+   "merge+reinhard": 0.41922879219055176,
+   "merge+durand": 6.2963762283325195,
+   "merge+durand, aligned + deghost": 6.946914434432983
+  }
+ },
+ {
+  "scene": "11",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9734704826407168,
+   "mertens": 0.9625296430625018,
+   "merge+reinhard": 0.9188801626144499,
+   "merge+durand": 0.9346224165687832,
+   "merge+durand, aligned + deghost": 0.9300818820602131
+  },
+  "clipped_high": {
+   "best single": 0.0021165191740412977,
+   "mertens": 0.0027424410029498526,
+   "merge+reinhard": 0.005067293510324484,
+   "merge+durand": 0.011226954277286136,
+   "merge+durand, aligned + deghost": 0.011850110619469027
+  },
+  "clipped_low": {
+   "best single": 0.0036154129793510323,
+   "mertens": 0.026410398230088495,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10677480697631836,
+   "merge+reinhard": 0.33188581466674805,
+   "merge+durand": 6.246471881866455,
+   "merge+durand, aligned + deghost": 7.212483882904053
+  }
+ },
+ {
+  "scene": "12",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.966458999717409,
+   "mertens": 0.9659276888069729,
+   "merge+reinhard": 0.9352838307885301,
+   "merge+durand": 0.900340635473009,
+   "merge+durand, aligned + deghost": 0.8881420833119694
+  },
+  "clipped_high": {
+   "best single": 0.007875508694043656,
+   "mertens": 0.0030419903810580836,
+   "merge+reinhard": 0.005237698853126156,
+   "merge+durand": 0.005436551979282279,
+   "merge+durand, aligned + deghost": 0.005434702182759896
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.0,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10687708854675293,
+   "merge+reinhard": 0.34238553047180176,
+   "merge+durand": 6.511951684951782,
+   "merge+durand, aligned + deghost": 6.904425382614136
+  }
+ },
+ {
+  "scene": "13",
+  "frames": 6,
+  "best_single_frame": 0,
+  "mef_ssim": {
+   "best single": 0.9969659415371644,
+   "mertens": 0.9391412115721984,
+   "merge+reinhard": 0.6904456567689845,
+   "merge+durand": 0.8809166734160472,
+   "merge+durand, aligned + deghost": 0.511265688296479
+  },
+  "clipped_high": {
+   "best single": 0.0023361111111111113,
+   "mertens": 6.018518518518519e-05,
+   "merge+reinhard": 0.0037916666666666667,
+   "merge+durand": 0.006178703703703704,
+   "merge+durand, aligned + deghost": 0.004552777777777778
+  },
+  "clipped_low": {
+   "best single": 0.035414814814814816,
+   "mertens": 0.2814675925925926,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.12439799308776855,
+   "merge+reinhard": 0.40950965881347656,
+   "merge+durand": 6.3504509925842285,
+   "merge+durand, aligned + deghost": 7.446594715118408
+  }
+ },
+ {
+  "scene": "14",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9435473604671113,
+   "mertens": 0.9485729463885585,
+   "merge+reinhard": 0.7477392602616568,
+   "merge+durand": 0.6827576794157563,
+   "merge+durand, aligned + deghost": 0.6646307195263339
+  },
+  "clipped_high": {
+   "best single": 0.06203591160220995,
+   "mertens": 0.02935267034990792,
+   "merge+reinhard": 0.005712707182320442,
+   "merge+durand": 0.015350828729281767,
+   "merge+durand, aligned + deghost": 0.015237569060773481
+  },
+  "clipped_low": {
+   "best single": 0.0006804788213627993,
+   "mertens": 0.008921731123388583,
+   "merge+reinhard": 0.00016482504604051565,
+   "merge+durand": 5.340699815837937e-05,
+   "merge+durand, aligned + deghost": 3.683241252302026e-06
+  },
+  "seconds": {
+   "mertens": 0.1197671890258789,
+   "merge+reinhard": 0.3565089702606201,
+   "merge+durand": 6.142381191253662,
+   "merge+durand, aligned + deghost": 7.078528165817261
+  }
+ },
+ {
+  "scene": "15",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9572481137119838,
+   "mertens": 0.9683280475590259,
+   "merge+reinhard": 0.8455337538278566,
+   "merge+durand": 0.8143664694581048,
+   "merge+durand, aligned + deghost": 0.825835888799942
+  },
+  "clipped_high": {
+   "best single": 0.0,
+   "mertens": 0.0,
+   "merge+reinhard": 0.005884202737698853,
+   "merge+durand": 0.0006363300036995931,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 6.659267480577136e-05,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10854792594909668,
+   "merge+reinhard": 0.3026156425476074,
+   "merge+durand": 6.244022607803345,
+   "merge+durand, aligned + deghost": 6.782636404037476
+  }
+ },
+ {
+  "scene": "16",
+  "frames": 6,
+  "best_single_frame": 3,
+  "mef_ssim": {
+   "best single": 0.9812925721145402,
+   "mertens": 0.9824522922719185,
+   "merge+reinhard": 0.8530000550057291,
+   "merge+durand": 0.8650226408549729,
+   "merge+durand, aligned + deghost": 0.8765772153662933
+  },
+  "clipped_high": {
+   "best single": 6.452802359882006e-06,
+   "mertens": 0.00019450589970501474,
+   "merge+reinhard": 0.007106379056047198,
+   "merge+durand": 0.009543694690265487,
+   "merge+durand, aligned + deghost": 0.008860619469026549
+  },
+  "clipped_low": {
+   "best single": 0.0001032448377581121,
+   "mertens": 3.6873156342182893e-06,
+   "merge+reinhard": 0.0043786873156342184,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10309553146362305,
+   "merge+reinhard": 0.2988605499267578,
+   "merge+durand": 5.978344440460205,
+   "merge+durand, aligned + deghost": 6.699256658554077
+  }
+ },
+ {
+  "scene": "17",
+  "frames": 6,
+  "best_single_frame": 3,
+  "mef_ssim": {
+   "best single": 0.7373902729380385,
+   "mertens": 0.9270600891869105,
+   "merge+reinhard": 0.653288060462868,
+   "merge+durand": 0.6036971433585285,
+   "merge+durand, aligned + deghost": 0.5782148968682657
+  },
+  "clipped_high": {
+   "best single": 0.24476795580110497,
+   "mertens": 0.02932596685082873,
+   "merge+reinhard": 0.005606813996316759,
+   "merge+durand": 0.006544198895027624,
+   "merge+durand, aligned + deghost": 0.006391344383057091
+  },
+  "clipped_low": {
+   "best single": 0.0010359116022099447,
+   "mertens": 0.006556169429097606,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.1040806770324707,
+   "merge+reinhard": 0.3336293697357178,
+   "merge+durand": 6.16743803024292,
+   "merge+durand, aligned + deghost": 6.857653856277466
+  }
+ },
+ {
+  "scene": "18",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9522066832368103,
+   "mertens": 0.9613327323897098,
+   "merge+reinhard": 0.8843594178570822,
+   "merge+durand": 0.821232727061838,
+   "merge+durand, aligned + deghost": 0.808691664233514
+  },
+  "clipped_high": {
+   "best single": 0.0,
+   "mertens": 0.0,
+   "merge+reinhard": 0.010338512763596005,
+   "merge+durand": 0.0032713651498335185,
+   "merge+durand, aligned + deghost": 0.0034100998890122087
+  },
+  "clipped_low": {
+   "best single": 1.664816870144284e-05,
+   "mertens": 0.001083055863854976,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10244488716125488,
+   "merge+reinhard": 0.3296506404876709,
+   "merge+durand": 6.057093143463135,
+   "merge+durand, aligned + deghost": 6.770580053329468
+  }
+ },
+ {
+  "scene": "19",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9254250934069499,
+   "mertens": 0.81916994041803,
+   "merge+reinhard": 0.8374383968166547,
+   "merge+durand": 0.6866374038316909,
+   "merge+durand, aligned + deghost": 0.7050423100298084
+  },
+  "clipped_high": {
+   "best single": 0.00015185185185185185,
+   "mertens": 9.166666666666667e-05,
+   "merge+reinhard": 0.004333333333333333,
+   "merge+durand": 0.009649074074074074,
+   "merge+durand, aligned + deghost": 0.009235185185185185
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.00010092592592592593,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11126875877380371,
+   "merge+reinhard": 0.32454586029052734,
+   "merge+durand": 6.160192251205444,
+   "merge+durand, aligned + deghost": 7.830319404602051
+  }
+ },
+ {
+  "scene": "20",
+  "frames": 6,
+  "best_single_frame": 0,
+  "mef_ssim": {
+   "best single": 0.9695976190167968,
+   "mertens": 0.8768431660414809,
+   "merge+reinhard": 0.9099670519099121,
+   "merge+durand": 0.8714695088005117,
+   "merge+durand, aligned + deghost": 0.7775797147553111
+  },
+  "clipped_high": {
+   "best single": 0.004575,
+   "mertens": 0.0012962962962962963,
+   "merge+reinhard": 0.003939814814814814,
+   "merge+durand": 0.007106481481481482,
+   "merge+durand, aligned + deghost": 0.007360185185185185
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.0020296296296296295,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10796117782592773,
+   "merge+reinhard": 0.3990945816040039,
+   "merge+durand": 6.368787050247192,
+   "merge+durand, aligned + deghost": 6.628020286560059
+  }
+ },
+ {
+  "scene": "21",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9802658985693039,
+   "mertens": 0.9623608280871448,
+   "merge+reinhard": 0.8825725358537442,
+   "merge+durand": 0.8980003166971711,
+   "merge+durand, aligned + deghost": 0.8888267821539835
+  },
+  "clipped_high": {
+   "best single": 0.026187315634218288,
+   "mertens": 0.0019257005899705015,
+   "merge+reinhard": 0.005623156342182891,
+   "merge+durand": 0.012864122418879057,
+   "merge+durand, aligned + deghost": 0.016906342182890857
+  },
+  "clipped_low": {
+   "best single": 0.0006037979351032448,
+   "mertens": 0.01885693215339233,
+   "merge+reinhard": 0.0004387905604719764,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.1038506031036377,
+   "merge+reinhard": 0.3076436519622803,
+   "merge+durand": 6.001383543014526,
+   "merge+durand, aligned + deghost": 8.98272156715393
+  }
+ },
+ {
+  "scene": "22",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.957048368532466,
+   "mertens": 0.9255105895914557,
+   "merge+reinhard": 0.8589017487115957,
+   "merge+durand": 0.7803973420125905,
+   "merge+durand, aligned + deghost": 0.7788960238002195
+  },
+  "clipped_high": {
+   "best single": 0.017929572271386432,
+   "mertens": 3.502949852507375e-05,
+   "merge+reinhard": 0.004926253687315634,
+   "merge+durand": 0.012957227138643067,
+   "merge+durand, aligned + deghost": 0.013203355457227138
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.0004821165191740413,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.1256086826324463,
+   "merge+reinhard": 0.2914266586303711,
+   "merge+durand": 8.742825031280518,
+   "merge+durand, aligned + deghost": 9.492879629135132
+  }
+ },
+ {
+  "scene": "23",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9512229684643119,
+   "mertens": 0.9501561780716852,
+   "merge+reinhard": 0.9024322050000836,
+   "merge+durand": 0.8133840651470534,
+   "merge+durand, aligned + deghost": 0.8048454849686983
+  },
+  "clipped_high": {
+   "best single": 0.03928926991150442,
+   "mertens": 0.0008121312684365782,
+   "merge+reinhard": 0.00016132005899705015,
+   "merge+durand": 0.002476954277286136,
+   "merge+durand, aligned + deghost": 0.0016556047197640118
+  },
+  "clipped_low": {
+   "best single": 0.0011246312684365782,
+   "mertens": 0.0019994469026548673,
+   "merge+reinhard": 0.0001834439528023599,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10428738594055176,
+   "merge+reinhard": 0.36489224433898926,
+   "merge+durand": 6.256920099258423,
+   "merge+durand, aligned + deghost": 6.914172649383545
+  }
+ },
+ {
+  "scene": "24",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9264088002883845,
+   "mertens": 0.8828584841956117,
+   "merge+reinhard": 0.8938934600615309,
+   "merge+durand": 0.7754955157597999,
+   "merge+durand, aligned + deghost": 0.7612036066573131
+  },
+  "clipped_high": {
+   "best single": 0.11224444444444444,
+   "mertens": 3.611111111111111e-05,
+   "merge+reinhard": 0.001374074074074074,
+   "merge+durand": 0.012994444444444444,
+   "merge+durand, aligned + deghost": 0.011906481481481481
+  },
+  "clipped_low": {
+   "best single": 9.259259259259259e-07,
+   "mertens": 0.0002962962962962963,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10318565368652344,
+   "merge+reinhard": 0.4065992832183838,
+   "merge+durand": 6.361054420471191,
+   "merge+durand, aligned + deghost": 7.074530601501465
+  }
+ },
+ {
+  "scene": "25",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9577837369719748,
+   "mertens": 0.9578600974872201,
+   "merge+reinhard": 0.8823105611432475,
+   "merge+durand": 0.7250122181849595,
+   "merge+durand, aligned + deghost": 0.7249252347823153
+  },
+  "clipped_high": {
+   "best single": 0.01220865704772475,
+   "mertens": 0.005885127635960045,
+   "merge+reinhard": 0.005137809840917499,
+   "merge+durand": 0.004827044025157233,
+   "merge+durand, aligned + deghost": 0.004822419533851276
+  },
+  "clipped_low": {
+   "best single": 2.0347761746207917e-05,
+   "mertens": 0.0054134295227524975,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10478878021240234,
+   "merge+reinhard": 0.3699026107788086,
+   "merge+durand": 6.104006767272949,
+   "merge+durand, aligned + deghost": 6.870962858200073
+  }
+ },
+ {
+  "scene": "26",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.6319069943403993,
+   "mertens": 0.8552502257138025,
+   "merge+reinhard": 0.6237781799032293,
+   "merge+durand": 0.4639443056317902,
+   "merge+durand, aligned + deghost": 0.4287714024745279
+  },
+  "clipped_high": {
+   "best single": 0.2652716390423573,
+   "mertens": 0.09375966850828729,
+   "merge+reinhard": 0.0037624309392265192,
+   "merge+durand": 0.005448434622467772,
+   "merge+durand, aligned + deghost": 0.005431860036832412
+  },
+  "clipped_low": {
+   "best single": 4.604051565377532e-06,
+   "mertens": 0.0004594843462246777,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.1020195484161377,
+   "merge+reinhard": 0.3203713893890381,
+   "merge+durand": 6.151628732681274,
+   "merge+durand, aligned + deghost": 6.978000164031982
+  }
+ },
+ {
+  "scene": "27",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9719389686053561,
+   "mertens": 0.9381904288395643,
+   "merge+reinhard": 0.9404099677204723,
+   "merge+durand": 0.838952622682372,
+   "merge+durand, aligned + deghost": 0.8395443967163254
+  },
+  "clipped_high": {
+   "best single": 0.0010573377581120944,
+   "mertens": 0.00040376106194690267,
+   "merge+reinhard": 0.0051189159292035396,
+   "merge+durand": 0.011557890855457227,
+   "merge+durand, aligned + deghost": 0.011505346607669617
+  },
+  "clipped_low": {
+   "best single": 0.00023230088495575221,
+   "mertens": 0.009240412979351032,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11538982391357422,
+   "merge+reinhard": 0.3779947757720947,
+   "merge+durand": 6.85978889465332,
+   "merge+durand, aligned + deghost": 9.649432182312012
+  }
+ },
+ {
+  "scene": "28",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9542487526610931,
+   "mertens": 0.9581763096890908,
+   "merge+reinhard": 0.8974237790216869,
+   "merge+durand": 0.7442748952266572,
+   "merge+durand, aligned + deghost": 0.7580507571030457
+  },
+  "clipped_high": {
+   "best single": 0.01833517699115044,
+   "mertens": 0.0006102507374631268,
+   "merge+reinhard": 8.849557522123894e-05,
+   "merge+durand": 0.0010748525073746313,
+   "merge+durand, aligned + deghost": 0.0008812684365781711
+  },
+  "clipped_low": {
+   "best single": 0.00043694690265486726,
+   "mertens": 0.008435656342182891,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11520028114318848,
+   "merge+reinhard": 0.2671189308166504,
+   "merge+durand": 8.658990859985352,
+   "merge+durand, aligned + deghost": 9.320295572280884
+  }
+ },
+ {
+  "scene": "29",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.822857369277324,
+   "mertens": 0.9373742225654311,
+   "merge+reinhard": 0.8371267086742632,
+   "merge+durand": 0.720155639960019,
+   "merge+durand, aligned + deghost": 0.7253069402717954
+  },
+  "clipped_high": {
+   "best single": 0.12400018497965223,
+   "mertens": 0.009880688124306326,
+   "merge+reinhard": 0.013809655937846837,
+   "merge+durand": 0.01096929337772845,
+   "merge+durand, aligned + deghost": 0.01089622641509434
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 9.24898261191269e-07,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.12640666961669922,
+   "merge+reinhard": 0.35598063468933105,
+   "merge+durand": 8.827400922775269,
+   "merge+durand, aligned + deghost": 9.546384572982788
+  }
+ },
+ {
+  "scene": "30",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9502446376838275,
+   "mertens": 0.9428379643238026,
+   "merge+reinhard": 0.9246599296183844,
+   "merge+durand": 0.8959891602982955,
+   "merge+durand, aligned + deghost": 0.8889979418779933
+  },
+  "clipped_high": {
+   "best single": 2.2197558268590455e-05,
+   "mertens": 1.849796522382538e-06,
+   "merge+reinhard": 0.0034295227524972255,
+   "merge+durand": 0.0014863115057343692,
+   "merge+durand, aligned + deghost": 0.0013938216796152423
+  },
+  "clipped_low": {
+   "best single": 3.699593044765076e-06,
+   "mertens": 0.0034027007029226787,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11287927627563477,
+   "merge+reinhard": 0.2850608825683594,
+   "merge+durand": 8.877225637435913,
+   "merge+durand, aligned + deghost": 9.494239568710327
+  }
+ },
+ {
+  "scene": "31",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9167653603989188,
+   "mertens": 0.9237822409165057,
+   "merge+reinhard": 0.8829499104141106,
+   "merge+durand": 0.6917609798727905,
+   "merge+durand, aligned + deghost": 0.6961813096218206
+  },
+  "clipped_high": {
+   "best single": 0.05771570796460177,
+   "mertens": 0.014744653392330383,
+   "merge+reinhard": 0.0456655604719764,
+   "merge+durand": 0.008964786135693216,
+   "merge+durand, aligned + deghost": 0.011554203539823008
+  },
+  "clipped_low": {
+   "best single": 3.6873156342182893e-06,
+   "mertens": 0.0004950221238938053,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11567234992980957,
+   "merge+reinhard": 0.32437920570373535,
+   "merge+durand": 8.91800594329834,
+   "merge+durand, aligned + deghost": 8.447428941726685
+  }
+ },
+ {
+  "scene": "32",
+  "frames": 6,
+  "best_single_frame": 0,
+  "mef_ssim": {
+   "best single": 0.8954167400362502,
+   "mertens": 0.9487094774383122,
+   "merge+reinhard": 0.8782432509642272,
+   "merge+durand": 0.6813629754980143,
+   "merge+durand, aligned + deghost": 0.5690481479803893
+  },
+  "clipped_high": {
+   "best single": 0.10566206261510129,
+   "mertens": 0.014567219152854511,
+   "merge+reinhard": 0.008042357274401474,
+   "merge+durand": 0.005423572744014733,
+   "merge+durand, aligned + deghost": 0.005357274401473297
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.0005202578268876611,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.08808135986328125,
+   "merge+reinhard": 0.2808704376220703,
+   "merge+durand": 7.051447629928589,
+   "merge+durand, aligned + deghost": 7.022683382034302
+  }
+ },
+ {
+  "scene": "33",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9453445827578907,
+   "mertens": 0.9728909482916646,
+   "merge+reinhard": 0.8913929102546764,
+   "merge+durand": 0.8877661169461515,
+   "merge+durand, aligned + deghost": 0.885207863609818
+  },
+  "clipped_high": {
+   "best single": 4.624491305956345e-06,
+   "mertens": 0.0,
+   "merge+reinhard": 0.0011237513873473919,
+   "merge+durand": 0.0026840547539770626,
+   "merge+durand, aligned + deghost": 0.0017591564927857935
+  },
+  "clipped_low": {
+   "best single": 9.24898261191269e-07,
+   "mertens": 0.0006446540880503145,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11798572540283203,
+   "merge+reinhard": 0.2923698425292969,
+   "merge+durand": 8.80593991279602,
+   "merge+durand, aligned + deghost": 9.64521336555481
+  }
+ },
+ {
+  "scene": "34",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9573416149025665,
+   "mertens": 0.9614541407462216,
+   "merge+reinhard": 0.8394401796192179,
+   "merge+durand": 0.6645908616246738,
+   "merge+durand, aligned + deghost": 0.5265898374520219
+  },
+  "clipped_high": {
+   "best single": 0.01789594843462247,
+   "mertens": 0.0116353591160221,
+   "merge+reinhard": 0.00017311233885819523,
+   "merge+durand": 0.008103130755064457,
+   "merge+durand, aligned + deghost": 0.007925414364640884
+  },
+  "clipped_low": {
+   "best single": 0.0003406998158379374,
+   "mertens": 0.0011335174953959483,
+   "merge+reinhard": 2.9465930018416208e-05,
+   "merge+durand": 5.156537753222836e-05,
+   "merge+durand, aligned + deghost": 7.458563535911602e-05
+  },
+  "seconds": {
+   "mertens": 0.15944838523864746,
+   "merge+reinhard": 0.3079690933227539,
+   "merge+durand": 8.736326932907104,
+   "merge+durand, aligned + deghost": 9.40038537979126
+  }
+ },
+ {
+  "scene": "35",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9557108146159675,
+   "mertens": 0.956522138335032,
+   "merge+reinhard": 0.8929747332038492,
+   "merge+durand": 0.8062176671885491,
+   "merge+durand, aligned + deghost": 0.8056915264589247
+  },
+  "clipped_high": {
+   "best single": 1.0140117994100294e-05,
+   "mertens": 0.0,
+   "merge+reinhard": 0.014436762536873156,
+   "merge+durand": 0.008797935103244838,
+   "merge+durand, aligned + deghost": 0.009997234513274337
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.0,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11899924278259277,
+   "merge+reinhard": 0.25969719886779785,
+   "merge+durand": 8.880861282348633,
+   "merge+durand, aligned + deghost": 9.416613817214966
+  }
+ },
+ {
+  "scene": "36",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9526574429945307,
+   "mertens": 0.9426411997894711,
+   "merge+reinhard": 0.7823850735515975,
+   "merge+durand": 0.7725012628633918,
+   "merge+durand, aligned + deghost": 0.7504915865247751
+  },
+  "clipped_high": {
+   "best single": 0.028425414364640883,
+   "mertens": 0.0,
+   "merge+reinhard": 0.006212707182320442,
+   "merge+durand": 0.007468692449355433,
+   "merge+durand, aligned + deghost": 0.008067219152854513
+  },
+  "clipped_low": {
+   "best single": 0.007263351749539595,
+   "mertens": 0.016878453038674034,
+   "merge+reinhard": 0.11291068139963167,
+   "merge+durand": 1.841620626151013e-06,
+   "merge+durand, aligned + deghost": 9.208103130755065e-07
+  },
+  "seconds": {
+   "mertens": 0.10897064208984375,
+   "merge+reinhard": 0.29510498046875,
+   "merge+durand": 8.840884447097778,
+   "merge+durand, aligned + deghost": 9.420528650283813
+  }
+ },
+ {
+  "scene": "37",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9792554389321652,
+   "mertens": 0.9502699289573964,
+   "merge+reinhard": 0.8891117577912242,
+   "merge+durand": 0.8722287063383225,
+   "merge+durand, aligned + deghost": 0.8848588282533798
+  },
+  "clipped_high": {
+   "best single": 0.09393636699963004,
+   "mertens": 0.0,
+   "merge+reinhard": 0.00019422863485016648,
+   "merge+durand": 0.0004254532001479837,
+   "merge+durand, aligned + deghost": 0.00026359600443951164
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.0005419903810580836,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.1167609691619873,
+   "merge+reinhard": 0.278796911239624,
+   "merge+durand": 8.771329402923584,
+   "merge+durand, aligned + deghost": 9.366206645965576
+  }
+ },
+ {
+  "scene": "38",
+  "frames": 6,
+  "best_single_frame": 0,
+  "mef_ssim": {
+   "best single": 0.8685745844107373,
+   "mertens": 0.9287111302107451,
+   "merge+reinhard": 0.7900919806343348,
+   "merge+durand": 0.6702689056372956,
+   "merge+durand, aligned + deghost": 0.543691844711429
+  },
+  "clipped_high": {
+   "best single": 0.17207826887661143,
+   "mertens": 0.010602209944751381,
+   "merge+reinhard": 0.002429097605893186,
+   "merge+durand": 0.0019760589318600368,
+   "merge+durand, aligned + deghost": 0.0016141804788213628
+  },
+  "clipped_low": {
+   "best single": 2.762430939226519e-06,
+   "mertens": 0.005720073664825046,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.1459510326385498,
+   "merge+reinhard": 0.34524059295654297,
+   "merge+durand": 8.855473518371582,
+   "merge+durand, aligned + deghost": 7.590203523635864
+  }
+ },
+ {
+  "scene": "39",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9876368022504372,
+   "mertens": 0.9659777310978701,
+   "merge+reinhard": 0.9143775494586045,
+   "merge+durand": 0.7967929150955803,
+   "merge+durand, aligned + deghost": 0.7721856401244479
+  },
+  "clipped_high": {
+   "best single": 0.03206858407079646,
+   "mertens": 0.0,
+   "merge+reinhard": 0.013047566371681417,
+   "merge+durand": 0.0109273598820059,
+   "merge+durand, aligned + deghost": 0.010897861356932154
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.0,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10541844367980957,
+   "merge+reinhard": 0.34883666038513184,
+   "merge+durand": 6.296330690383911,
+   "merge+durand, aligned + deghost": 6.826968669891357
+  }
+ },
+ {
+  "scene": "40",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9638637970754308,
+   "mertens": 0.9703230154778291,
+   "merge+reinhard": 0.9492706003764362,
+   "merge+durand": 0.8934842473146242,
+   "merge+durand, aligned + deghost": 0.9060534245996397
+  },
+  "clipped_high": {
+   "best single": 0.01208425925925926,
+   "mertens": 0.004831481481481482,
+   "merge+reinhard": 0.002651851851851852,
+   "merge+durand": 0.012366666666666666,
+   "merge+durand, aligned + deghost": 0.014144444444444444
+  },
+  "clipped_low": {
+   "best single": 0.004091666666666667,
+   "mertens": 0.015266666666666666,
+   "merge+reinhard": 0.0009212962962962963,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10029482841491699,
+   "merge+reinhard": 0.37116408348083496,
+   "merge+durand": 8.02517557144165,
+   "merge+durand, aligned + deghost": 9.534226179122925
+  }
+ },
+ {
+  "scene": "41",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9202500034143757,
+   "mertens": 0.9452743969197226,
+   "merge+reinhard": 0.8608031579971075,
+   "merge+durand": 0.8122338337983074,
+   "merge+durand, aligned + deghost": 0.8120642640910318
+  },
+  "clipped_high": {
+   "best single": 0.051957084720680724,
+   "mertens": 0.0014964853866074731,
+   "merge+reinhard": 0.00822881982981872,
+   "merge+durand": 0.002493525712171661,
+   "merge+durand, aligned + deghost": 0.0024944506104328523
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.00017943026267110617,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11335206031799316,
+   "merge+reinhard": 0.39135074615478516,
+   "merge+durand": 6.831738710403442,
+   "merge+durand, aligned + deghost": 7.075341701507568
+  }
+ },
+ {
+  "scene": "42",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9441779836881212,
+   "mertens": 0.9220927915040928,
+   "merge+reinhard": 0.9023592312379337,
+   "merge+durand": 0.7654128044611582,
+   "merge+durand, aligned + deghost": 0.7614165472699825
+  },
+  "clipped_high": {
+   "best single": 0.015264564896755163,
+   "mertens": 0.0015873893805309735,
+   "merge+reinhard": 0.016298856932153393,
+   "merge+durand": 0.007082411504424779,
+   "merge+durand, aligned + deghost": 0.007888089970501475
+  },
+  "clipped_low": {
+   "best single": 0.0011910029498525074,
+   "mertens": 6.452802359882006e-05,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10564279556274414,
+   "merge+reinhard": 0.2935941219329834,
+   "merge+durand": 6.1584601402282715,
+   "merge+durand, aligned + deghost": 6.955767631530762
+  }
+ },
+ {
+  "scene": "43",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9490079253999504,
+   "mertens": 0.9382464790296388,
+   "merge+reinhard": 0.8551999067192937,
+   "merge+durand": 0.8294215954931705,
+   "merge+durand, aligned + deghost": 0.8101016953016269
+  },
+  "clipped_high": {
+   "best single": 0.024398710865561696,
+   "mertens": 0.0005570902394106814,
+   "merge+reinhard": 6.353591160220995e-05,
+   "merge+durand": 0.0046252302025782685,
+   "merge+durand, aligned + deghost": 0.003806629834254144
+  },
+  "clipped_low": {
+   "best single": 0.0025349907918968692,
+   "mertens": 0.04306353591160221,
+   "merge+reinhard": 0.0015460405156537754,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.10346746444702148,
+   "merge+reinhard": 0.27986645698547363,
+   "merge+durand": 5.983590841293335,
+   "merge+durand, aligned + deghost": 6.796674728393555
+  }
+ },
+ {
+  "scene": "44",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9441956153562768,
+   "mertens": 0.9584921120919254,
+   "merge+reinhard": 0.8632703520412099,
+   "merge+durand": 0.7860899472675793,
+   "merge+durand, aligned + deghost": 0.7685788112288556
+  },
+  "clipped_high": {
+   "best single": 0.06071666666666667,
+   "mertens": 0.02364537037037037,
+   "merge+reinhard": 0.0008703703703703704,
+   "merge+durand": 0.024110185185185186,
+   "merge+durand, aligned + deghost": 0.02337037037037037
+  },
+  "clipped_low": {
+   "best single": 0.0009296296296296296,
+   "mertens": 0.029986111111111113,
+   "merge+reinhard": 7.5e-05,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.09679555892944336,
+   "merge+reinhard": 0.31296753883361816,
+   "merge+durand": 5.9555823802948,
+   "merge+durand, aligned + deghost": 6.951796293258667
+  }
+ },
+ {
+  "scene": "45",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9227557566116833,
+   "mertens": 0.9355496266952058,
+   "merge+reinhard": 0.8274080351106075,
+   "merge+durand": 0.5199239395235136,
+   "merge+durand, aligned + deghost": 0.5178468243110804
+  },
+  "clipped_high": {
+   "best single": 0.04568307522123894,
+   "mertens": 0.04661873156342183,
+   "merge+reinhard": 0.020754977876106195,
+   "merge+durand": 0.01944782448377581,
+   "merge+durand, aligned + deghost": 0.017488938053097345
+  },
+  "clipped_low": {
+   "best single": 0.0002765486725663717,
+   "mertens": 0.001945980825958702,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.09506654739379883,
+   "merge+reinhard": 0.29702234268188477,
+   "merge+durand": 5.961241722106934,
+   "merge+durand, aligned + deghost": 6.62427830696106
+  }
+ },
+ {
+  "scene": "46",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9742752573643828,
+   "mertens": 0.9183744465383622,
+   "merge+reinhard": 0.8693465530979423,
+   "merge+durand": 0.8776292847091698,
+   "merge+durand, aligned + deghost": 0.9015043091369269
+  },
+  "clipped_high": {
+   "best single": 0.013168518518518519,
+   "mertens": 0.00400462962962963,
+   "merge+reinhard": 0.004371296296296296,
+   "merge+durand": 0.011341666666666667,
+   "merge+durand, aligned + deghost": 0.012242592592592593
+  },
+  "clipped_low": {
+   "best single": 0.0020944444444444443,
+   "mertens": 0.0158,
+   "merge+reinhard": 0.00031759259259259257,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.0785667896270752,
+   "merge+reinhard": 0.3019537925720215,
+   "merge+durand": 7.831639289855957,
+   "merge+durand, aligned + deghost": 9.399755239486694
+  }
+ },
+ {
+  "scene": "47",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9057640795625488,
+   "mertens": 0.914426703937681,
+   "merge+reinhard": 0.8788169168609375,
+   "merge+durand": 0.8420575581631187,
+   "merge+durand, aligned + deghost": 0.8114683815448398
+  },
+  "clipped_high": {
+   "best single": 0.031938305709023944,
+   "mertens": 0.00010405156537753222,
+   "merge+reinhard": 0.005476058931860037,
+   "merge+durand": 0.013720073664825047,
+   "merge+durand, aligned + deghost": 0.0074125230202578265
+  },
+  "clipped_low": {
+   "best single": 0.0032826887661141805,
+   "mertens": 0.05380662983425415,
+   "merge+reinhard": 0.000639963167587477,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11282801628112793,
+   "merge+reinhard": 0.2973060607910156,
+   "merge+durand": 8.769787311553955,
+   "merge+durand, aligned + deghost": 9.45250153541565
+  }
+ },
+ {
+  "scene": "48",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9608899353856497,
+   "mertens": 0.940781629792794,
+   "merge+reinhard": 0.7821144538753505,
+   "merge+durand": 0.5800541029934758,
+   "merge+durand, aligned + deghost": 0.5694974796500678
+  },
+  "clipped_high": {
+   "best single": 0.006985185185185185,
+   "mertens": 0.006063888888888889,
+   "merge+reinhard": 0.001187962962962963,
+   "merge+durand": 0.0021972222222222224,
+   "merge+durand, aligned + deghost": 0.0022592592592592595
+  },
+  "clipped_low": {
+   "best single": 9.166666666666667e-05,
+   "mertens": 1.574074074074074e-05,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.14948010444641113,
+   "merge+reinhard": 0.37180304527282715,
+   "merge+durand": 8.737445592880249,
+   "merge+durand, aligned + deghost": 9.621904850006104
+  }
+ },
+ {
+  "scene": "49",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9401131005046551,
+   "mertens": 0.9240593992588649,
+   "merge+reinhard": 0.8372607740011695,
+   "merge+durand": 0.8452705570097722,
+   "merge+durand, aligned + deghost": 0.7671497054849922
+  },
+  "clipped_high": {
+   "best single": 0.04763550884955752,
+   "mertens": 0.0,
+   "merge+reinhard": 0.013198746312684365,
+   "merge+durand": 0.022519358407079648,
+   "merge+durand, aligned + deghost": 0.027184734513274335
+  },
+  "clipped_low": {
+   "best single": 5.530973451327434e-06,
+   "mertens": 0.025445243362831858,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11904096603393555,
+   "merge+reinhard": 0.30635714530944824,
+   "merge+durand": 8.82260274887085,
+   "merge+durand, aligned + deghost": 9.413613557815552
+  }
+ },
+ {
+  "scene": "50",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9621584642455586,
+   "mertens": 0.9742157456535537,
+   "merge+reinhard": 0.9184267223986872,
+   "merge+durand": 0.7906166406969309,
+   "merge+durand, aligned + deghost": 0.7970641378790392
+  },
+  "clipped_high": {
+   "best single": 0.000644358407079646,
+   "mertens": 0.0002433628318584071,
+   "merge+reinhard": 0.00923764749262537,
+   "merge+durand": 0.006861172566371682,
+   "merge+durand, aligned + deghost": 0.00860250737463127
+  },
+  "clipped_low": {
+   "best single": 9.218289085545723e-07,
+   "mertens": 0.0001862094395280236,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.15032219886779785,
+   "merge+reinhard": 0.30912303924560547,
+   "merge+durand": 8.765315771102905,
+   "merge+durand, aligned + deghost": 9.459033489227295
+  }
+ },
+ {
+  "scene": "51",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9724238980201415,
+   "mertens": 0.9417206527861245,
+   "merge+reinhard": 0.833341846968358,
+   "merge+durand": 0.7772426780947486,
+   "merge+durand, aligned + deghost": 0.8070179953504582
+  },
+  "clipped_high": {
+   "best single": 0.05049870943952802,
+   "mertens": 0.0,
+   "merge+reinhard": 0.015474741887905605,
+   "merge+durand": 0.005830567846607669,
+   "merge+durand, aligned + deghost": 0.00696165191740413
+  },
+  "clipped_low": {
+   "best single": 0.00019911504424778762,
+   "mertens": 0.00523783185840708,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.17203545570373535,
+   "merge+reinhard": 0.32760095596313477,
+   "merge+durand": 8.743648529052734,
+   "merge+durand, aligned + deghost": 9.530381441116333
+  }
+ },
+ {
+  "scene": "52",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9707234820305979,
+   "mertens": 0.9570466619192554,
+   "merge+reinhard": 0.8633670009436095,
+   "merge+durand": 0.7997933054869792,
+   "merge+durand, aligned + deghost": 0.7742138156075427
+  },
+  "clipped_high": {
+   "best single": 0.020738384955752212,
+   "mertens": 3.6873156342182893e-06,
+   "merge+reinhard": 0.015608407079646018,
+   "merge+durand": 0.006596607669616519,
+   "merge+durand, aligned + deghost": 0.009280973451327433
+  },
+  "clipped_low": {
+   "best single": 0.00024981563421828907,
+   "mertens": 0.007676069321533923,
+   "merge+reinhard": 0.003784107669616519,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.11974191665649414,
+   "merge+reinhard": 0.29219651222229004,
+   "merge+durand": 8.754767656326294,
+   "merge+durand, aligned + deghost": 9.40446162223816
+  }
+ },
+ {
+  "scene": "53",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9761038019128261,
+   "mertens": 0.9744342232055142,
+   "merge+reinhard": 0.9278375049926479,
+   "merge+durand": 0.8471493853977081,
+   "merge+durand, aligned + deghost": 0.8396545627604208
+  },
+  "clipped_high": {
+   "best single": 0.0068694690265486726,
+   "mertens": 0.004339048672566371,
+   "merge+reinhard": 0.0044625737463126845,
+   "merge+durand": 0.005766961651917404,
+   "merge+durand, aligned + deghost": 0.0059172197640118
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.00024612831858407077,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.1396656036376953,
+   "merge+reinhard": 0.31937432289123535,
+   "merge+durand": 8.749839782714844,
+   "merge+durand, aligned + deghost": 9.555739164352417
+  }
+ },
+ {
+  "scene": "54",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.894104839435841,
+   "mertens": 0.9471226217954801,
+   "merge+reinhard": 0.6930965094431588,
+   "merge+durand": 0.6227513960336941,
+   "merge+durand, aligned + deghost": 0.6076784271874668
+  },
+  "clipped_high": {
+   "best single": 0.16865101289134438,
+   "mertens": 0.054378453038674036,
+   "merge+reinhard": 0.04045395948434623,
+   "merge+durand": 0.005934622467771639,
+   "merge+durand, aligned + deghost": 0.006331491712707182
+  },
+  "clipped_low": {
+   "best single": 0.00014180478821362798,
+   "mertens": 0.018231123388581953,
+   "merge+reinhard": 1.9337016574585635e-05,
+   "merge+durand": 1.9337016574585635e-05,
+   "merge+durand, aligned + deghost": 3.130755064456722e-05
+  },
+  "seconds": {
+   "mertens": 0.14911818504333496,
+   "merge+reinhard": 0.3339252471923828,
+   "merge+durand": 8.786006450653076,
+   "merge+durand, aligned + deghost": 9.680631637573242
+  }
+ },
+ {
+  "scene": "55",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9646872834724313,
+   "mertens": 0.955034422135381,
+   "merge+reinhard": 0.8800289144863628,
+   "merge+durand": 0.8264028500794257,
+   "merge+durand, aligned + deghost": 0.8281187495663801
+  },
+  "clipped_high": {
+   "best single": 0.022059365781710916,
+   "mertens": 0.002245575221238938,
+   "merge+reinhard": 0.0042948008849557524,
+   "merge+durand": 0.01630807522123894,
+   "merge+durand, aligned + deghost": 0.01676438053097345
+  },
+  "clipped_low": {
+   "best single": 1.8436578171091446e-06,
+   "mertens": 0.007052912979351032,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.1375582218170166,
+   "merge+reinhard": 0.3923945426940918,
+   "merge+durand": 8.74330735206604,
+   "merge+durand, aligned + deghost": 9.536624670028687
+  }
+ },
+ {
+  "scene": "56",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9793297863728812,
+   "mertens": 0.9757878573526352,
+   "merge+reinhard": 0.9612643367081557,
+   "merge+durand": 0.848282522746805,
+   "merge+durand, aligned + deghost": 0.8428838031597499
+  },
+  "clipped_high": {
+   "best single": 0.032078703703703706,
+   "mertens": 1.2037037037037037e-05,
+   "merge+reinhard": 0.015312962962962962,
+   "merge+durand": 0.0015842592592592592,
+   "merge+durand, aligned + deghost": 0.0015472222222222222
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 2.777777777777778e-06,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.14344334602355957,
+   "merge+reinhard": 0.41295576095581055,
+   "merge+durand": 8.841243267059326,
+   "merge+durand, aligned + deghost": 9.442256689071655
+  }
+ },
+ {
+  "scene": "57",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9608591796489234,
+   "mertens": 0.9676178997114986,
+   "merge+reinhard": 0.9204658474501859,
+   "merge+durand": 0.8259377537111386,
+   "merge+durand, aligned + deghost": 0.7587867600967986
+  },
+  "clipped_high": {
+   "best single": 0.12087112831858407,
+   "mertens": 0.0,
+   "merge+reinhard": 0.008724188790560472,
+   "merge+durand": 0.00893344395280236,
+   "merge+durand, aligned + deghost": 0.013101032448377582
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.009995390855457227,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.12275433540344238,
+   "merge+reinhard": 0.4686617851257324,
+   "merge+durand": 8.975472688674927,
+   "merge+durand, aligned + deghost": 9.698543787002563
+  }
+ },
+ {
+  "scene": "58",
+  "frames": 6,
+  "best_single_frame": 1,
+  "mef_ssim": {
+   "best single": 0.9423654174381403,
+   "mertens": 0.9659835311920356,
+   "merge+reinhard": 0.8903885358401703,
+   "merge+durand": 0.8799382132271253,
+   "merge+durand, aligned + deghost": 0.8521715569672783
+  },
+  "clipped_high": {
+   "best single": 0.005103244837758112,
+   "mertens": 0.00029037610619469026,
+   "merge+reinhard": 0.0007356194690265487,
+   "merge+durand": 0.009705936578171091,
+   "merge+durand, aligned + deghost": 0.004822087020648968
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.0034319690265486725,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.18146610260009766,
+   "merge+reinhard": 0.38461875915527344,
+   "merge+durand": 8.951760530471802,
+   "merge+durand, aligned + deghost": 9.60435175895691
+  }
+ },
+ {
+  "scene": "59",
+  "frames": 6,
+  "best_single_frame": 2,
+  "mef_ssim": {
+   "best single": 0.9812737911251073,
+   "mertens": 0.9587701149736961,
+   "merge+reinhard": 0.9101304459554391,
+   "merge+durand": 0.8130650127517293,
+   "merge+durand, aligned + deghost": 0.8187581293312474
+  },
+  "clipped_high": {
+   "best single": 0.004309259259259259,
+   "mertens": 0.0023805555555555555,
+   "merge+reinhard": 0.0035296296296296295,
+   "merge+durand": 0.007975,
+   "merge+durand, aligned + deghost": 0.008002777777777777
+  },
+  "clipped_low": {
+   "best single": 0.0,
+   "mertens": 0.0,
+   "merge+reinhard": 0.0,
+   "merge+durand": 0.0,
+   "merge+durand, aligned + deghost": 0.0
+  },
+  "seconds": {
+   "mertens": 0.13054990768432617,
+   "merge+reinhard": 0.38272666931152344,
+   "merge+durand": 8.753163576126099,
+   "merge+durand, aligned + deghost": 9.331267595291138
+  }
+ }
+]
