@@ -1,0 +1,234 @@
+{
+ "all_tags": {
+  "circle": {
+   "apriltag3": {
+    "detection_rate": 0.8481243614070939,
+    "corner_err_px_mean": 0.1621718314491439,
+    "corner_err_px_median": 0.1523280147780097,
+    "corner_err_px_p95": 0.2524493382685127,
+    "t_err_mm_median": 2.8431420208315847,
+    "t_err_pct_of_distance_median": 0.09422239986989178,
+    "rot_err_deg_median": 0.4049131585189023,
+    "rot_err_deg_p95": 1.5488701643495533,
+    "sec_per_frame": 0.15678071975708008
+   },
+   "opencv-apriltag": {
+    "detection_rate": 0.7150051087432492,
+    "corner_err_px_mean": 0.31749907175539493,
+    "corner_err_px_median": 0.3110670043931074,
+    "corner_err_px_p95": 0.5028030423120113,
+    "t_err_mm_median": 6.827189725546049,
+    "t_err_pct_of_distance_median": 0.24105351362593702,
+    "rot_err_deg_median": 0.6948283579637251,
+    "rot_err_deg_p95": 6.791238985406318,
+    "sec_per_frame": 0.28261342209376644
+   },
+   "opencv-contour": {
+    "detection_rate": 0.8059407385783097,
+    "corner_err_px_mean": 0.7344154295140399,
+    "corner_err_px_median": 0.7204722752582787,
+    "corner_err_px_p95": 1.030822982548989,
+    "t_err_mm_median": 54.625322044559105,
+    "t_err_pct_of_distance_median": 1.8291942419475626,
+    "rot_err_deg_median": 0.8446064884977336,
+    "rot_err_deg_p95": 5.483930860069256,
+    "sec_per_frame": 0.032077258892273634
+   },
+   "opencv-none": {
+    "detection_rate": 0.8059407385783097,
+    "corner_err_px_mean": 0.6170752210191945,
+    "corner_err_px_median": 0.6081166115301209,
+    "corner_err_px_p95": 0.8468664566958453,
+    "t_err_mm_median": 34.972386599440775,
+    "t_err_pct_of_distance_median": 1.195097542217053,
+    "rot_err_deg_median": 1.1266039681258853,
+    "rot_err_deg_p95": 18.907247771626604,
+    "sec_per_frame": 0.030328656850236186
+   },
+   "opencv-subpix": {
+    "detection_rate": 0.8059407385783097,
+    "corner_err_px_mean": 0.31692935198855493,
+    "corner_err_px_median": 0.2562185191931063,
+    "corner_err_px_p95": 0.6246168749900397,
+    "t_err_mm_median": 17.628812670126013,
+    "t_err_pct_of_distance_median": 0.5926658620342045,
+    "rot_err_deg_median": 0.4528727751395387,
+    "rot_err_deg_p95": 1.7652573456731133,
+    "sec_per_frame": 0.032127291968699255
+   }
+  },
+  "forward": {
+   "apriltag3": {
+    "detection_rate": 0.6233766233766234,
+    "corner_err_px_mean": 0.20015364640945998,
+    "corner_err_px_median": 0.19229739161398945,
+    "corner_err_px_p95": 0.3042370538634445,
+    "t_err_mm_median": 34.20710347576899,
+    "t_err_pct_of_distance_median": 0.5492524016832081,
+    "rot_err_deg_median": 4.116269065882451,
+    "rot_err_deg_p95": 25.636896291274418,
+    "sec_per_frame": 0.1421857500076294
+   },
+   "opencv-apriltag": {
+    "detection_rate": 0.29948051948051946,
+    "corner_err_px_mean": 0.3752138791167671,
+    "corner_err_px_median": 0.3873903483648784,
+    "corner_err_px_p95": 0.5114152667676402,
+    "t_err_mm_median": 36.292509477276845,
+    "t_err_pct_of_distance_median": 0.8554198220533697,
+    "rot_err_deg_median": 0.6737319745298104,
+    "rot_err_deg_p95": 19.10305812306109,
+    "sec_per_frame": 0.25979644775390626
+   },
+   "opencv-contour": {
+    "detection_rate": 0.3320779220779221,
+    "corner_err_px_mean": 0.6719361498949769,
+    "corner_err_px_median": 0.6679090542883243,
+    "corner_err_px_p95": 1.0219324115601671,
+    "t_err_mm_median": 110.07214162405937,
+    "t_err_pct_of_distance_median": 2.3669039586642575,
+    "rot_err_deg_median": 1.5946647513275254,
+    "rot_err_deg_p95": 26.964515922322143,
+    "sec_per_frame": 0.02319419860839844
+   },
+   "opencv-none": {
+    "detection_rate": 0.3320779220779221,
+    "corner_err_px_mean": 0.5859306703315581,
+    "corner_err_px_median": 0.5986179797535018,
+    "corner_err_px_p95": 0.8483252959079913,
+    "t_err_mm_median": 67.05485024916203,
+    "t_err_pct_of_distance_median": 1.5192940850564804,
+    "rot_err_deg_median": 2.559087584394499,
+    "rot_err_deg_p95": 31.204721509592435,
+    "sec_per_frame": 0.023362460136413573
+   },
+   "opencv-subpix": {
+    "detection_rate": 0.3320779220779221,
+    "corner_err_px_mean": 0.35676152657838717,
+    "corner_err_px_median": 0.34390544279325247,
+    "corner_err_px_p95": 0.57944895392145,
+    "t_err_mm_median": 51.26775452692006,
+    "t_err_pct_of_distance_median": 1.0145163916588407,
+    "rot_err_deg_median": 2.116129676230235,
+    "rot_err_deg_p95": 30.427954139205312,
+    "sec_per_frame": 0.020751442909240723
+   }
+  }
+ },
+ "tags_found_by_every_detector": {
+  "circle": {
+   "apriltag3": {
+    "detection_rate": 1.0,
+    "corner_err_px_mean": 0.1534524771124652,
+    "corner_err_px_median": 0.1497448911190847,
+    "corner_err_px_p95": 0.22081984781326713,
+    "t_err_mm_median": 2.676784925535884,
+    "t_err_pct_of_distance_median": 0.09127972152247951,
+    "rot_err_deg_median": 0.4001267898176665,
+    "rot_err_deg_p95": 1.717546429553644,
+    "sec_per_frame": 0.15672411972826178
+   },
+   "opencv-apriltag": {
+    "detection_rate": 1.0,
+    "corner_err_px_mean": 0.31697917542269166,
+    "corner_err_px_median": 0.310574810899264,
+    "corner_err_px_p95": 0.5017719344532036,
+    "t_err_mm_median": 6.8067760969492745,
+    "t_err_pct_of_distance_median": 0.24064261541336363,
+    "rot_err_deg_median": 0.698312571624867,
+    "rot_err_deg_p95": 7.024803626585427,
+    "sec_per_frame": 0.28255160559307446
+   },
+   "opencv-contour": {
+    "detection_rate": 1.0,
+    "corner_err_px_mean": 0.7301194536776587,
+    "corner_err_px_median": 0.7199590721376423,
+    "corner_err_px_p95": 1.0121598309372704,
+    "t_err_mm_median": 51.46176630093338,
+    "t_err_pct_of_distance_median": 1.7508688482666366,
+    "rot_err_deg_median": 0.8360840338560394,
+    "rot_err_deg_p95": 6.327549595165216,
+    "sec_per_frame": 0.03212151744148948
+   },
+   "opencv-none": {
+    "detection_rate": 1.0,
+    "corner_err_px_mean": 0.6122386456095221,
+    "corner_err_px_median": 0.6086518032443056,
+    "corner_err_px_p95": 0.841395489843728,
+    "t_err_mm_median": 32.90045515154098,
+    "t_err_pct_of_distance_median": 1.1458661642944241,
+    "rot_err_deg_median": 1.1796687815976397,
+    "rot_err_deg_p95": 22.660799933469132,
+    "sec_per_frame": 0.03043340282006697
+   },
+   "opencv-subpix": {
+    "detection_rate": 1.0,
+    "corner_err_px_mean": 0.28843546416247523,
+    "corner_err_px_median": 0.2452138171777863,
+    "corner_err_px_p95": 0.5735188391976667,
+    "t_err_mm_median": 16.378767622816127,
+    "t_err_pct_of_distance_median": 0.5575149175796066,
+    "rot_err_deg_median": 0.41535362447104635,
+    "rot_err_deg_p95": 1.7260530138645633,
+    "sec_per_frame": 0.03228350390087475
+   }
+  },
+  "forward": {
+   "apriltag3": {
+    "detection_rate": 1.0,
+    "corner_err_px_mean": 0.18284338718764723,
+    "corner_err_px_median": 0.1850998321355827,
+    "corner_err_px_p95": 0.23101329830431977,
+    "t_err_mm_median": 7.758243159394701,
+    "t_err_pct_of_distance_median": 0.1999627656648767,
+    "rot_err_deg_median": 0.80392051968574,
+    "rot_err_deg_p95": 26.46910891879808,
+    "sec_per_frame": 0.14284826579846835
+   },
+   "opencv-apriltag": {
+    "detection_rate": 1.0,
+    "corner_err_px_mean": 0.37931660506142123,
+    "corner_err_px_median": 0.38946499945998647,
+    "corner_err_px_p95": 0.5150758485354796,
+    "t_err_mm_median": 31.99606384229752,
+    "t_err_pct_of_distance_median": 0.8270078498185577,
+    "rot_err_deg_median": 0.5129249443781956,
+    "rot_err_deg_p95": 14.794522086208806,
+    "sec_per_frame": 0.2581536518900018
+   },
+   "opencv-contour": {
+    "detection_rate": 1.0,
+    "corner_err_px_mean": 0.6817510690457078,
+    "corner_err_px_median": 0.6930505728715948,
+    "corner_err_px_p95": 1.0222909517584193,
+    "t_err_mm_median": 80.85692837728519,
+    "t_err_pct_of_distance_median": 2.182333145734286,
+    "rot_err_deg_median": 0.9063347769119383,
+    "rot_err_deg_p95": 23.709108911538312,
+    "sec_per_frame": 0.029747122212460165
+   },
+   "opencv-none": {
+    "detection_rate": 1.0,
+    "corner_err_px_mean": 0.5934562780729683,
+    "corner_err_px_median": 0.6098241801889339,
+    "corner_err_px_p95": 0.8529807510084846,
+    "t_err_mm_median": 48.116216699530035,
+    "t_err_pct_of_distance_median": 1.334749988564271,
+    "rot_err_deg_median": 2.0593727352286186,
+    "rot_err_deg_p95": 30.966132379267755,
+    "sec_per_frame": 0.029369517376548367
+   },
+   "opencv-subpix": {
+    "detection_rate": 1.0,
+    "corner_err_px_mean": 0.33402514390172716,
+    "corner_err_px_median": 0.28338236303709674,
+    "corner_err_px_p95": 0.5675379505584961,
+    "t_err_mm_median": 28.023597474461365,
+    "t_err_pct_of_distance_median": 0.7662380261520969,
+    "rot_err_deg_median": 1.0719498751301668,
+    "rot_err_deg_p95": 29.7117023095986,
+    "sec_per_frame": 0.026974790974667196
+   }
+  }
+ }
+}
