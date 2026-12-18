@@ -1,0 +1,2434 @@
+{
+ "summary": {
+  "frames": 400,
+  "no_court_found": 0,
+  "keypoint_err_px": {
+   "median": 2.1416410658066938,
+   "mean": 86.93985420569605,
+   "p90": 78.02685010855612
+  },
+  "frames_all_kps_within_5px": 0.485,
+  "frames_median_within_5px": 0.8025,
+  "frames_median_within_10px": 0.815,
+  "frames_gross_failure_median_over_50px": 0.1475,
+  "per_keypoint_median_px": [
+   1.6403417524159258,
+   1.755381055228217,
+   3.329180234523781,
+   3.730412051725428,
+   1.5209902053866369,
+   2.9028892594659452,
+   1.821869288721341,
+   3.416187545658776,
+   1.4743817434283328,
+   1.7682612135026758,
+   1.991665729380927,
+   2.523894199424904,
+   1.4985938018771683,
+   2.153545790913884
+  ],
+  "seconds_per_frame": 1.2310869795084
+ },
+ "per_frame": [
+  {
+   "id": "JNKp7sCdQlY_200",
+   "ok": true,
+   "median_err": 93.41371758878826,
+   "max_err": 252.7890360794452
+  },
+  {
+   "id": "NjWIlLiEt94_1950",
+   "ok": true,
+   "median_err": 2.5649183588953406,
+   "max_err": 5.169022128880481
+  },
+  {
+   "id": "hbT_L9IjMpo_2450",
+   "ok": true,
+   "median_err": 1.5120144991794424,
+   "max_err": 8.979554323840564
+  },
+  {
+   "id": "3xr9-4NUS7k_1050",
+   "ok": true,
+   "median_err": 2.970940414420108,
+   "max_err": 17.675702827695925
+  },
+  {
+   "id": "r2SooYPNbGg_100",
+   "ok": true,
+   "median_err": 2.9604249503916744,
+   "max_err": 8.722312942930403
+  },
+  {
+   "id": "xEx_Gp0aKOU_1450",
+   "ok": true,
+   "median_err": 1.0862656242098887,
+   "max_err": 2.3132175429530437
+  },
+  {
+   "id": "DjxPGhmCrpY_600",
+   "ok": true,
+   "median_err": 2.43155087810287,
+   "max_err": 3.2754397914544815
+  },
+  {
+   "id": "3_2qe9xXnuw_2950",
+   "ok": true,
+   "median_err": 1.535118434910056,
+   "max_err": 2.370919324032571
+  },
+  {
+   "id": "bcvYuzo_lt8_1250",
+   "ok": true,
+   "median_err": 72.26109948694712,
+   "max_err": 225.5080728664085
+  },
+  {
+   "id": "Ox-_53Qq3-s_200",
+   "ok": true,
+   "median_err": 1.6786038527902611,
+   "max_err": 3.3118756201386477
+  },
+  {
+   "id": "1sskL1UZX90_850",
+   "ok": true,
+   "median_err": 1.0802824942176825,
+   "max_err": 1.739848280338206
+  },
+  {
+   "id": "7xuvH4Z_oQc_3250",
+   "ok": true,
+   "median_err": 1.2392297602962759,
+   "max_err": 2.9264827747694255
+  },
+  {
+   "id": "22gv4Rnezno_250",
+   "ok": true,
+   "median_err": 144.44204377177556,
+   "max_err": 236.65702575288722
+  },
+  {
+   "id": "Ir3flaThESo_250",
+   "ok": true,
+   "median_err": 0.9279983723935785,
+   "max_err": 2.6531281074952324
+  },
+  {
+   "id": "RhalBctXQug_250",
+   "ok": true,
+   "median_err": 2.1183985870966,
+   "max_err": 5.393769969871138
+  },
+  {
+   "id": "26U1ie8eb7w_1400",
+   "ok": true,
+   "median_err": 154.2252096940627,
+   "max_err": 306.12798078837466
+  },
+  {
+   "id": "epnFtxYto_U_1100",
+   "ok": true,
+   "median_err": 0.9663312108317923,
+   "max_err": 1.9935808526882066
+  },
+  {
+   "id": "yAt2dXaZMQY_850",
+   "ok": true,
+   "median_err": 1.3822002978299306,
+   "max_err": 4.081232257446698
+  },
+  {
+   "id": "_y5eVtByYQU_200",
+   "ok": true,
+   "median_err": 2.1937352201433216,
+   "max_err": 3.2413931135322196
+  },
+  {
+   "id": "bkZpsFIfdmA_250",
+   "ok": true,
+   "median_err": 1.9343350514242905,
+   "max_err": 3.995357480555301
+  },
+  {
+   "id": "7hjEYRnDFVY_2350",
+   "ok": true,
+   "median_err": 2.0664216138008555,
+   "max_err": 6.070463723906956
+  },
+  {
+   "id": "gS8deSLK2vo_2450",
+   "ok": true,
+   "median_err": 3.627544010202277,
+   "max_err": 6.363826603864378
+  },
+  {
+   "id": "ud1dfBJ5EcA_100",
+   "ok": true,
+   "median_err": 134.62146266246117,
+   "max_err": 461.9095660333567
+  },
+  {
+   "id": "JVU8C-ZYst8_350",
+   "ok": true,
+   "median_err": 2.2728753328704085,
+   "max_err": 5.706770154960969
+  },
+  {
+   "id": "xAs-rxSjiHI_750",
+   "ok": true,
+   "median_err": 2.123867934511444,
+   "max_err": 3.7513946636337585
+  },
+  {
+   "id": "-s7X8RLJNqA_750",
+   "ok": true,
+   "median_err": 1.0544164799664477,
+   "max_err": 2.3085858276363442
+  },
+  {
+   "id": "B0nA9HZoaSE_50",
+   "ok": true,
+   "median_err": 3.255496496229363,
+   "max_err": 6.079617001703672
+  },
+  {
+   "id": "8QwGLxdSSRo_4250",
+   "ok": true,
+   "median_err": 2.6541559215472903,
+   "max_err": 4.5383374717148595
+  },
+  {
+   "id": "Rhy4duhSWXE_1400",
+   "ok": true,
+   "median_err": 1.169809359740509,
+   "max_err": 1.9407198341944685
+  },
+  {
+   "id": "ru2ikgJUuRE_1850",
+   "ok": true,
+   "median_err": 169.82391002947415,
+   "max_err": 192.68979141704722
+  },
+  {
+   "id": "EkKzez3ubVE_2750",
+   "ok": true,
+   "median_err": 1.9108159942773828,
+   "max_err": 8.10977548782148
+  },
+  {
+   "id": "VZwuVsgQN3Q_600",
+   "ok": true,
+   "median_err": 148.24364385264556,
+   "max_err": 516.4765211057202
+  },
+  {
+   "id": "iwnownonW6s_1250",
+   "ok": true,
+   "median_err": 1.5538469659106064,
+   "max_err": 4.320757585062218
+  },
+  {
+   "id": "w8isa53I1k0_800",
+   "ok": true,
+   "median_err": 2.6429123375496415,
+   "max_err": 6.012690474277946
+  },
+  {
+   "id": "4S2Oqdemfj0_3000",
+   "ok": true,
+   "median_err": 172.8021927729713,
+   "max_err": 193.61557971215328
+  },
+  {
+   "id": "iNAN6KfJbuY_800",
+   "ok": true,
+   "median_err": 2.3292904210550747,
+   "max_err": 7.0043719164616585
+  },
+  {
+   "id": "GFpd2pk6H88_1700",
+   "ok": true,
+   "median_err": 83.61871011748794,
+   "max_err": 311.09250043428943
+  },
+  {
+   "id": "DjxPGhmCrpY_1950",
+   "ok": true,
+   "median_err": 1.5908121319038186,
+   "max_err": 3.0129230906283166
+  },
+  {
+   "id": "TcnJe6ZP_tI_700",
+   "ok": true,
+   "median_err": 1.2176146078655918,
+   "max_err": 9.792847747521822
+  },
+  {
+   "id": "w8isa53I1k0_850",
+   "ok": true,
+   "median_err": 1.574523885893052,
+   "max_err": 3.6951902868805395
+  },
+  {
+   "id": "YvDII2BwQKE_350",
+   "ok": true,
+   "median_err": 1.2839650330574428,
+   "max_err": 2.8506776675366505
+  },
+  {
+   "id": "ifUIReZTOmI_1050",
+   "ok": true,
+   "median_err": 37.05539929197806,
+   "max_err": 47.243754794793105
+  },
+  {
+   "id": "SzlcdL2kfBM_850",
+   "ok": true,
+   "median_err": 1.1557931833898025,
+   "max_err": 2.6885017817611474
+  },
+  {
+   "id": "8iUbr7o5v2w_1400",
+   "ok": true,
+   "median_err": 0.9929034075868866,
+   "max_err": 2.747798186847854
+  },
+  {
+   "id": "3qrv8caSRqE_1950",
+   "ok": true,
+   "median_err": 1.6551270185432672,
+   "max_err": 8.074154526206156
+  },
+  {
+   "id": "V-nCyiVkZpg_650",
+   "ok": true,
+   "median_err": 2.1539731613843265,
+   "max_err": 2.66839592039054
+  },
+  {
+   "id": "cDzdc6J3jWs_1800",
+   "ok": true,
+   "median_err": 2.0373989116311497,
+   "max_err": 3.341574103111708
+  },
+  {
+   "id": "Cj0dZQuv2gM_3350",
+   "ok": true,
+   "median_err": 336.3119798845919,
+   "max_err": 1236.5049524742606
+  },
+  {
+   "id": "5mQ2TFr1Aus_2650",
+   "ok": true,
+   "median_err": 133.82242531688013,
+   "max_err": 234.47392085891008
+  },
+  {
+   "id": "SkwsY9IQzMo_750",
+   "ok": true,
+   "median_err": 45.63903103935225,
+   "max_err": 65.67630684335268
+  },
+  {
+   "id": "zYYHJY0NsUA_1300",
+   "ok": true,
+   "median_err": 2.2029711749346204,
+   "max_err": 4.136754065096235
+  },
+  {
+   "id": "66QTrJU0A8A_2600",
+   "ok": true,
+   "median_err": 2.470704184366359,
+   "max_err": 3.867922264908817
+  },
+  {
+   "id": "V6NR0NAN_cA_850",
+   "ok": true,
+   "median_err": 57.5566666315751,
+   "max_err": 73.23005998287869
+  },
+  {
+   "id": "0SCwfqgiCvE_650",
+   "ok": true,
+   "median_err": 57.01308759830026,
+   "max_err": 107.06139219825026
+  },
+  {
+   "id": "fn2pc7QFmXQ_50",
+   "ok": true,
+   "median_err": 0.821588762318775,
+   "max_err": 1.2450081382247506
+  },
+  {
+   "id": "M0IgVgbRhD8_850",
+   "ok": true,
+   "median_err": 300.73639517575737,
+   "max_err": 4030.0681608939462
+  },
+  {
+   "id": "D_Mut79yoEQ_300",
+   "ok": true,
+   "median_err": 1.748750246014862,
+   "max_err": 3.486369797202811
+  },
+  {
+   "id": "WbM-v_vc4eQ_300",
+   "ok": true,
+   "median_err": 1.3200094536618265,
+   "max_err": 3.998639379796531
+  },
+  {
+   "id": "n75ic2FWxXs_1700",
+   "ok": true,
+   "median_err": 2.037433573062315,
+   "max_err": 5.273957616417759
+  },
+  {
+   "id": "2tMw3eEH1-w_50",
+   "ok": true,
+   "median_err": 3.7462637075064604,
+   "max_err": 5.2357815515855615
+  },
+  {
+   "id": "eLWsgheI_OM_300",
+   "ok": true,
+   "median_err": 19.093840384873864,
+   "max_err": 26.031250894452217
+  },
+  {
+   "id": "rnTGcDK6JvY_3000",
+   "ok": true,
+   "median_err": 2.383289132270346,
+   "max_err": 5.225969562231746
+  },
+  {
+   "id": "xGYkRnpL-R8_1650",
+   "ok": true,
+   "median_err": 125.10494220448847,
+   "max_err": 231.1362962337996
+  },
+  {
+   "id": "KqgYIG7byI4_1350",
+   "ok": true,
+   "median_err": 1.4628959175097718,
+   "max_err": 2.561822403200023
+  },
+  {
+   "id": "xAs-rxSjiHI_1550",
+   "ok": true,
+   "median_err": 2.5090168150097,
+   "max_err": 5.916052948831565
+  },
+  {
+   "id": "QszoUKyCOHo_350",
+   "ok": true,
+   "median_err": 2.1739093164002616,
+   "max_err": 4.77381651993557
+  },
+  {
+   "id": "KC7rcADX13I_1100",
+   "ok": true,
+   "median_err": 1.4091392070212436,
+   "max_err": 6.203969342210457
+  },
+  {
+   "id": "_7UfL2egoN0_300",
+   "ok": true,
+   "median_err": 1.4243804436274827,
+   "max_err": 5.423265529681777
+  },
+  {
+   "id": "muLVX6pLJKs_450",
+   "ok": true,
+   "median_err": 2.8796558808546595,
+   "max_err": 10.272498906180562
+  },
+  {
+   "id": "PhlF7vLBCsA_1550",
+   "ok": true,
+   "median_err": 31.132596080606092,
+   "max_err": 46.21654540449332
+  },
+  {
+   "id": "LEm9gYkJfnY_100",
+   "ok": true,
+   "median_err": 2.3718337492146464,
+   "max_err": 7.381437433494614
+  },
+  {
+   "id": "a3zcS2TdvVM_450",
+   "ok": true,
+   "median_err": 1.3574432202626527,
+   "max_err": 3.618419868257825
+  },
+  {
+   "id": "VfGp3hY9N7A_1400",
+   "ok": true,
+   "median_err": 1.5356210496174392,
+   "max_err": 4.597600628275127
+  },
+  {
+   "id": "PIpT0JzKjRA_50",
+   "ok": true,
+   "median_err": 1.7692345449579268,
+   "max_err": 4.596577598412643
+  },
+  {
+   "id": "Cbge5ffGZyk_1250",
+   "ok": true,
+   "median_err": 1.793404071958835,
+   "max_err": 8.412042706515761
+  },
+  {
+   "id": "upIcj3IJ70o_450",
+   "ok": true,
+   "median_err": 1.1742761119025837,
+   "max_err": 4.796738611025721
+  },
+  {
+   "id": "DZcm4LpOWUE_450",
+   "ok": true,
+   "median_err": 3.2449406832857255,
+   "max_err": 6.459088381258092
+  },
+  {
+   "id": "zVPe83ohIf4_3450",
+   "ok": true,
+   "median_err": 1.454715941097338,
+   "max_err": 3.4457479436304417
+  },
+  {
+   "id": "Pg_pMaGiB_M_1700",
+   "ok": true,
+   "median_err": 1.0029123561978557,
+   "max_err": 2.4875678805836445
+  },
+  {
+   "id": "DqTSAVq6-eo_1300",
+   "ok": true,
+   "median_err": 1.4478619712260152,
+   "max_err": 7.170982126152433
+  },
+  {
+   "id": "VZwuVsgQN3Q_550",
+   "ok": true,
+   "median_err": 129.91644343179402,
+   "max_err": 216.0049616337175
+  },
+  {
+   "id": "JNKp7sCdQlY_1550",
+   "ok": true,
+   "median_err": 1.8667556308842872,
+   "max_err": 2.7079187576064863
+  },
+  {
+   "id": "5GFMhlMoqUs_300",
+   "ok": true,
+   "median_err": 20.683856862497343,
+   "max_err": 27.81968827777577
+  },
+  {
+   "id": "8QwGLxdSSRo_900",
+   "ok": true,
+   "median_err": 2.391466825604073,
+   "max_err": 6.16771431228442
+  },
+  {
+   "id": "Rhy4duhSWXE_2050",
+   "ok": true,
+   "median_err": 2.863006813688593,
+   "max_err": 5.140471287683305
+  },
+  {
+   "id": "n75ic2FWxXs_1900",
+   "ok": true,
+   "median_err": 1.985779214731332,
+   "max_err": 5.273957616417759
+  },
+  {
+   "id": "Kisf0Zj_7bE_2250",
+   "ok": true,
+   "median_err": 0.883495689165293,
+   "max_err": 4.352405413638367
+  },
+  {
+   "id": "Kisf0Zj_7bE_1950",
+   "ok": true,
+   "median_err": 1.124206981341445,
+   "max_err": 3.8236542601044707
+  },
+  {
+   "id": "9WXtuyg9xb0_150",
+   "ok": true,
+   "median_err": 1.0345330014933924,
+   "max_err": 5.078101435246505
+  },
+  {
+   "id": "v8ToNGkxnZ4_1150",
+   "ok": true,
+   "median_err": 1.607665491079745,
+   "max_err": 2.1502610792902663
+  },
+  {
+   "id": "EGNzUxd8Les_600",
+   "ok": true,
+   "median_err": 2.007779760840823,
+   "max_err": 4.568900286397229
+  },
+  {
+   "id": "1TYadVk-pZk_1150",
+   "ok": true,
+   "median_err": 1.4176311278555405,
+   "max_err": 9.111914143992358
+  },
+  {
+   "id": "WB7xSyhcc1o_1250",
+   "ok": true,
+   "median_err": 1.055289059571078,
+   "max_err": 2.9475233624221775
+  },
+  {
+   "id": "fq5P8JpK38Q_1550",
+   "ok": true,
+   "median_err": 117.2410003122052,
+   "max_err": 567.3949865755696
+  },
+  {
+   "id": "oWZ5j9WwOw8_450",
+   "ok": true,
+   "median_err": 2.1847262779206287,
+   "max_err": 6.8001201048579585
+  },
+  {
+   "id": "UZUF1qO10F4_150",
+   "ok": true,
+   "median_err": 0.7642075138899995,
+   "max_err": 1.5943173042195633
+  },
+  {
+   "id": "SkwsY9IQzMo_1100",
+   "ok": true,
+   "median_err": 1.761262617258752,
+   "max_err": 3.5393706990649236
+  },
+  {
+   "id": "vvhMm3QGPYI_1200",
+   "ok": true,
+   "median_err": 1.2627863694406563,
+   "max_err": 1.7561974904144964
+  },
+  {
+   "id": "hUXknz-iP-k_100",
+   "ok": true,
+   "median_err": 2.028569193910137,
+   "max_err": 4.3406102758580785
+  },
+  {
+   "id": "x96EAthAIqY_3200",
+   "ok": true,
+   "median_err": 1.6615911685011229,
+   "max_err": 2.165267728956681
+  },
+  {
+   "id": "Kisf0Zj_7bE_2600",
+   "ok": true,
+   "median_err": 1.2560183384766006,
+   "max_err": 1.7587143118751032
+  },
+  {
+   "id": "UQg_emi_FuA_200",
+   "ok": true,
+   "median_err": 1.1721036744742668,
+   "max_err": 3.722347637938695
+  },
+  {
+   "id": "SzlcdL2kfBM_1650",
+   "ok": true,
+   "median_err": 1.5816678382447344,
+   "max_err": 3.1460506058119964
+  },
+  {
+   "id": "unhchQqmD8E_600",
+   "ok": true,
+   "median_err": 1.0293964947901686,
+   "max_err": 4.315578191961997
+  },
+  {
+   "id": "EkKzez3ubVE_2700",
+   "ok": true,
+   "median_err": 2.124739896872132,
+   "max_err": 3.4215494887059763
+  },
+  {
+   "id": "L_nXP3v_DA8_250",
+   "ok": true,
+   "median_err": 1.7183542898269963,
+   "max_err": 3.2443425326720865
+  },
+  {
+   "id": "n8k4CxVK3Xc_50",
+   "ok": true,
+   "median_err": 1.5110249011245203,
+   "max_err": 2.6699924041700083
+  },
+  {
+   "id": "-34oYneHVGg_1700",
+   "ok": true,
+   "median_err": 37.53321978963251,
+   "max_err": 41.34783272083552
+  },
+  {
+   "id": "7qCfURaFMpQ_1100",
+   "ok": true,
+   "median_err": 156.5315084679453,
+   "max_err": 152179.6620455789
+  },
+  {
+   "id": "x96EAthAIqY_3250",
+   "ok": true,
+   "median_err": 1.294374176565988,
+   "max_err": 2.2131169703900544
+  },
+  {
+   "id": "VeqHgVEmckE_350",
+   "ok": true,
+   "median_err": 1.6565666385334008,
+   "max_err": 3.6703133300248885
+  },
+  {
+   "id": "w8isa53I1k0_1350",
+   "ok": true,
+   "median_err": 2.9882987219747053,
+   "max_err": 4.254447861294698
+  },
+  {
+   "id": "WwzKVi2C_kk_1600",
+   "ok": true,
+   "median_err": 0.8711872451255505,
+   "max_err": 4.1772312766803195
+  },
+  {
+   "id": "XVf2CPo01o0_200",
+   "ok": true,
+   "median_err": 1.9325442411455451,
+   "max_err": 4.49056922802065
+  },
+  {
+   "id": "CzMrh40Wit8_1150",
+   "ok": true,
+   "median_err": 3.0289236507675747,
+   "max_err": 4.790395782630465
+  },
+  {
+   "id": "G749JgIp_A0_2650",
+   "ok": true,
+   "median_err": 2.120784148564995,
+   "max_err": 3.9889780066950515
+  },
+  {
+   "id": "iHIsWEdpfxE_1450",
+   "ok": true,
+   "median_err": 3.995279826856167,
+   "max_err": 5.236779698675248
+  },
+  {
+   "id": "tgqjyAVOQ7k_1550",
+   "ok": true,
+   "median_err": 51.87213663040602,
+   "max_err": 75.6083448403415
+  },
+  {
+   "id": "yBHbpO8m1X0_3650",
+   "ok": true,
+   "median_err": 173.87527397990172,
+   "max_err": 670.4374009124502
+  },
+  {
+   "id": "OcCWjtmkJ9Q_1400",
+   "ok": true,
+   "median_err": 2.094606242271632,
+   "max_err": 5.997042111224007
+  },
+  {
+   "id": "1O3BlUL3Ox8_100",
+   "ok": true,
+   "median_err": 3.558302248807947,
+   "max_err": 8.34066884710685
+  },
+  {
+   "id": "v8ToNGkxnZ4_1900",
+   "ok": true,
+   "median_err": 196.01896580567148,
+   "max_err": 212.0171611119132
+  },
+  {
+   "id": "xW_ft7CuW2M_1500",
+   "ok": true,
+   "median_err": 1.1759077575349053,
+   "max_err": 3.774829527147339
+  },
+  {
+   "id": "Sn10AdKSCyw_650",
+   "ok": true,
+   "median_err": 1.6107304312708033,
+   "max_err": 8.031457274488952
+  },
+  {
+   "id": "RPwWhEHlrSs_700",
+   "ok": true,
+   "median_err": 6.632292369518314,
+   "max_err": 10.022909806495605
+  },
+  {
+   "id": "_22eJvtP_lc_1650",
+   "ok": true,
+   "median_err": 16.087275273135212,
+   "max_err": 25.960834979181886
+  },
+  {
+   "id": "tm_ZQXO9-HA_550",
+   "ok": true,
+   "median_err": 1.2528845217459277,
+   "max_err": 3.485118577872483
+  },
+  {
+   "id": "9Tpef3_abKU_2750",
+   "ok": true,
+   "median_err": 1.0997700194348612,
+   "max_err": 6.230242946536812
+  },
+  {
+   "id": "l3Eu9pokSQs_1250",
+   "ok": true,
+   "median_err": 1.0943391922831955,
+   "max_err": 2.660675553845993
+  },
+  {
+   "id": "1RYdYTP1uZg_700",
+   "ok": true,
+   "median_err": 1.6420145480094188,
+   "max_err": 3.3615987737495603
+  },
+  {
+   "id": "ZtlEGsl9Odo_350",
+   "ok": true,
+   "median_err": 1.2172404108886403,
+   "max_err": 3.74845806281369
+  },
+  {
+   "id": "ifUIReZTOmI_950",
+   "ok": true,
+   "median_err": 35.89540942089931,
+   "max_err": 41.64958643515036
+  },
+  {
+   "id": "R8vCSPVDL_M_1400",
+   "ok": true,
+   "median_err": 0.8717861443383176,
+   "max_err": 2.4046446041138183
+  },
+  {
+   "id": "nAs9MGeIAtg_2000",
+   "ok": true,
+   "median_err": 1.2919537288773677,
+   "max_err": 2.742169455601982
+  },
+  {
+   "id": "0Ke1MYdxsgg_500",
+   "ok": true,
+   "median_err": 1.6599777791657324,
+   "max_err": 3.4797951956518887
+  },
+  {
+   "id": "EgLtKs5HiUk_1600",
+   "ok": true,
+   "median_err": 378.3215992790853,
+   "max_err": 1785.8505775658243
+  },
+  {
+   "id": "kkFSiNPzU40_400",
+   "ok": true,
+   "median_err": 194.0277393272798,
+   "max_err": 250.07741150905292
+  },
+  {
+   "id": "8iUbr7o5v2w_1950",
+   "ok": true,
+   "median_err": 1.0873729129239547,
+   "max_err": 6.014520532315944
+  },
+  {
+   "id": "x96EAthAIqY_2600",
+   "ok": true,
+   "median_err": 2.5749400886367475,
+   "max_err": 4.948892194450899
+  },
+  {
+   "id": "144Pb0S6UDg_1950",
+   "ok": true,
+   "median_err": 90.20073330237864,
+   "max_err": 349.8541083734213
+  },
+  {
+   "id": "0Ke1MYdxsgg_100",
+   "ok": true,
+   "median_err": 2.3845977585699165,
+   "max_err": 10.005516753630095
+  },
+  {
+   "id": "HYzDXejihys_700",
+   "ok": true,
+   "median_err": 1.399056874408172,
+   "max_err": 2.7905683986511103
+  },
+  {
+   "id": "XloXibeMOI8_2100",
+   "ok": true,
+   "median_err": 1.5423345475818242,
+   "max_err": 4.332006567253039
+  },
+  {
+   "id": "YTf2EcDQl9U_550",
+   "ok": true,
+   "median_err": 1.760614987265916,
+   "max_err": 5.9783435008446535
+  },
+  {
+   "id": "Kii5XO_j5Wc_1700",
+   "ok": true,
+   "median_err": 2.65663668477693,
+   "max_err": 4.4088120707602245
+  },
+  {
+   "id": "TcnJe6ZP_tI_1350",
+   "ok": true,
+   "median_err": 1.4825683873655038,
+   "max_err": 3.0504947733134062
+  },
+  {
+   "id": "rnTGcDK6JvY_2000",
+   "ok": true,
+   "median_err": 2.480736117114229,
+   "max_err": 3.77724307871113
+  },
+  {
+   "id": "VlaRWWVEVLA_700",
+   "ok": true,
+   "median_err": 2.164598915722927,
+   "max_err": 9.651208952870824
+  },
+  {
+   "id": "91qZ6E3gQkA_400",
+   "ok": true,
+   "median_err": 75.84802648400762,
+   "max_err": 106.35194114635766
+  },
+  {
+   "id": "UKAkpm9GpJg_1350",
+   "ok": true,
+   "median_err": 2.0574561230120745,
+   "max_err": 5.830456677992728
+  },
+  {
+   "id": "26U1ie8eb7w_1550",
+   "ok": true,
+   "median_err": 151.71592536313972,
+   "max_err": 290.9282813278162
+  },
+  {
+   "id": "VeqHgVEmckE_1450",
+   "ok": true,
+   "median_err": 0.6533616140467418,
+   "max_err": 2.563451998723103
+  },
+  {
+   "id": "ZrV_sTDYEmY_1150",
+   "ok": true,
+   "median_err": 49.592784763228984,
+   "max_err": 70.08367336701797
+  },
+  {
+   "id": "h1JJqKAFthw_50",
+   "ok": true,
+   "median_err": 228.19017075627397,
+   "max_err": 3692.1093960100334
+  },
+  {
+   "id": "GsyM72flP5s_400",
+   "ok": true,
+   "median_err": 2.037857240375185,
+   "max_err": 3.5832157637871664
+  },
+  {
+   "id": "m3CRQncm_WI_1650",
+   "ok": true,
+   "median_err": 3.0666397198195012,
+   "max_err": 9.15938851836088
+  },
+  {
+   "id": "e3vo1xfLnOg_2500",
+   "ok": true,
+   "median_err": 1.4041389110581046,
+   "max_err": 3.052647107320564
+  },
+  {
+   "id": "epnFtxYto_U_1900",
+   "ok": true,
+   "median_err": 1.4995873676400038,
+   "max_err": 4.124889331327104
+  },
+  {
+   "id": "ATT3Z-HIk7c_650",
+   "ok": true,
+   "median_err": 1.1422295030174405,
+   "max_err": 3.624637145885646
+  },
+  {
+   "id": "bMMueLic82A_1300",
+   "ok": true,
+   "median_err": 2.109125500869161,
+   "max_err": 4.101075593438243
+  },
+  {
+   "id": "El_4R86SlEI_2050",
+   "ok": true,
+   "median_err": 0.9065707353779409,
+   "max_err": 3.406047897443032
+  },
+  {
+   "id": "fq5P8JpK38Q_150",
+   "ok": true,
+   "median_err": 2.173493803547863,
+   "max_err": 4.097149041956543
+  },
+  {
+   "id": "FNpUV1DFUxU_800",
+   "ok": true,
+   "median_err": 2.1386325275157114,
+   "max_err": 3.936214331095195
+  },
+  {
+   "id": "CzMrh40Wit8_150",
+   "ok": true,
+   "median_err": 1.175020927274855,
+   "max_err": 3.8624530197038975
+  },
+  {
+   "id": "iwnownonW6s_1700",
+   "ok": true,
+   "median_err": 0.8889473606923075,
+   "max_err": 2.0612680509220183
+  },
+  {
+   "id": "jZJeai1DJbA_1650",
+   "ok": true,
+   "median_err": 1.8641093083224407,
+   "max_err": 3.3334688165386486
+  },
+  {
+   "id": "2X6W0XXwpjU_150",
+   "ok": true,
+   "median_err": 2.671438062415758,
+   "max_err": 5.453029192662808
+  },
+  {
+   "id": "zNpPclKX9RQ_800",
+   "ok": true,
+   "median_err": 1.3675442870014576,
+   "max_err": 2.8799020221720357
+  },
+  {
+   "id": "KSmhAp3k6_M_1300",
+   "ok": true,
+   "median_err": 3.174192605446482,
+   "max_err": 5.07719666973343
+  },
+  {
+   "id": "6_yJNU_WYag_950",
+   "ok": true,
+   "median_err": 1.5992243831086093,
+   "max_err": 5.857313198900654
+  },
+  {
+   "id": "3xr9-4NUS7k_150",
+   "ok": true,
+   "median_err": 1.9933542743281851,
+   "max_err": 5.517871199379166
+  },
+  {
+   "id": "UZUF1qO10F4_2950",
+   "ok": true,
+   "median_err": 130.4449463490394,
+   "max_err": 222.32412564840484
+  },
+  {
+   "id": "JKVxPZ3pMXQ_950",
+   "ok": true,
+   "median_err": 1.82180566058722,
+   "max_err": 5.968698029243244
+  },
+  {
+   "id": "4brSVtMMWi4_950",
+   "ok": true,
+   "median_err": 2.305958089753033,
+   "max_err": 10.530181672376951
+  },
+  {
+   "id": "oTsZKnpPiRw_550",
+   "ok": true,
+   "median_err": 2.7640903090871403,
+   "max_err": 5.160529719536946
+  },
+  {
+   "id": "zIYKNlgczhM_800",
+   "ok": true,
+   "median_err": 1.439498937868529,
+   "max_err": 2.8619300693500285
+  },
+  {
+   "id": "-0M6ixK7aIU_1600",
+   "ok": true,
+   "median_err": 1.8046063407300026,
+   "max_err": 5.926519807215256
+  },
+  {
+   "id": "R0qg6mw_jeQ_3900",
+   "ok": true,
+   "median_err": 1.4414243059730478,
+   "max_err": 2.516475396637136
+  },
+  {
+   "id": "VeqHgVEmckE_1550",
+   "ok": true,
+   "median_err": 1.161869481672428,
+   "max_err": 4.230947530901283
+  },
+  {
+   "id": "Et49wANUcuc_1500",
+   "ok": true,
+   "median_err": 1.9610576570741307,
+   "max_err": 6.571851188978086
+  },
+  {
+   "id": "UxYDI_6pTaE_50",
+   "ok": true,
+   "median_err": 104.64396907118677,
+   "max_err": 253.90012069215646
+  },
+  {
+   "id": "2OU5fmTYa7o_1050",
+   "ok": true,
+   "median_err": 2.236452215100043,
+   "max_err": 4.481673586023414
+  },
+  {
+   "id": "3xr9-4NUS7k_2950",
+   "ok": true,
+   "median_err": 2.0617009842435223,
+   "max_err": 4.651350924593556
+  },
+  {
+   "id": "W5iN1Cs6_PQ_1500",
+   "ok": true,
+   "median_err": 1.7375800918900874,
+   "max_err": 3.6395739415633632
+  },
+  {
+   "id": "MUjxUJ7Ycvw_300",
+   "ok": true,
+   "median_err": 1.8468527245989395,
+   "max_err": 3.7098231930427863
+  },
+  {
+   "id": "ud1dfBJ5EcA_1850",
+   "ok": true,
+   "median_err": 1.3690364083820796,
+   "max_err": 3.4369154062763534
+  },
+  {
+   "id": "vRqtlLFZBfU_1950",
+   "ok": true,
+   "median_err": 2.605783540393565,
+   "max_err": 4.095167339957924
+  },
+  {
+   "id": "yBHbpO8m1X0_2900",
+   "ok": true,
+   "median_err": 4.561460254551953,
+   "max_err": 27.01522704350129
+  },
+  {
+   "id": "Ox-_53Qq3-s_450",
+   "ok": true,
+   "median_err": 2.332171245110988,
+   "max_err": 2.8337276804442135
+  },
+  {
+   "id": "tL1T1hukEHU_3550",
+   "ok": true,
+   "median_err": 2.0220956305513367,
+   "max_err": 2.9675989088937516
+  },
+  {
+   "id": "D_Mut79yoEQ_1650",
+   "ok": true,
+   "median_err": 1.4970341959940026,
+   "max_err": 4.900574712232827
+  },
+  {
+   "id": "W5iN1Cs6_PQ_2950",
+   "ok": true,
+   "median_err": 1.0145879410347272,
+   "max_err": 5.939986577898243
+  },
+  {
+   "id": "oxaylunY_hc_850",
+   "ok": true,
+   "median_err": 7.719275433303569,
+   "max_err": 16.721124576105655
+  },
+  {
+   "id": "Kisf0Zj_7bE_3050",
+   "ok": true,
+   "median_err": 180.90195454356655,
+   "max_err": 1041.4064385514043
+  },
+  {
+   "id": "8iUbr7o5v2w_1300",
+   "ok": true,
+   "median_err": 1.0804189425592048,
+   "max_err": 2.900136457341199
+  },
+  {
+   "id": "ZoyiZXIb0Jc_1850",
+   "ok": true,
+   "median_err": 96.90306000705243,
+   "max_err": 160.81383777782474
+  },
+  {
+   "id": "624uPsKyaHQ_1100",
+   "ok": true,
+   "median_err": 2.464425323476892,
+   "max_err": 4.022234016524017
+  },
+  {
+   "id": "V-nCyiVkZpg_550",
+   "ok": true,
+   "median_err": 2.2958946398638047,
+   "max_err": 2.816713525097573
+  },
+  {
+   "id": "xAs-rxSjiHI_2800",
+   "ok": true,
+   "median_err": 2.475819479361041,
+   "max_err": 4.443312206849784
+  },
+  {
+   "id": "7qCfURaFMpQ_250",
+   "ok": true,
+   "median_err": 18.69850737666732,
+   "max_err": 33.0171899859983
+  },
+  {
+   "id": "_CT7KRej9AY_1650",
+   "ok": true,
+   "median_err": 1.0808572254316409,
+   "max_err": 3.9437271391497095
+  },
+  {
+   "id": "ACGdNqYBhRU_1200",
+   "ok": true,
+   "median_err": 2.187497252642516,
+   "max_err": 5.028199478319624
+  },
+  {
+   "id": "d-jSdHhbY7I_300",
+   "ok": true,
+   "median_err": 0.8815062214583376,
+   "max_err": 4.005660391031791
+  },
+  {
+   "id": "qtldNQzZJpI_2250",
+   "ok": true,
+   "median_err": 3.7198697946603874,
+   "max_err": 4.3267100759714685
+  },
+  {
+   "id": "E3iMgC0-Hxw_1200",
+   "ok": true,
+   "median_err": 1.3086034202096242,
+   "max_err": 5.401223457227334
+  },
+  {
+   "id": "VeqHgVEmckE_1900",
+   "ok": true,
+   "median_err": 1.0923110223507801,
+   "max_err": 3.97802512951206
+  },
+  {
+   "id": "zYYHJY0NsUA_1550",
+   "ok": true,
+   "median_err": 3.099058157787864,
+   "max_err": 5.548450851870612
+  },
+  {
+   "id": "xW_ft7CuW2M_100",
+   "ok": true,
+   "median_err": 1.1513559212288293,
+   "max_err": 7.852323918488697
+  },
+  {
+   "id": "3jlGNZpQ6Uw_450",
+   "ok": true,
+   "median_err": 1.3365236363436002,
+   "max_err": 4.423455242095782
+  },
+  {
+   "id": "qBW-gEsV9nU_100",
+   "ok": true,
+   "median_err": 1.739279494735782,
+   "max_err": 3.6819301773893356
+  },
+  {
+   "id": "L_nXP3v_DA8_800",
+   "ok": true,
+   "median_err": 1.8207435576229867,
+   "max_err": 5.79960135252692
+  },
+  {
+   "id": "dEsWEIct7Fk_1450",
+   "ok": true,
+   "median_err": 1.6858443101977831,
+   "max_err": 4.214834868479883
+  },
+  {
+   "id": "-5zNAhwRoPE_2650",
+   "ok": true,
+   "median_err": 2.1234941423845246,
+   "max_err": 8.029438879052401
+  },
+  {
+   "id": "fn2pc7QFmXQ_1600",
+   "ok": true,
+   "median_err": 3.516352325102414,
+   "max_err": 7.141665063644277
+  },
+  {
+   "id": "M0IgVgbRhD8_1600",
+   "ok": true,
+   "median_err": 44.47588705418299,
+   "max_err": 61.737199119704634
+  },
+  {
+   "id": "9Tpef3_abKU_3300",
+   "ok": true,
+   "median_err": 1.5641858972049594,
+   "max_err": 6.311150707635968
+  },
+  {
+   "id": "2eYLPE3_kxI_250",
+   "ok": true,
+   "median_err": 1.4897955960367748,
+   "max_err": 4.562878234129752
+  },
+  {
+   "id": "p2NkaqziCsQ_650",
+   "ok": true,
+   "median_err": 1.9336169527037943,
+   "max_err": 5.987946855150375
+  },
+  {
+   "id": "oxaylunY_hc_750",
+   "ok": true,
+   "median_err": 7.719275433303569,
+   "max_err": 17.597857971415234
+  },
+  {
+   "id": "7kIDkiQQo9Q_1050",
+   "ok": true,
+   "median_err": 1.3380488420234689,
+   "max_err": 3.7270692475379663
+  },
+  {
+   "id": "kyeAWP2KHRM_350",
+   "ok": true,
+   "median_err": 2.313035841038591,
+   "max_err": 8.146163477844288
+  },
+  {
+   "id": "SzlcdL2kfBM_4100",
+   "ok": true,
+   "median_err": 1.20511436384596,
+   "max_err": 2.8763385322552013
+  },
+  {
+   "id": "ru2ikgJUuRE_350",
+   "ok": true,
+   "median_err": 188.6928947682788,
+   "max_err": 222.36901404204875
+  },
+  {
+   "id": "Ut3N6Bs9tKw_750",
+   "ok": true,
+   "median_err": 2.3531948370189717,
+   "max_err": 5.458117631977074
+  },
+  {
+   "id": "NeHvxtGxj7s_100",
+   "ok": true,
+   "median_err": 2.167752055838085,
+   "max_err": 5.1386163322259115
+  },
+  {
+   "id": "fq5P8JpK38Q_1050",
+   "ok": true,
+   "median_err": 1.235170119912497,
+   "max_err": 5.253182472745854
+  },
+  {
+   "id": "_Itl2z9fUQA_700",
+   "ok": true,
+   "median_err": 2.71521118419851,
+   "max_err": 6.018675944322185
+  },
+  {
+   "id": "CzMrh40Wit8_400",
+   "ok": true,
+   "median_err": 1.4005846484918556,
+   "max_err": 2.2868020417155983
+  },
+  {
+   "id": "MWmNRmwGOA0_2500",
+   "ok": true,
+   "median_err": 1.6835950520572394,
+   "max_err": 2.9012430008549877
+  },
+  {
+   "id": "t0WOL-1c9sQ_3300",
+   "ok": true,
+   "median_err": 1.1767206677282023,
+   "max_err": 1.575854754665439
+  },
+  {
+   "id": "WbM-v_vc4eQ_2100",
+   "ok": true,
+   "median_err": 0.9594773699541984,
+   "max_err": 4.04645915290122
+  },
+  {
+   "id": "f5E0DoReArA_250",
+   "ok": true,
+   "median_err": 181.617539166721,
+   "max_err": 224.83559782890794
+  },
+  {
+   "id": "TDYiZ2vV39Y_750",
+   "ok": true,
+   "median_err": 1.6028275857003602,
+   "max_err": 6.697230952323616
+  },
+  {
+   "id": "PhlF7vLBCsA_900",
+   "ok": true,
+   "median_err": 3.356599738556355,
+   "max_err": 5.760872999798079
+  },
+  {
+   "id": "24R8-zWwVUs_900",
+   "ok": true,
+   "median_err": 0.681851963837101,
+   "max_err": 3.9980900172183405
+  },
+  {
+   "id": "TIOFgovBJBw_300",
+   "ok": true,
+   "median_err": 1.86861527714608,
+   "max_err": 3.2270228192814425
+  },
+  {
+   "id": "Q4orRC41Pj0_2800",
+   "ok": true,
+   "median_err": 58.961893500318226,
+   "max_err": 207.55353972418013
+  },
+  {
+   "id": "6nNNyDj9iTs_300",
+   "ok": true,
+   "median_err": 0.8006900157261592,
+   "max_err": 1.808365825395699
+  },
+  {
+   "id": "EF-hx40Q4Mg_700",
+   "ok": true,
+   "median_err": 1.439872665771285,
+   "max_err": 2.142448505709572
+  },
+  {
+   "id": "7hTrLrJwLiw_450",
+   "ok": true,
+   "median_err": 2.037433573062315,
+   "max_err": 5.273957616417759
+  },
+  {
+   "id": "1RYdYTP1uZg_450",
+   "ok": true,
+   "median_err": 3.1395682559576086,
+   "max_err": 8.130619637721045
+  },
+  {
+   "id": "1RYdYTP1uZg_1550",
+   "ok": true,
+   "median_err": 1.385628161242471,
+   "max_err": 2.2086298129826267
+  },
+  {
+   "id": "ZTpdH6MzGC8_1600",
+   "ok": true,
+   "median_err": 116.61544281743215,
+   "max_err": 355.8401515872208
+  },
+  {
+   "id": "hGZlsdvxosc_650",
+   "ok": true,
+   "median_err": 1.8533395417199796,
+   "max_err": 3.9400400337026587
+  },
+  {
+   "id": "T9S8fQHtV7E_100",
+   "ok": true,
+   "median_err": 1.955476927679103,
+   "max_err": 5.090835506669265
+  },
+  {
+   "id": "QhEtahK82z0_1700",
+   "ok": true,
+   "median_err": 1.8719805313769329,
+   "max_err": 3.1910436831047084
+  },
+  {
+   "id": "7hjEYRnDFVY_550",
+   "ok": true,
+   "median_err": 4.169830836639491,
+   "max_err": 7.241427448051487
+  },
+  {
+   "id": "kvCUYJtGZjc_1650",
+   "ok": true,
+   "median_err": 2.723883428838369,
+   "max_err": 4.165227729064329
+  },
+  {
+   "id": "_NJJtDrb928_1800",
+   "ok": true,
+   "median_err": 2.155015104010837,
+   "max_err": 4.674767744766111
+  },
+  {
+   "id": "mhnRBDcZDCU_350",
+   "ok": true,
+   "median_err": 1.9486568265701294,
+   "max_err": 5.164612661694228
+  },
+  {
+   "id": "8QwGLxdSSRo_2650",
+   "ok": true,
+   "median_err": 2.4945263261483746,
+   "max_err": 4.7476320051897725
+  },
+  {
+   "id": "VfGp3hY9N7A_2250",
+   "ok": true,
+   "median_err": 1.1770420691498116,
+   "max_err": 5.7846485246351325
+  },
+  {
+   "id": "UyUATEpRYaU_700",
+   "ok": true,
+   "median_err": 2.3443321307150375,
+   "max_err": 2.862891350748889
+  },
+  {
+   "id": "JDKMB_0TM8k_800",
+   "ok": true,
+   "median_err": 1.3868747984556244,
+   "max_err": 5.896316364714347
+  },
+  {
+   "id": "GHwJBO7cXUs_2950",
+   "ok": true,
+   "median_err": 1.2561935488339897,
+   "max_err": 5.161942536917687
+  },
+  {
+   "id": "E3iMgC0-Hxw_1400",
+   "ok": true,
+   "median_err": 1.9832634982989719,
+   "max_err": 4.974459048766025
+  },
+  {
+   "id": "Et49wANUcuc_2650",
+   "ok": true,
+   "median_err": 2.0068206146018857,
+   "max_err": 3.517600355888081
+  },
+  {
+   "id": "wBxPeCg_o6Y_3250",
+   "ok": true,
+   "median_err": 2.223697087700205,
+   "max_err": 3.6187027328445462
+  },
+  {
+   "id": "pE_75IXh0O8_1500",
+   "ok": true,
+   "median_err": 2.712598521006422,
+   "max_err": 4.117438077801783
+  },
+  {
+   "id": "LqG7D76UmE0_150",
+   "ok": true,
+   "median_err": 228.98632135026958,
+   "max_err": 261.5819072926321
+  },
+  {
+   "id": "RZ5R-0MmPns_2350",
+   "ok": true,
+   "median_err": 1.3441386778747741,
+   "max_err": 2.1514358830387788
+  },
+  {
+   "id": "Kisf0Zj_7bE_300",
+   "ok": true,
+   "median_err": 0.9816379587140933,
+   "max_err": 2.3139320896880777
+  },
+  {
+   "id": "S0Gn0tZQ-jg_400",
+   "ok": true,
+   "median_err": 1.4257287079693637,
+   "max_err": 2.90535801766975
+  },
+  {
+   "id": "Rhy4duhSWXE_400",
+   "ok": true,
+   "median_err": 1.9496084918797676,
+   "max_err": 5.236120350867466
+  },
+  {
+   "id": "eLWsgheI_OM_200",
+   "ok": true,
+   "median_err": 20.287519380465287,
+   "max_err": 28.645224204562396
+  },
+  {
+   "id": "X3YkUB-L9nk_3300",
+   "ok": true,
+   "median_err": 1.6622593110398995,
+   "max_err": 5.1045826769427665
+  },
+  {
+   "id": "PIpT0JzKjRA_1750",
+   "ok": true,
+   "median_err": 2.177568157584275,
+   "max_err": 4.640939699968848
+  },
+  {
+   "id": "ADImtY7vtrM_300",
+   "ok": true,
+   "median_err": 0.4572996881247186,
+   "max_err": 2.4010258745106845
+  },
+  {
+   "id": "ud1dfBJ5EcA_4300",
+   "ok": true,
+   "median_err": 1.7665000635107186,
+   "max_err": 4.8073424077202045
+  },
+  {
+   "id": "E3iMgC0-Hxw_500",
+   "ok": true,
+   "median_err": 2.2664451571159265,
+   "max_err": 5.859361429751668
+  },
+  {
+   "id": "wMjFLZGBBho_750",
+   "ok": true,
+   "median_err": 30.90485279367744,
+   "max_err": 39.23153254069492
+  },
+  {
+   "id": "tgqjyAVOQ7k_950",
+   "ok": true,
+   "median_err": 52.43547015338054,
+   "max_err": 75.35855536809807
+  },
+  {
+   "id": "22gv4Rnezno_1150",
+   "ok": true,
+   "median_err": 145.128998917309,
+   "max_err": 237.6585397082347
+  },
+  {
+   "id": "CWYyHLCD8fY_600",
+   "ok": true,
+   "median_err": 601.8640531706124,
+   "max_err": 8050.472613847699
+  },
+  {
+   "id": "ATT3Z-HIk7c_800",
+   "ok": true,
+   "median_err": 2.390709628825975,
+   "max_err": 5.13536467865713
+  },
+  {
+   "id": "22gv4Rnezno_100",
+   "ok": true,
+   "median_err": 142.94678045795692,
+   "max_err": 236.41469363267245
+  },
+  {
+   "id": "RxMA1YEocdk_600",
+   "ok": true,
+   "median_err": 2.8172529175000194,
+   "max_err": 4.011320962846353
+  },
+  {
+   "id": "k8WsuGXJM1w_400",
+   "ok": true,
+   "median_err": 1.718960178403022,
+   "max_err": 8.439200724773022
+  },
+  {
+   "id": "S4KCoPGHRt0_850",
+   "ok": true,
+   "median_err": 2.800366310479245,
+   "max_err": 6.620642398949407
+  },
+  {
+   "id": "ZoyiZXIb0Jc_50",
+   "ok": true,
+   "median_err": 104.19504550933289,
+   "max_err": 293.9997547088189
+  },
+  {
+   "id": "_NJJtDrb928_800",
+   "ok": true,
+   "median_err": 0.9734442709667968,
+   "max_err": 3.0228033257148414
+  },
+  {
+   "id": "GsyM72flP5s_2500",
+   "ok": true,
+   "median_err": 2.6979619380190254,
+   "max_err": 6.147906948876515
+  },
+  {
+   "id": "3_2qe9xXnuw_1350",
+   "ok": true,
+   "median_err": 143.04772744947155,
+   "max_err": 248.0219326826676
+  },
+  {
+   "id": "a0MPorVoT_k_400",
+   "ok": true,
+   "median_err": 51.59568142923899,
+   "max_err": 127.6014776769805
+  },
+  {
+   "id": "SzlcdL2kfBM_2450",
+   "ok": true,
+   "median_err": 1.909224960279634,
+   "max_err": 2.896412724712978
+  },
+  {
+   "id": "0Ke1MYdxsgg_1350",
+   "ok": true,
+   "median_err": 1.7391997422229752,
+   "max_err": 4.578107417163584
+  },
+  {
+   "id": "Drr1gdZjcRs_200",
+   "ok": true,
+   "median_err": 1.725134832122888,
+   "max_err": 3.541747235810708
+  },
+  {
+   "id": "TDYiZ2vV39Y_850",
+   "ok": true,
+   "median_err": 0.6648304421509728,
+   "max_err": 4.145197592712865
+  },
+  {
+   "id": "0Ke1MYdxsgg_2150",
+   "ok": true,
+   "median_err": 0.8129551236227817,
+   "max_err": 3.8111840733531834
+  },
+  {
+   "id": "zYYHJY0NsUA_350",
+   "ok": true,
+   "median_err": 1.2551879985933914,
+   "max_err": 3.6559638147759204
+  },
+  {
+   "id": "UQg_emi_FuA_250",
+   "ok": true,
+   "median_err": 2.1746304079495165,
+   "max_err": 4.563709939761852
+  },
+  {
+   "id": "zYYHJY0NsUA_600",
+   "ok": true,
+   "median_err": 2.7940293296299945,
+   "max_err": 7.380132916729214
+  },
+  {
+   "id": "M3O_viHm-s4_1450",
+   "ok": true,
+   "median_err": 1.77302013191667,
+   "max_err": 7.338727432610539
+  },
+  {
+   "id": "zVPe83ohIf4_2300",
+   "ok": true,
+   "median_err": 2.529605864165671,
+   "max_err": 3.786924990272019
+  },
+  {
+   "id": "GFpd2pk6H88_950",
+   "ok": true,
+   "median_err": 22.307796302809706,
+   "max_err": 32.681529124233585
+  },
+  {
+   "id": "kWbQS_QAoW4_100",
+   "ok": true,
+   "median_err": 2.101487669275036,
+   "max_err": 5.691676985459633
+  },
+  {
+   "id": "4brSVtMMWi4_300",
+   "ok": true,
+   "median_err": 1.0649963716215833,
+   "max_err": 5.815172946300735
+  },
+  {
+   "id": "rnTGcDK6JvY_3800",
+   "ok": true,
+   "median_err": 1.399768801662979,
+   "max_err": 2.37718952357096
+  },
+  {
+   "id": "7kIDkiQQo9Q_1200",
+   "ok": true,
+   "median_err": 0.6595155711115307,
+   "max_err": 2.3522038669553877
+  },
+  {
+   "id": "0Ke1MYdxsgg_950",
+   "ok": true,
+   "median_err": 1.6506738637668725,
+   "max_err": 5.705605273086945
+  },
+  {
+   "id": "p9vBHxcK210_100",
+   "ok": true,
+   "median_err": 0.986880878752701,
+   "max_err": 2.9335611458629085
+  },
+  {
+   "id": "UKAkpm9GpJg_700",
+   "ok": true,
+   "median_err": 1.7298891348551355,
+   "max_err": 5.487226011584195
+  },
+  {
+   "id": "gbA1mUL-d7s_2450",
+   "ok": true,
+   "median_err": 0.9631998942674902,
+   "max_err": 3.5742902900436517
+  },
+  {
+   "id": "bcvYuzo_lt8_2550",
+   "ok": true,
+   "median_err": 431.4622937294067,
+   "max_err": 3609.7500861033536
+  },
+  {
+   "id": "Kisf0Zj_7bE_3250",
+   "ok": true,
+   "median_err": 1.857559343709446,
+   "max_err": 2.8789503502280778
+  },
+  {
+   "id": "_vnC7WQazMM_3000",
+   "ok": true,
+   "median_err": 2.0480877257622896,
+   "max_err": 7.237923209985889
+  },
+  {
+   "id": "m2DXtxI_lRM_600",
+   "ok": true,
+   "median_err": 728.8242705726001,
+   "max_err": 6666.090807147289
+  },
+  {
+   "id": "MvzyHcCcRsM_1100",
+   "ok": true,
+   "median_err": 2.998540653992377,
+   "max_err": 4.9272937007928475
+  },
+  {
+   "id": "xZtuvPW0Dqs_500",
+   "ok": true,
+   "median_err": 2.583412239196875,
+   "max_err": 5.338499639914429
+  },
+  {
+   "id": "8QwGLxdSSRo_4150",
+   "ok": true,
+   "median_err": 2.2033703287467024,
+   "max_err": 10.081858015165139
+  },
+  {
+   "id": "Qu8bEgjOsHA_50",
+   "ok": true,
+   "median_err": 1.8461512566357379,
+   "max_err": 5.762971939877761
+  },
+  {
+   "id": "Sn10AdKSCyw_2800",
+   "ok": true,
+   "median_err": 1.1978628253032648,
+   "max_err": 4.710352192030388
+  },
+  {
+   "id": "Kii5XO_j5Wc_2700",
+   "ok": true,
+   "median_err": 1.8602565781438574,
+   "max_err": 5.073189880012906
+  },
+  {
+   "id": "Kii5XO_j5Wc_2650",
+   "ok": true,
+   "median_err": 3.2814620246639974,
+   "max_err": 7.805454707042627
+  },
+  {
+   "id": "yBHbpO8m1X0_1550",
+   "ok": true,
+   "median_err": 1.5468867754490092,
+   "max_err": 3.1483193436217642
+  },
+  {
+   "id": "rnr1EJDd6PA_200",
+   "ok": true,
+   "median_err": 3.48299503201593,
+   "max_err": 7.86074207410899
+  },
+  {
+   "id": "PIpT0JzKjRA_900",
+   "ok": true,
+   "median_err": 1.5278533197258715,
+   "max_err": 2.4671571931785223
+  },
+  {
+   "id": "22gv4Rnezno_900",
+   "ok": true,
+   "median_err": 79.39205246971994,
+   "max_err": 250.1910492196688
+  },
+  {
+   "id": "624uPsKyaHQ_150",
+   "ok": true,
+   "median_err": 1.4844813627228914,
+   "max_err": 4.5371718136274035
+  },
+  {
+   "id": "t_bwJBfOeTw_200",
+   "ok": true,
+   "median_err": 2.2736243448247544,
+   "max_err": 5.205168499208591
+  },
+  {
+   "id": "xGYkRnpL-R8_950",
+   "ok": true,
+   "median_err": 92.99663085624715,
+   "max_err": 188.5437658701917
+  },
+  {
+   "id": "g7xG3hCFqLc_550",
+   "ok": true,
+   "median_err": 1.0471510504063946,
+   "max_err": 6.689129310812361
+  },
+  {
+   "id": "WPlUWwAgsSk_900",
+   "ok": true,
+   "median_err": 3.235283400015798,
+   "max_err": 8.52058364886981
+  },
+  {
+   "id": "kWbQS_QAoW4_950",
+   "ok": true,
+   "median_err": 1.6909702614397764,
+   "max_err": 2.574679882234888
+  },
+  {
+   "id": "WbM-v_vc4eQ_2500",
+   "ok": true,
+   "median_err": 0.8434764017965444,
+   "max_err": 3.367123054680823
+  },
+  {
+   "id": "5mQ2TFr1Aus_2750",
+   "ok": true,
+   "median_err": 131.6716867177845,
+   "max_err": 247.45650148160382
+  },
+  {
+   "id": "cJBMU02Vp10_2050",
+   "ok": true,
+   "median_err": 2.0602688724842544,
+   "max_err": 4.57074667715776
+  },
+  {
+   "id": "WbM-v_vc4eQ_2450",
+   "ok": true,
+   "median_err": 0.754443086290298,
+   "max_err": 4.04645915290122
+  },
+  {
+   "id": "E67bDJ2UeNg_1000",
+   "ok": true,
+   "median_err": 5.472723284128447,
+   "max_err": 13.087084022423612
+  },
+  {
+   "id": "r2SooYPNbGg_1500",
+   "ok": true,
+   "median_err": 2.006684050902172,
+   "max_err": 8.507914496115745
+  },
+  {
+   "id": "JKXGBf2jCqY_2200",
+   "ok": true,
+   "median_err": 1.8702349896514918,
+   "max_err": 6.461857032176952
+  },
+  {
+   "id": "R0qg6mw_jeQ_3550",
+   "ok": true,
+   "median_err": 1.5010897434850703,
+   "max_err": 3.8065621985290443
+  },
+  {
+   "id": "ycgxn0p4fTE_1200",
+   "ok": true,
+   "median_err": 1.5795662302521443,
+   "max_err": 6.943623101878386
+  },
+  {
+   "id": "CzMrh40Wit8_1750",
+   "ok": true,
+   "median_err": 0.8763814369299817,
+   "max_err": 1.4636485143678148
+  },
+  {
+   "id": "sibEfNwg9GU_1350",
+   "ok": true,
+   "median_err": 1.915166178377497,
+   "max_err": 4.331463900839338
+  },
+  {
+   "id": "3_2qe9xXnuw_2750",
+   "ok": true,
+   "median_err": 136.23712936574333,
+   "max_err": 234.80041887602783
+  },
+  {
+   "id": "1TYadVk-pZk_800",
+   "ok": true,
+   "median_err": 2.6173616208102795,
+   "max_err": 8.112214855975385
+  },
+  {
+   "id": "_CT7KRej9AY_2650",
+   "ok": true,
+   "median_err": 110.87643913628482,
+   "max_err": 473.9584510011113
+  },
+  {
+   "id": "prElOW5cq9w_1600",
+   "ok": true,
+   "median_err": 1.689611517693789,
+   "max_err": 13.064235715236478
+  },
+  {
+   "id": "yBHbpO8m1X0_1600",
+   "ok": true,
+   "median_err": 0.8648825740584544,
+   "max_err": 3.3152415586049013
+  },
+  {
+   "id": "R4u1FHvdJaA_1050",
+   "ok": true,
+   "median_err": 1.600881968482307,
+   "max_err": 7.3912064561852855
+  },
+  {
+   "id": "cJBMU02Vp10_2850",
+   "ok": true,
+   "median_err": 3.0504104613565852,
+   "max_err": 5.913336041117587
+  },
+  {
+   "id": "dknCIQNR2-w_1900",
+   "ok": true,
+   "median_err": 62.99327961977438,
+   "max_err": 77.78035321369387
+  },
+  {
+   "id": "dEsWEIct7Fk_1650",
+   "ok": true,
+   "median_err": 1.990454816526181,
+   "max_err": 3.0483570546478136
+  },
+  {
+   "id": "_22eJvtP_lc_2000",
+   "ok": true,
+   "median_err": 4.103273116254484,
+   "max_err": 11.16360879076875
+  },
+  {
+   "id": "4nkM76rhvOE_2150",
+   "ok": true,
+   "median_err": 18.064344787316166,
+   "max_err": 26.10507288536211
+  },
+  {
+   "id": "CWYyHLCD8fY_2000",
+   "ok": true,
+   "median_err": 1.0507479808620719,
+   "max_err": 2.5942373897780593
+  },
+  {
+   "id": "GsyM72flP5s_3050",
+   "ok": true,
+   "median_err": 2.759498998619772,
+   "max_err": 6.648790528037784
+  },
+  {
+   "id": "h1JJqKAFthw_1400",
+   "ok": true,
+   "median_err": 1.5258954432356069,
+   "max_err": 3.6619077219900404
+  },
+  {
+   "id": "WB7xSyhcc1o_1300",
+   "ok": true,
+   "median_err": 1.5238324846609037,
+   "max_err": 5.6148515843032065
+  },
+  {
+   "id": "WbM-v_vc4eQ_100",
+   "ok": true,
+   "median_err": 1.0596643647839417,
+   "max_err": 5.581663796578351
+  },
+  {
+   "id": "LlNhqnaJhd4_2650",
+   "ok": true,
+   "median_err": 0.8328555704335323,
+   "max_err": 1.3470112837319093
+  },
+  {
+   "id": "ud1dfBJ5EcA_3200",
+   "ok": true,
+   "median_err": 1.9651198232162073,
+   "max_err": 3.62579788787228
+  },
+  {
+   "id": "3qrv8caSRqE_100",
+   "ok": true,
+   "median_err": 0.7307472759554462,
+   "max_err": 3.655364121350738
+  },
+  {
+   "id": "jfFSZokBe-o_900",
+   "ok": true,
+   "median_err": 2.098124229025471,
+   "max_err": 4.8332609310434975
+  },
+  {
+   "id": "9Tpef3_abKU_3550",
+   "ok": true,
+   "median_err": 2.194041542240152,
+   "max_err": 6.45501626625996
+  },
+  {
+   "id": "iNAN6KfJbuY_2650",
+   "ok": true,
+   "median_err": 3.015617641199537,
+   "max_err": 4.848431117982179
+  },
+  {
+   "id": "6nNNyDj9iTs_500",
+   "ok": true,
+   "median_err": 1.2031791406690457,
+   "max_err": 1.9315588643292725
+  },
+  {
+   "id": "1TYadVk-pZk_1350",
+   "ok": true,
+   "median_err": 3.6860673144711154,
+   "max_err": 10.736126478728336
+  },
+  {
+   "id": "WwzKVi2C_kk_700",
+   "ok": true,
+   "median_err": 1.4232023856120521,
+   "max_err": 5.497058950571622
+  },
+  {
+   "id": "jZJeai1DJbA_1200",
+   "ok": true,
+   "median_err": 1.940058266158569,
+   "max_err": 3.6431098891270897
+  },
+  {
+   "id": "PuXlxKdUIes_1200",
+   "ok": true,
+   "median_err": 3.297457179985706,
+   "max_err": 4.520609562215493
+  },
+  {
+   "id": "ycgxn0p4fTE_1150",
+   "ok": true,
+   "median_err": 1.2747299890532917,
+   "max_err": 2.2392207197777347
+  },
+  {
+   "id": "ANscPlTvfXk_550",
+   "ok": true,
+   "median_err": 1.1093262403262032,
+   "max_err": 1.787335068176732
+  },
+  {
+   "id": "t0WOL-1c9sQ_1550",
+   "ok": true,
+   "median_err": 107.04483883698644,
+   "max_err": 645.7281084898028
+  },
+  {
+   "id": "dEsWEIct7Fk_1750",
+   "ok": true,
+   "median_err": 2.1144885228387795,
+   "max_err": 4.5248236105971795
+  },
+  {
+   "id": "yXd2XBQX_o4_150",
+   "ok": true,
+   "median_err": 3.2347713198085755,
+   "max_err": 6.943584592870395
+  },
+  {
+   "id": "vRqtlLFZBfU_3450",
+   "ok": true,
+   "median_err": 1.8847826749181984,
+   "max_err": 5.684856623006865
+  },
+  {
+   "id": "Kii5XO_j5Wc_3000",
+   "ok": true,
+   "median_err": 3.7616104494110445,
+   "max_err": 8.069853483134656
+  },
+  {
+   "id": "kvCUYJtGZjc_500",
+   "ok": true,
+   "median_err": 2.511834217654234,
+   "max_err": 8.7177400038424
+  },
+  {
+   "id": "V6NR0NAN_cA_2350",
+   "ok": true,
+   "median_err": 59.64502472586304,
+   "max_err": 67.2359481530606
+  },
+  {
+   "id": "MdteMKOpRpc_650",
+   "ok": true,
+   "median_err": 0.7426255408633083,
+   "max_err": 2.602286856222719
+  },
+  {
+   "id": "BTrRo-myrc8_1250",
+   "ok": true,
+   "median_err": 145.0468028728157,
+   "max_err": 283.88873947347645
+  },
+  {
+   "id": "El_4R86SlEI_450",
+   "ok": true,
+   "median_err": 1.9994195875156273,
+   "max_err": 4.32332644240363
+  },
+  {
+   "id": "CWYyHLCD8fY_2500",
+   "ok": true,
+   "median_err": 1.3606686379874617,
+   "max_err": 3.002262280919249
+  },
+  {
+   "id": "8QwGLxdSSRo_4950",
+   "ok": true,
+   "median_err": 2.7738737747468902,
+   "max_err": 10.05490929778099
+  },
+  {
+   "id": "Cj0dZQuv2gM_1450",
+   "ok": true,
+   "median_err": 214.99789808159244,
+   "max_err": 1617.2183152854557
+  },
+  {
+   "id": "wBxPeCg_o6Y_3850",
+   "ok": true,
+   "median_err": 580.8962535439218,
+   "max_err": 10702.60529780568
+  },
+  {
+   "id": "tL1T1hukEHU_2100",
+   "ok": true,
+   "median_err": 1.9536666939273153,
+   "max_err": 5.722848381793147
+  },
+  {
+   "id": "h1JJqKAFthw_1250",
+   "ok": true,
+   "median_err": 0.6855336865726076,
+   "max_err": 1.2749020652538023
+  },
+  {
+   "id": "xW_ft7CuW2M_1100",
+   "ok": true,
+   "median_err": 1.3137696863533739,
+   "max_err": 2.8812316715260464
+  },
+  {
+   "id": "L_yiaD74q_o_1450",
+   "ok": true,
+   "median_err": 1.5501589476241464,
+   "max_err": 3.190216015420298
+  },
+  {
+   "id": "3qrv8caSRqE_400",
+   "ok": true,
+   "median_err": 2.5873872763399013,
+   "max_err": 4.719877473449418
+  },
+  {
+   "id": "9Tpef3_abKU_50",
+   "ok": true,
+   "median_err": 1.4801845785229244,
+   "max_err": 2.7718438461144816
+  },
+  {
+   "id": "_7UfL2egoN0_800",
+   "ok": true,
+   "median_err": 1.3374919387892568,
+   "max_err": 3.1673607076405417
+  },
+  {
+   "id": "n75ic2FWxXs_1000",
+   "ok": true,
+   "median_err": 1.9436781263922476,
+   "max_err": 6.921952121141968
+  },
+  {
+   "id": "WtbehdoAF_Q_2500",
+   "ok": true,
+   "median_err": 0.9997669935103699,
+   "max_err": 3.945852992345668
+  },
+  {
+   "id": "WbM-v_vc4eQ_1000",
+   "ok": true,
+   "median_err": 1.3280307377266762,
+   "max_err": 4.771205424949313
+  },
+  {
+   "id": "-tQyEd4L6wo_1350",
+   "ok": true,
+   "median_err": 1.034807712291244,
+   "max_err": 6.431134588042409
+  },
+  {
+   "id": "7hjEYRnDFVY_250",
+   "ok": true,
+   "median_err": 5.138666890805692,
+   "max_err": 8.950845541778584
+  },
+  {
+   "id": "bcvYuzo_lt8_1800",
+   "ok": true,
+   "median_err": 362.51157523890697,
+   "max_err": 1746.1512989792564
+  },
+  {
+   "id": "GXBKE9tH6ic_600",
+   "ok": true,
+   "median_err": 3.71114949794208,
+   "max_err": 5.028788792643836
+  },
+  {
+   "id": "vRqtlLFZBfU_4050",
+   "ok": true,
+   "median_err": 1.875827128603333,
+   "max_err": 2.726555718538272
+  },
+  {
+   "id": "lclCAD9p_fs_1600",
+   "ok": true,
+   "median_err": 1.4633685250629203,
+   "max_err": 5.21695778141312
+  },
+  {
+   "id": "MvzyHcCcRsM_950",
+   "ok": true,
+   "median_err": 1.9076557821594258,
+   "max_err": 7.652239908912802
+  },
+  {
+   "id": "UZUF1qO10F4_200",
+   "ok": true,
+   "median_err": 1.1007567746674458,
+   "max_err": 2.3431864760844165
+  },
+  {
+   "id": "mnS5Bslmphw_2700",
+   "ok": true,
+   "median_err": 323.59233894622207,
+   "max_err": 26694.456637958072
+  },
+  {
+   "id": "WeKyZ5IUSzg_400",
+   "ok": true,
+   "median_err": 2.106681409524927,
+   "max_err": 8.657580400110799
+  },
+  {
+   "id": "SkwsY9IQzMo_500",
+   "ok": true,
+   "median_err": 4.146191070040295,
+   "max_err": 10.894538429122965
+  },
+  {
+   "id": "ru2ikgJUuRE_1100",
+   "ok": true,
+   "median_err": 120.20270230589102,
+   "max_err": 663.913265818986
+  }
+ ]
+}
