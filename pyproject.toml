@@ -1,0 +1,12 @@
+[project]
+name = "cse381-cv-capstones"
+version = "0.1.0"
+description = "18 computer-vision capstone & portfolio projects (CSE381/CSE5635 catalog)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["cvcommon"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]
