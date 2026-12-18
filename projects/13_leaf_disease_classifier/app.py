@@ -1,6 +1,6 @@
 """Leaf diagnosis web demo (Gradio) - ready for a free Hugging Face Space.
 
-    python app.py --model runs/cnn/model.pt
+    python app.py                       # uses outputs/model.pt (the trained ResNet-18)
 On Hugging Face Spaces: copy app.py, the cvcommon/ folder, requirements and
 model.pt into the Space; set MODEL_PATH if the checkpoint lives elsewhere.
 """
@@ -16,12 +16,17 @@ import numpy as np
 
 from cvcommon import dl
 
-ADVICE = {
+ADVICE = {   # general extension-service guidance, not a prescription
     "healthy": "No disease signs detected.",
-    "early_blight": "Remove infected lower leaves; consider a copper or chlorothalonil fungicide.",
-    "late_blight": "Act fast: remove and destroy infected plants; avoid overhead watering.",
-    "leaf_mold": "Improve ventilation and lower humidity; remove affected leaves.",
-    "powdery_mildew": "Improve air flow; sulfur or potassium bicarbonate sprays help.",
+    "Bacterial_spot": "Bacterial: avoid overhead watering and working wet plants; copper sprays slow spread; use clean seed.",
+    "Early_blight": "Fungal (Alternaria): remove infected lower leaves, mulch, rotate crops; chlorothalonil or copper fungicides.",
+    "Late_blight": "Act fast (Phytophthora): remove and destroy infected plants; protectant fungicide on the rest.",
+    "Leaf_Mold": "Fungal, humidity-driven (greenhouses): ventilate, lower humidity, remove affected leaves.",
+    "Septoria_leaf_spot": "Fungal: remove spotted lower leaves, avoid splashing water, rotate crops.",
+    "Spider_mites Two-spotted_spider_mite": "Pest, not a disease: spray undersides with water or insecticidal soap; avoid broad-spectrum insecticides.",
+    "Target_Spot": "Fungal (Corynespora): improve air flow, remove debris, fungicide if severe.",
+    "Tomato_Yellow_Leaf_Curl_Virus": "Virus spread by whiteflies: control whiteflies, remove infected plants, use resistant varieties.",
+    "Tomato_mosaic_virus": "Virus spread by contact: remove infected plants, disinfect tools and hands; no chemical cure.",
 }
 
 
@@ -46,12 +51,14 @@ def build(model_path: str):
         outputs=[gr.Label(num_top_classes=3, label="Diagnosis"), gr.Image(label="Where the model looked (Grad-CAM)"),
                  gr.Markdown()],
         title="Crop leaf disease classifier",
-        description="Upload a photo of a single leaf on a plain background. Educational demo, not agronomic advice.")
+        description="Tomato leaf disease classifier (ResNet-18 trained on PlantVillage). Works best on one leaf on a plain "
+                    "background; accuracy on cluttered field photos is much lower (see the README). "
+                    "Educational demo, not agronomic advice.")
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default=os.environ.get("MODEL_PATH", "runs/cnn/model.pt"))
+    ap.add_argument("--model", default=os.environ.get("MODEL_PATH", str(Path(__file__).parent / "outputs" / "model.pt")))
     ap.add_argument("--share", action="store_true")
     a = ap.parse_args()
     build(a.model).launch(share=a.share)

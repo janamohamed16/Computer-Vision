@@ -6,7 +6,11 @@ Features per leaf photo (after segmenting the leaf from the background):
     * GLCM-style statistics (contrast, homogeneity, energy, entropy)
     * lesion share: fraction of leaf pixels that are not healthy green
 
-    python classical.py data/plantvillage_subset -o runs/knn
+    python classical.py data/split.csv -o runs/knn        # real data (get_data.py)
+    python classical.py some_image_folder -o runs/knn     # any ImageFolder tree
+
+With a split CSV, k and the weighting are chosen on the VAL split and the
+report is on the held-out TEST split (same split as the CNN).
 """
 from __future__ import annotations
 
@@ -106,30 +110,66 @@ def load_split(data_dir: str | Path, val_frac: float = 0.2, seed: int = 0):
            [paths[i] for i in va], [base.targets[i] for i in va], base.classes
 
 
-def run(data_dir: str | Path, out_dir: str | Path, seed: int = 0) -> dict:
-    from sklearn.model_selection import GridSearchCV
+def _feat(path: str) -> np.ndarray:
+    return features(imread(path))
+
+
+def extract(paths, workers: int = 4) -> np.ndarray:
+    from concurrent.futures import ProcessPoolExecutor
+    if workers <= 1 or len(paths) < 200:
+        return np.stack([_feat(p) for p in paths])
+    with ProcessPoolExecutor(workers) as ex:
+        return np.stack(list(ex.map(_feat, paths, chunksize=64)))
+
+
+def run(data: str | Path, out_dir: str | Path, seed: int = 0, log=print) -> dict:
+    """kNN baseline. ``data`` is a split CSV (train/val/test) or an ImageFolder."""
     from sklearn.neighbors import KNeighborsClassifier
     from sklearn.pipeline import make_pipeline
     from sklearn.preprocessing import StandardScaler
-    from cvcommon.dl import classification_report, plot_confusion, save_json
-    trp, ytr, vap, yva, classes = load_split(data_dir, seed=seed)
-    Xtr = np.stack([features(imread(p)) for p in trp])
-    Xva = np.stack([features(imread(p)) for p in vap])
-    pipe = make_pipeline(StandardScaler(), KNeighborsClassifier())
-    ks = [k for k in (1, 3, 5, 7, 9, 15) if k < len(ytr) * 0.8]
-    folds = max(2, min(5, int(np.bincount(ytr).min())))
-    grid = GridSearchCV(pipe, {"kneighborsclassifier__n_neighbors": ks,
-                               "kneighborsclassifier__weights": ["uniform", "distance"]}, cv=folds)
-    grid.fit(Xtr, ytr)
-    prob = grid.predict_proba(Xva)
-    rep = classification_report(yva, prob, classes)
+    from cvcommon.dl import balanced_accuracy, classification_report, plot_confusion, save_json
+    if str(data).endswith(".csv"):
+        from cvcommon.transfer import read_split
+        rows = read_split(data)
+        classes = sorted({r["label"] for r in rows})
+        sp = {s: ([r["path"] for r in rows if r["split"] == s],
+                  [classes.index(r["label"]) for r in rows if r["split"] == s]) for s in ("train", "val", "test")}
+        trp, ytr = sp["train"]; vap, yva = sp["val"]; tep, yte = sp["test"]
+    else:
+        trp, ytr, vap, yva, classes = load_split(data, seed=seed)
+        tep, yte = vap, yva
+    import time
+    t0 = time.time()
+    Xtr, Xva, Xte = extract(trp), extract(vap), extract(tep)
+    log(f"features: {Xtr.shape[1]}-d for {len(trp) + len(vap) + len(tep)} images ({time.time() - t0:.0f}s)")
+    best, best_cfg = -1.0, None
+    for k in (1, 3, 5, 7, 9, 15, 25):
+        if k >= len(ytr):
+            continue
+        for w in ("uniform", "distance"):
+            m = make_pipeline(StandardScaler(), KNeighborsClassifier(k, weights=w)).fit(Xtr, ytr)
+            b = balanced_accuracy(np.asarray(yva), m.predict(Xva))
+            if b > best:
+                best, best_cfg = b, (k, w)
+    k, w = best_cfg
+    log(f"kNN: best on val k={k}, weights={w} (val balanced acc {best:.3f})")
+    # final model: fit on train+val with the chosen k, evaluate on test
+    model = make_pipeline(StandardScaler(), KNeighborsClassifier(k, weights=w))
+    if tep is not vap:
+        model.fit(np.vstack([Xtr, Xva]), list(ytr) + list(yva))
+    else:
+        model.fit(Xtr, ytr)
+    prob = model.predict_proba(Xte)
+    rep = classification_report(yte, prob, classes)
     rep["model"] = "kNN on colour+LBP+GLCM features"
-    rep["best_params"] = {k.split("__")[1]: v for k, v in grid.best_params_.items()}
+    rep["best_params"] = {"n_neighbors": k, "weights": w, "val_balanced_accuracy": best}
     out = Path(out_dir)
     save_json(rep, out / "report.json")
-    plot_confusion(rep["confusion_matrix"], classes, out / "confusion_matrix.png", "kNN baseline")
+    np.save(out / "test_probs.npy", prob)
+    plot_confusion(rep["confusion_matrix"], classes, out / "confusion_matrix.png", "kNN baseline - test set")
     import joblib
-    joblib.dump({"model": grid.best_estimator_, "classes": classes}, out / "knn.joblib")
+    joblib.dump({"model": model, "classes": classes}, out / "knn.joblib")
+    log(f"kNN TEST accuracy {rep['accuracy']:.4f} | balanced {rep['balanced_accuracy']:.4f} | macro-F1 {rep['macro_f1']:.4f}")
     return rep
 
 

@@ -16,3 +16,6 @@ pytesseract>=0.3.10              # 01, 09: OCR / searchable PDF (needs the tesse
 pypdf>=4.0                       # 01: merge OCR'd pages into one searchable PDF
 rawpy>=0.21                      # 11: real camera RAW files (DNG, CR2, NEF, ...)
 pytest>=8.0
+# dataset downloads (get_data.py)
+huggingface_hub>=0.24
+pyarrow>=15

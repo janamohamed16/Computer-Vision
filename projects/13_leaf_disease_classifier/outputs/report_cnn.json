@@ -1,0 +1,220 @@
+{
+  "n": 2703,
+  "accuracy": 0.9718830928597855,
+  "balanced_accuracy": 0.9625354351029509,
+  "macro_f1": 0.9653446699349395,
+  "per_class": {
+    "Bacterial_spot": {
+      "precision": 0.987012987012987,
+      "recall": 0.9620253164556962,
+      "f1": 0.9743589743589743,
+      "support": 316
+    },
+    "Early_blight": {
+      "precision": 0.9918032786885246,
+      "recall": 0.8175675675675675,
+      "f1": 0.8962962962962963,
+      "support": 148
+    },
+    "Late_blight": {
+      "precision": 0.9431438127090301,
+      "recall": 0.9964664310954063,
+      "f1": 0.9690721649484536,
+      "support": 283
+    },
+    "Leaf_Mold": {
+      "precision": 0.9710144927536232,
+      "recall": 0.9571428571428572,
+      "f1": 0.9640287769784173,
+      "support": 140
+    },
+    "Septoria_leaf_spot": {
+      "precision": 0.9737827715355806,
+      "recall": 0.9923664122137404,
+      "f1": 0.9829867674858223,
+      "support": 262
+    },
+    "Spider_mites Two-spotted_spider_mite": {
+      "precision": 0.9558232931726908,
+      "recall": 0.9596774193548387,
+      "f1": 0.9577464788732394,
+      "support": 248
+    },
+    "Target_Spot": {
+      "precision": 0.9276018099547512,
+      "recall": 0.9761904761904762,
+      "f1": 0.951276102088167,
+      "support": 210
+    },
+    "Tomato_Yellow_Leaf_Curl_Virus": {
+      "precision": 0.9863013698630136,
+      "recall": 0.9863013698630136,
+      "f1": 0.9863013698630136,
+      "support": 803
+    },
+    "Tomato_mosaic_virus": {
+      "precision": 0.9818181818181818,
+      "recall": 0.9818181818181818,
+      "f1": 0.9818181818181818,
+      "support": 55
+    },
+    "healthy": {
+      "precision": 0.983402489626556,
+      "recall": 0.9957983193277311,
+      "f1": 0.9895615866388309,
+      "support": 238
+    }
+  },
+  "confusion_matrix": [
+    [
+      304,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      121,
+      14,
+      2,
+      3,
+      1,
+      6,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      282,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      2,
+      134,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      260,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      238,
+      7,
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      205,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      0,
+      7,
+      1,
+      792,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      54,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      237
+    ]
+  ],
+  "class_names": [
+    "Bacterial_spot",
+    "Early_blight",
+    "Late_blight",
+    "Leaf_Mold",
+    "Septoria_leaf_spot",
+    "Spider_mites Two-spotted_spider_mite",
+    "Target_Spot",
+    "Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato_mosaic_virus",
+    "healthy"
+  ],
+  "arch": "resnet18",
+  "img_size": 224,
+  "head_epochs": 60,
+  "fine_tune_epochs": 2,
+  "unfreeze_blocks": 1,
+  "balance": "none",
+  "split_sizes": {
+    "train": 12729,
+    "val": 2728,
+    "test": 2703
+  },
+  "train_minutes": 18.2,
+  "head_minutes": 4.1,
+  "frozen_backbone_test": {
+    "accuracy": 0.9260081391046985,
+    "balanced_accuracy": 0.8998878527978464,
+    "macro_f1": 0.904820556550224
+  }
+}
