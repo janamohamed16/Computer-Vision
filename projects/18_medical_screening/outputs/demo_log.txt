@@ -1,9 +1,0 @@
-classes: ['abnormal', 'normal'] | train 377 | val 123
-val accuracy 0.862 | balanced 0.848 | macro-F1 0.854
-threshold 0.5: sensitivity 0.696  specificity 1.000  AUC 0.909
-threshold_for_sensitivity_0.95: t=0.134  sensitivity 0.964  specificity 0.433
-  grade_0: {'n': 67, 'specificity (correctly normal)': 1.0}
-  grade_1: {'n': 17, 'recall (flagged abnormal)': 0.0}
-  grade_2: {'n': 20, 'recall (flagged abnormal)': 1.0}
-  grade_3: {'n': 10, 'recall (flagged abnormal)': 1.0}
-  grade_4: {'n': 9, 'recall (flagged abnormal)': 1.0}

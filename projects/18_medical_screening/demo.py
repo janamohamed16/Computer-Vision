@@ -1,4 +1,7 @@
-"""Smoke run on synthetic fundus images: train, then screening evaluation."""
+"""Smoke run on synthetic fundus images: train, then screening evaluation.
+
+Writes to runs/demo/ so the real APTOS results in outputs/ are not touched.
+"""
 import shutil
 import sys
 from pathlib import Path
@@ -9,7 +12,7 @@ import evaluate
 from cvcommon import dl
 from synthetic import make_dataset
 
-OUT = Path(__file__).parent / "outputs"
+OUT = Path(__file__).parent / "runs" / "demo"
 
 
 def main() -> None:

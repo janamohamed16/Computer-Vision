@@ -10,6 +10,7 @@ projects/14_arabic_ocr/outputs/synthetic_letters/
 projects/15_deepfake_detector/outputs/crops/
 projects/17_crowd_density/outputs/synthetic_crowds/
 projects/18_medical_screening/outputs/synthetic_fundus/
+projects/*/runs/demo/
 projects/*/runs/
 projects/*/data/
 projects/11_isp_demo/samples/

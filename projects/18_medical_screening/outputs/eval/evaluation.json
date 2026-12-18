@@ -1,99 +1,190 @@
 {
-  "default_threshold": {
-    "n": 123,
-    "accuracy": 0.8617886178861789,
-    "balanced_accuracy": 0.8482142857142857,
-    "macro_f1": 0.8542349250609969,
-    "per_class": {
-      "normal": {
-        "precision": 0.7976190476190477,
-        "recall": 1.0,
-        "f1": 0.8874172185430463,
-        "support": 67
+  "n_test": 554,
+  "test_roc_auc": 0.9943027743012098,
+  "val_roc_auc": 0.9914787976382179,
+  "thresholds": {
+    "default 0.5": {
+      "n": 554,
+      "accuracy": 0.9638989169675091,
+      "balanced_accuracy": 0.9641478931998331,
+      "macro_f1": 0.9638984464602232,
+      "per_class": {
+        "normal": {
+          "precision": 0.95,
+          "recall": 0.9779411764705882,
+          "f1": 0.9637681159420289,
+          "support": 272
+        },
+        "abnormal": {
+          "precision": 0.9781021897810219,
+          "recall": 0.950354609929078,
+          "f1": 0.9640287769784173,
+          "support": 282
+        }
       },
-      "abnormal": {
-        "precision": 1.0,
-        "recall": 0.6964285714285714,
-        "f1": 0.8210526315789474,
-        "support": 56
-      }
-    },
-    "confusion_matrix": [
-      [
-        67,
-        0
+      "confusion_matrix": [
+        [
+          266,
+          6
+        ],
+        [
+          14,
+          268
+        ]
       ],
-      [
-        17,
-        39
-      ]
-    ],
-    "class_names": [
-      "normal",
-      "abnormal"
-    ],
-    "sensitivity": 0.6964285714285714,
-    "specificity": 1.0,
-    "roc_auc": 0.9088486140724946
-  },
-  "threshold_for_sensitivity_0.95": {
-    "threshold": 0.13437004387378693,
-    "n": 123,
-    "accuracy": 0.6747967479674797,
-    "balanced_accuracy": 0.6985607675906184,
-    "macro_f1": 0.6607832322118037,
-    "per_class": {
-      "normal": {
-        "precision": 0.9354838709677419,
-        "recall": 0.43283582089552236,
-        "f1": 0.5918367346938775,
-        "support": 67
+      "class_names": [
+        "normal",
+        "abnormal"
+      ],
+      "sensitivity": 0.950354609929078,
+      "specificity": 0.9779411764705882,
+      "roc_auc": 0.9943027743012098,
+      "threshold": 0.5,
+      "by_grade": {
+        "0": {
+          "n": 272,
+          "specificity": 0.9779411764705882
+        },
+        "1": {
+          "n": 56,
+          "recall": 0.9107142857142857
+        },
+        "2": {
+          "n": 151,
+          "recall": 0.9470198675496688
+        },
+        "3": {
+          "n": 30,
+          "recall": 1.0
+        },
+        "4": {
+          "n": 45,
+          "recall": 0.9777777777777777
+        }
       },
-      "abnormal": {
-        "precision": 0.5869565217391305,
-        "recall": 0.9642857142857143,
-        "f1": 0.7297297297297297,
-        "support": 56
-      }
+      "confusion_png": "confusion_default_05.png"
     },
-    "confusion_matrix": [
-      [
-        29,
-        38
+    "Youden (val)": {
+      "n": 554,
+      "accuracy": 0.9675090252707581,
+      "balanced_accuracy": 0.9675636211931581,
+      "macro_f1": 0.9675022486410387,
+      "per_class": {
+        "normal": {
+          "precision": 0.9635036496350365,
+          "recall": 0.9705882352941176,
+          "f1": 0.967032967032967,
+          "support": 272
+        },
+        "abnormal": {
+          "precision": 0.9714285714285714,
+          "recall": 0.9645390070921985,
+          "f1": 0.9679715302491103,
+          "support": 282
+        }
+      },
+      "confusion_matrix": [
+        [
+          264,
+          8
+        ],
+        [
+          10,
+          272
+        ]
       ],
-      [
-        2,
-        54
-      ]
-    ],
-    "class_names": [
-      "normal",
-      "abnormal"
-    ],
-    "sensitivity": 0.9642857142857143,
-    "specificity": 0.43283582089552236,
-    "roc_auc": 0.9088486140724946
-  },
-  "by_grade": {
-    "grade_0": {
-      "n": 67,
-      "specificity (correctly normal)": 1.0
+      "class_names": [
+        "normal",
+        "abnormal"
+      ],
+      "sensitivity": 0.9645390070921985,
+      "specificity": 0.9705882352941176,
+      "roc_auc": 0.9943027743012098,
+      "threshold": 0.2262304425239563,
+      "by_grade": {
+        "0": {
+          "n": 272,
+          "specificity": 0.9705882352941176
+        },
+        "1": {
+          "n": 56,
+          "recall": 0.9464285714285714
+        },
+        "2": {
+          "n": 151,
+          "recall": 0.9602649006622517
+        },
+        "3": {
+          "n": 30,
+          "recall": 1.0
+        },
+        "4": {
+          "n": 45,
+          "recall": 0.9777777777777777
+        }
+      },
+      "confusion_png": "confusion_Youden.png"
     },
-    "grade_1": {
-      "n": 17,
-      "recall (flagged abnormal)": 0.0
-    },
-    "grade_2": {
-      "n": 20,
-      "recall (flagged abnormal)": 1.0
-    },
-    "grade_3": {
-      "n": 10,
-      "recall (flagged abnormal)": 1.0
-    },
-    "grade_4": {
-      "n": 9,
-      "recall (flagged abnormal)": 1.0
+    "sensitivity 95% (val)": {
+      "n": 554,
+      "accuracy": 0.9620938628158845,
+      "balanced_accuracy": 0.962374843554443,
+      "macro_f1": 0.9620937393089293,
+      "per_class": {
+        "normal": {
+          "precision": 0.9466192170818505,
+          "recall": 0.9779411764705882,
+          "f1": 0.9620253164556962,
+          "support": 272
+        },
+        "abnormal": {
+          "precision": 0.978021978021978,
+          "recall": 0.9468085106382979,
+          "f1": 0.9621621621621622,
+          "support": 282
+        }
+      },
+      "confusion_matrix": [
+        [
+          266,
+          6
+        ],
+        [
+          15,
+          267
+        ]
+      ],
+      "class_names": [
+        "normal",
+        "abnormal"
+      ],
+      "sensitivity": 0.9468085106382979,
+      "specificity": 0.9779411764705882,
+      "roc_auc": 0.9943027743012098,
+      "threshold": 0.5498089790344238,
+      "by_grade": {
+        "0": {
+          "n": 272,
+          "specificity": 0.9779411764705882
+        },
+        "1": {
+          "n": 56,
+          "recall": 0.9107142857142857
+        },
+        "2": {
+          "n": 151,
+          "recall": 0.9403973509933775
+        },
+        "3": {
+          "n": 30,
+          "recall": 1.0
+        },
+        "4": {
+          "n": 45,
+          "recall": 0.9777777777777777
+        }
+      },
+      "confusion_png": "confusion_sensitivity_95.png"
     }
   }
 }
