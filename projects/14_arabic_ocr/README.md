@@ -130,9 +130,9 @@ python demo.py      # font-rendered letters, ~30 s on CPU
 ### Results (synthetic data: a pipeline check, not a benchmark)
 
 Small CNN on font-rendered letters (40 per class): 80 % letter accuracy;
-4 test lines read with 88 % character accuracy and 67 % word accuracy.
+4 test lines read with 88 % character accuracy and 78 % word accuracy.
 Most word errors come from a single wrong letter, and kaf (ك) is sometimes
-split in two by segmentation: both show why word accuracy is much lower than
+read as two letters: both show why word accuracy is much lower than
 character accuracy (the point the stretch goal makes).
 
 | Test line 0 | Test line 2 |
@@ -147,12 +147,12 @@ Console output of `python demo.py`:
 
 ```text
 classes: ['00_alef', '01_beh', '02_teh', '03_theh', '04_jeem', '05_hah', '06_khah', '07_dal', '08_thal', '09_reh', '10_zain', '11_seen', '12_sheen', '13_sad', '14_dad', '15_tah', '16_zah', '17_ain', '18_ghain', '19_feh', '20_qaf', '21_kaf', '22_lam', '23_meem', '24_noon', '25_heh', '26_waw', '27_yeh'] | train 896 | val 224
-val accuracy 0.804 | balanced 0.804 | macro-F1 0.835
+val accuracy 0.799 | balanced 0.799 | macro-F1 0.821
 line 0: truth 'سلام عليكم'  read 'سلام عليدهم'
-line 1: truth 'كتاب جديد'  read 'له تاب جديد'
+line 1: truth 'كتاب جديد'  read 'رهتاب جديد'
 line 2: truth 'مصر بلد جميل'  read 'مصر بلد جميل'
 line 3: truth 'رسم حاسوب'  read 'رسم حاسوب'
-{'samples': 4, 'char_accuracy': 0.8819444444444444, 'word_accuracy': 0.6666666666666666, 'line_exact_match': 0.5, 'predicted_words': 10, 'true_words': 9}
+{'samples': 4, 'char_accuracy': 0.8819444444444444, 'word_accuracy': 0.7777777777777778, 'line_exact_match': 0.5, 'predicted_words': 9, 'true_words': 9}
 ```
 
 Files in [`outputs/`](outputs/): [`demo_log.txt`](outputs/demo_log.txt), [`run/report.json`](outputs/run/report.json), [`run/model.pt`](outputs/run/model.pt). Re-running `python demo.py` regenerates all of them.
