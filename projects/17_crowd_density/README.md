@@ -87,6 +87,67 @@ python train_cnn.py --shanghaitech data/ShanghaiTech --part part_B --arch resnet
 python evaluate.py --model runs/resnet18_B/model.pt -o outputs/eval
 ```
 
+## Zone alarm: where is it dangerously packed? (`zone_alarm.py`)
+
+A total count says how many people are in view, not where they are squeezed
+together, and crowd crushes start in one spot: a gate, a stair, a corner. So
+the scene is cut into a 4x4 grid of zones, and the density map gives each zone
+a level of **safe**, **caution** or **DANGER**.
+
+* **ShanghaiTech B** (316 test photos, 5,056 zones). The thresholds come from
+  the *training* photos' true zone counts: caution above the 80th percentile
+  (9 people per zone) and DANGER above the 95th (39 people). The comparison is
+  an image-level alarm, which takes the photo's total count against the same
+  percentiles of training totals and gives every zone that level.
+* **Mall video** (new camera, never trained on; 12 zones inside the region of
+  interest, 500 test frames). Density is measured per unit of **floor area**,
+  using the dataset's perspective map, because far-away people look small but
+  take up the same floor. The thresholds are set on the first half of the
+  video and tested on the second half. Two variants are scored. "Raw" uses the
+  true-density thresholds as they are. "Site-calibrated" uses thresholds on
+  the predicted density, picked so the alarm fires as often as the true one
+  did during the first half.
+
+| test | zones | true DANGER | predicted DANGER | danger recall | danger precision | DANGER zones called safe | level accuracy (3 levels) |
+|---|---|---|---|---|---|---|---|
+| ShanghaiTech B, zone alarm | 5056 | 245 | 245 | 90% | 90% | 0 | 96% |
+| ShanghaiTech B, image-level alarm | 5056 | 245 | 144 | 13% | 22% | 66 | 68% |
+| Mall, raw thresholds | 6000 | 337 | 502 | 68% | 46% | 4 | 85% |
+| Mall, site-calibrated | 6000 | 337 | 375 | 55% | 50% | 8 | 87% |
+
+Test photos with the predicted level of each zone (yellow caution, red
+DANGER). Each zone shows its predicted/true count, and a red frame marks a zone
+that is truly DANGER:
+
+<img src="outputs/zones/zones_shanghaitech.jpg" width="820">
+
+| Mall: a test frame (predicted/true density per zone) | Mall: the busiest zone over time |
+|---|---|
+| <img src="outputs/zones/mall_zones_frame.jpg" width="400"> | <img src="outputs/zones/mall_zone_timeline.png" width="440"> |
+
+**Findings**
+
+* **The zone alarm finds where people are packed.** On ShanghaiTech B it
+  catches 90% of the DANGER zones at 90% precision, and it **never calls a
+  DANGER zone safe**. The image-level alarm, which only knows how crowded the
+  whole photo is, catches 13%. Dense spots often sit in photos with a
+  moderate total, typically the far part of a street seen from above.
+* **On a new camera the zone alarm is weaker but still useful.** In the Mall
+  video, predicted and true zone densities correlate at 0.85. The raw alarm
+  catches 68% of DANGER zone-frames, at 46% precision, and calls only 4 of 337
+  safe. Its misses are mostly one level low (caution), not safe. Calibrating
+  the thresholds on the site trades recall for precision (55% / 50%), so the
+  raw thresholds are the safer setting for this use. Fine-tuning on a few
+  annotated frames from the camera would do more than moving thresholds.
+* The percentile thresholds stand in for real limits. A deployment would set
+  them in people per square metre (about 4 to 5 per m² is a common danger
+  limit), which needs the camera calibrated to the ground (`monitor.py
+  --area-m2` or a homography).
+
+```bash
+python zone_alarm.py --model outputs/resnet18_B/model.pt -o outputs/zones
+```
+
 ## Synthetic crowd (pipeline check)
 
 ### Pipeline

@@ -1,0 +1,129 @@
+{
+ "shanghaitech": {
+  "thresholds_people_per_zone": [
+   9.0,
+   39.0
+  ],
+  "thresholds_image_level": [
+   175.60000000000014,
+   302.0999999999999
+  ],
+  "zone": {
+   "zones": 5056,
+   "true_danger": 245,
+   "predicted_danger": 245,
+   "danger_recall": 0.8979591836734694,
+   "danger_precision": 0.8979591836734694,
+   "level_accuracy": 0.9636075949367089,
+   "danger_called_safe": 0,
+   "confusion_true_rows": [
+    [
+     3968,
+     85,
+     0
+    ],
+    [
+     49,
+     684,
+     25
+    ],
+    [
+     0,
+     25,
+     220
+    ]
+   ]
+  },
+  "image_level": {
+   "zones": 5056,
+   "true_danger": 245,
+   "predicted_danger": 144,
+   "danger_recall": 0.1306122448979592,
+   "danger_precision": 0.2222222222222222,
+   "level_accuracy": 0.6787974683544303,
+   "danger_called_safe": 66,
+   "confusion_true_rows": [
+    [
+     3238,
+     715,
+     100
+    ],
+    [
+     584,
+     162,
+     12
+    ],
+    [
+     66,
+     147,
+     32
+    ]
+   ]
+  }
+ },
+ "mall": {
+  "zones_used": 12,
+  "frames_test": 500,
+  "thresholds_true_density": [
+   5.158498279787817,
+   13.528987178290699
+  ],
+  "thresholds_calibrated": [
+   6.665611267089844,
+   15.478623390197754
+  ],
+  "raw": {
+   "zones": 6000,
+   "true_danger": 337,
+   "predicted_danger": 502,
+   "danger_recall": 0.6795252225519288,
+   "danger_precision": 0.45617529880478086,
+   "level_accuracy": 0.8536666666666667,
+   "danger_called_safe": 4,
+   "confusion_true_rows": [
+    [
+     4452,
+     353,
+     30
+    ],
+    [
+     144,
+     441,
+     243
+    ],
+    [
+     4,
+     104,
+     229
+    ]
+   ]
+  },
+  "calibrated": {
+   "zones": 6000,
+   "true_danger": 337,
+   "predicted_danger": 375,
+   "danger_recall": 0.5548961424332344,
+   "danger_precision": 0.49866666666666665,
+   "level_accuracy": 0.8661666666666666,
+   "danger_called_safe": 8,
+   "confusion_true_rows": [
+    [
+     4566,
+     251,
+     18
+    ],
+    [
+     214,
+     444,
+     170
+    ],
+    [
+     8,
+     142,
+     187
+    ]
+   ]
+  },
+  "zone_density_correlation": 0.849518710555069
+ }
+}
