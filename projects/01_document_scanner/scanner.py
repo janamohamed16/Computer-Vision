@@ -42,14 +42,31 @@ def scanify(warped: np.ndarray, block: int | None = None, c: int = 10) -> np.nda
                                  cv2.THRESH_BINARY, block, c)
 
 
-def scan(img: np.ndarray, corners: np.ndarray | None = None, aspect: float | None = None
-         ) -> ScanResult:
+DEFAULT_MODEL = Path(__file__).resolve().parent / "outputs" / "segnet.pt"
+_MODEL = {}
+
+
+def learned_corners(img: np.ndarray, model_path: str | Path = DEFAULT_MODEL) -> np.ndarray | None:
+    """Corners from the trained segmentation model (segnet.py), or None."""
+    if not Path(model_path).exists():
+        return None
+    import segnet
+    if model_path not in _MODEL:
+        _MODEL[model_path] = segnet.load(model_path)
+    return segnet.detect(_MODEL[model_path], img)
+
+
+def scan(img: np.ndarray, corners: np.ndarray | None = None, aspect: float | None = None,
+         detector: str = "classical", model_path: str | Path = DEFAULT_MODEL) -> ScanResult:
     """Run the full pipeline. ``corners`` skips detection (manual clicks).
 
     ``aspect`` (height/width) forces a known page shape, e.g. 1.414 for A4 or
     0.63 for an ID-1 card; otherwise the size is taken from the quad.
     """
     method = "manual"
+    if corners is None and detector == "learned":
+        corners = learned_corners(img, model_path)
+        method = "learned"
     if corners is None:
         corners, method = find_page_corners(img)
         corners = refine_corners(img, corners)
@@ -103,11 +120,13 @@ def main(argv=None) -> None:
     ap.add_argument("--pdf", help="also write all scans into this PDF")
     ap.add_argument("--aspect", type=float, help="force page height/width (A4=1.414, ID card=0.63)")
     ap.add_argument("--color", action="store_true", help="keep colour instead of B/W scan")
+    ap.add_argument("--detector", choices=["learned", "classical"], default="learned",
+                    help="learned = segmentation model outputs/segnet.pt (falls back to classical if missing)")
     a = ap.parse_args(argv)
     out = Path(a.out)
     pages = []
     for p in list_images(a.input):
-        res = scan(imread(p), aspect=a.aspect)
+        res = scan(imread(p), aspect=a.aspect, detector=a.detector)
         page = res.warped if a.color else res.scan
         imwrite(out / f"{p.stem}_scan.png", page)
         imwrite(out / f"{p.stem}_corners.jpg", draw_corners(imread(p), res.corners))
