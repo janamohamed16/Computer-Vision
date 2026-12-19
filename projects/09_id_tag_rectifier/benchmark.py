@@ -109,7 +109,10 @@ def main(argv=None) -> dict:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", default=str(HERE / "data" / "midv"))
     ap.add_argument("-o", "--out", default=str(HERE / "outputs"))
+    ap.add_argument("--quads", help="corners from a learned detector: project 01's oof_quads.json "
+                    "(out-of-fold predictions of its segmentation network on these same photos)")
     a = ap.parse_args(argv)
+    learned = load_learned(a.quads) if a.quads else None
     root, out = Path(a.data), Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     ann = json.load(open(root / "annotations.json"))
@@ -127,7 +130,15 @@ def main(argv=None) -> dict:
         dst = np.float32([[0, 0], [W, 0], [W, H], [0, H]])
         r = {"subset": p["subset"], "doc": p["template_name"], "method": method,
              "corner_err_pct": 100 * err / diag, "iou": quad_iou(det_al, gt, img.shape)}
-        for src_name, quad in (("detected", det_al), ("gt", gt)):
+        sources = [("detected", det_al), ("gt", gt)]
+        if learned is not None:
+            lq = learned.get(p["path"])
+            if lq is None:       # the network found no document: score as a miss
+                lq = np.float32([[0, 0], [img.shape[1], 0], [img.shape[1], img.shape[0]], [0, img.shape[0]]])
+            lq_al, lerr = align_to(order_points(np.float32(lq)), gt)
+            r["learned_corner_err_pct"], r["learned_iou"] = 100 * lerr / diag, quad_iou(lq_al, gt, img.shape)
+            sources.append(("learned", lq_al))
+        for src_name, quad in sources:
             card = cv2.warpPerspective(img, cv2.getPerspectiveTransform(quad.astype(np.float32), dst), (W, H))
             crop = dob_crop(card, t["dob_quad"])
             for v in VARIANTS:
@@ -149,16 +160,37 @@ def main(argv=None) -> dict:
     return res
 
 
+def load_learned(path) -> dict:
+    """Project 01's oof_quads.json uses its own file names for the same MIDV-2020
+    photos: ``midv2020_<subset>/NNN_doc.jpg`` here is ``<subset>/<subset>_NNN_doc.jpg``."""
+    out = {}
+    for k, v in json.load(open(path)).items():
+        folder, name = k.split("/", 1)
+        if folder.startswith("midv2020_"):
+            sub = folder[len("midv2020_"):]
+            out[f"{sub}/{sub}_{name}"] = v["quad"]
+    return out
+
+
+def sources_of(rows) -> list[str]:
+    return ["detected", "learned", "gt"] if "learned_iou" in rows[0] else ["detected", "gt"]
+
+
 def summarise(rows) -> dict:
     res = {}
     for subset in ("distortion", "lightning", "all"):
         rs = [r for r in rows if subset == "all" or r["subset"] == subset]
-        e = np.array([r["corner_err_pct"] for r in rs])
-        d = {"n": len(rs), "corner_err_median_pct": float(np.median(e)),
-             "corners_within_2pct": float((e < 2).mean()), "corners_within_5pct": float((e < 5).mean()),
-             "iou_mean": float(np.mean([r["iou"] for r in rs])),
-             "iou_over_0.9": float(np.mean([r["iou"] > 0.9 for r in rs]))}
-        for src in ("detected", "gt"):
+        d = {"n": len(rs)}
+        for src, ek, ik in (("detected", "corner_err_pct", "iou"), ("learned", "learned_corner_err_pct", "learned_iou")):
+            if ek not in rs[0]:
+                continue
+            e = np.array([r[ek] for r in rs])
+            pre = "" if src == "detected" else "learned/"
+            d.update({pre + "corner_err_median_pct": float(np.median(e)),
+                      pre + "corners_within_2pct": float((e < 2).mean()), pre + "corners_within_5pct": float((e < 5).mean()),
+                      pre + "iou_mean": float(np.mean([r[ik] for r in rs])),
+                      pre + "iou_over_0.9": float(np.mean([r[ik] > 0.9 for r in rs]))})
+        for src in sources_of(rs):
             for v in VARIANTS:
                 d[f"{src}/{v}/char_acc"] = float(np.mean([r[f"{src}/{v}/acc"] for r in rs]))
                 d[f"{src}/{v}/exact"] = float(np.mean([r[f"{src}/{v}/exact"] for r in rs]))
@@ -167,16 +199,20 @@ def summarise(rows) -> dict:
 
 
 def to_md(res) -> str:
-    md = ["### Corner detection", "", "| photos | n | median corner error | within 2 % of diagonal | within 5 % | IoU > 0.9 | mean IoU |",
-          "|---|---|---|---|---|---|---|"]
+    md = ["### Corner detection", "", "| photos | corners | n | median corner error | within 2 % of diagonal | within 5 % | IoU > 0.9 | mean IoU |",
+          "|---|---|---|---|---|---|---|---|"]
     for s, d in res.items():
-        md.append(f"| {s} | {d['n']} | {d['corner_err_median_pct']:.2f} % | {d['corners_within_2pct']:.1%} | "
-                  f"{d['corners_within_5pct']:.1%} | {d['iou_over_0.9']:.1%} | {d['iou_mean']:.3f} |")
+        for name, pre in (("classical", ""), ("learned (01 segnet)", "learned/")):
+            if pre + "iou_mean" not in d:
+                continue
+            md.append(f"| {s} | {name} | {d['n']} | {d[pre + 'corner_err_median_pct']:.2f} % | {d[pre + 'corners_within_2pct']:.1%} | "
+                      f"{d[pre + 'corners_within_5pct']:.1%} | {d[pre + 'iou_over_0.9']:.1%} | {d[pre + 'iou_mean']:.3f} |")
     md += ["", "### Date-of-birth OCR (Tesseract): digit accuracy / exact date", "",
            "| photos | corners | raw | ISP (WB + flatten + CLAHE) | ISP + binarise |", "|---|---|---|---|---|"]
+    names = {"detected": "classical", "learned": "learned (01 segnet)", "gt": "ground truth"}
     for s, d in res.items():
-        for src in ("detected", "gt"):
-            md.append(f"| {s} | {'auto' if src == 'detected' else 'ground truth'} | " + " | ".join(
+        for src in [x for x in ("detected", "learned", "gt") if f"{x}/raw/exact" in d]:
+            md.append(f"| {s} | {names[src]} | " + " | ".join(
                 f"{d[f'{src}/{v}/char_acc']:.1%} / {d[f'{src}/{v}/exact']:.1%}" for v in VARIANTS) + " |")
     return "\n".join(md) + "\n"
 
