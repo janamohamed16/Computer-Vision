@@ -63,6 +63,87 @@ python get_data.py                       # 686 MB from Zenodo, keeps the scanned
 python bubbles.py -o outputs/bubbles     # about 8 min on 2 CPU cores
 ```
 
+## Erased-and-changed answers (`erasures.py`)
+
+A student who erases an answer and fills a different bubble leaves a faint
+smudge in the first one. Each bubble is sorted into **empty / marked / erased**,
+and a question is flagged when it has one marked bubble plus an erased one.
+
+**Data.** No public set labels real erasures, so erasures are made from the
+real UConn scans above: a real filled bubble is blended back towards a real
+empty one, leaving 12–45% of the ink in an uneven eraser-shaped patch, then
+blurred and given scanner noise. Every other class (empty, filled, checks,
+crosses, pen rests, scribbles) is the real scan. To check that the model did not
+just learn my eraser, a second test set uses a different eraser (finer mask,
+5–60% residue, more blur, no noise) that the model never saw.
+
+| Decider | Erased bubbles found | Bubbles called erased that are | Checks read as erased | Crosses read as erased | Changed questions flagged | Unchanged questions flagged |
+|---|---|---|---|---|---|---|
+| Fill band (15–45% dark = erased) | 18.4% | 46.5% | 38.1% | 17.1% | 12.7% | 0.2% |
+| 3-class CNN | **99.7%** | **99.8%** | 0% | 0% | **98.2%** | 0.3% |
+| Fill band, different eraser | 32.2% | 60.3% | 38.1% | 17.1% | 22.9% | 0.2% |
+| CNN, different eraser | 98.9% | 99.8% | 0% | 0% | 97.5% | 0.3% |
+
+Question-level numbers come from 10,000 simulated 5-option questions.
+
+* A fill threshold can't do this. Light checks and crosses have the same
+  amount of ink as an erasure, so the band confuses them, and most erasures
+  are lighter or darker than any single band. The CNN uses the *shape*:
+  an erasure is a smeared oval, while a check is a sharp stroke.
+* **Caveat:** these erasures are synthetic, built from real scans. Real
+  erasers (and pencil vs pen) will differ, so read 99% as "the signal is
+  clearly there", not as a field accuracy. Before trusting it, label a few
+  hundred real erased bubbles from your own sheets and retrain.
+
+![erasure examples](outputs/erasures/examples.png)
+
+*Rows: filled, check, pen rest, synthetic erasure.*
+
+## Copying between students (`copying.py`)
+
+Two students who share many answers are not proof of copying: strong
+students share right answers. What gives copying away is sharing the *same
+wrong answers*, especially unpopular ones. `copying.py` scores every pair with
+a generalized-binomial index: for each question it estimates how likely an
+honest student of the same ability (score quintile) is to pick the source's
+option, then measures how far the actual number of matches is above that
+expectation (a z-score).
+
+**Data.** Real responses of **600 students × 32 items** (the SAT12 test,
+shipped with the R package `mirt` on CRAN, with its answer key). For the test,
+30 students are turned into copiers who take 20–70% of their answers from a
+random classmate. This is repeated 20 times.
+
+| Copied | Caught by copying index, screening | Caught by identical-answer count, screening | Caught by index, strict | True source ranked first |
+|---|---|---|---|---|
+| 20% of answers | 6% | 0% | 0% | 11% |
+| 30% | 32% | 1% | 1% | 37% |
+| 50% | **78%** | 5% | 10% | 79% |
+| 70% | **94%** | 29% | 46% | 95% |
+
+* **Screening** flags 1 pair in 1,000. In a 600-student exam that is about
+  178 innocent pairs to look at (180,000 pairs in total). In a class of 40
+  it is under one innocent pair per exam.
+* **Strict** flags only pairs above every pair seen in the real, clean class
+  (about 0.2 false flags per exam), and catches only heavy copying.
+* Counting identical answers almost never works: to keep innocent flags at
+  1 in 1,000 the count must reach 27 of 32, because honest strong students
+  match on most items anyway.
+* The **source** of a copier (who they copied from) is the top-ranked partner
+  in 79% of cases at 50% copying, which is what the proctor actually needs.
+* An index is evidence to check seating plans against, never proof by itself.
+
+![copying index](outputs/copying/copying_index.png)
+
+### Run
+
+```bash
+python copying.py --get-data                # SAT12 from the mirt package on CRAN (needs pyreadr)
+python copying.py
+python copying.py --answers my_class.csv --key 1,4,5,2,...   # your own exam: prints the top suspicious pairs
+python erasures.py                          # needs the UConn crops from get_data.py
+```
+
 ## Full sheets (`grader.py`, generated sheets)
 
 ### Pipeline
