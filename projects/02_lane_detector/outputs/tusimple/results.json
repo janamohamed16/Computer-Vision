@@ -1,0 +1,70 @@
+{
+ "default": {
+  "clips": 233,
+  "official_accuracy": 0.07952116203121223,
+  "official_fp": 0.9914163090128756,
+  "official_fn": 1.0,
+  "ego_point_accuracy": 0.1483627322427063,
+  "ego_lines_found": 0.0,
+  "both_lines_output": 0.6060606060606061,
+  "offset_mae_m": 0.26897231689175793,
+  "offset_median_err_m": 0.13031423470402773,
+  "departure_agreement": 0.8142857142857143,
+  "ego_point_accuracy_by_date": {
+   "0530": 0.1475501589440719,
+   "0531": 0.1125178270439183,
+   "0601": 0.18543880910609187
+  }
+ },
+ "tuned": {
+  "clips": 233,
+  "official_accuracy": 0.19469801173863402,
+  "official_fp": 0.9828326180257511,
+  "official_fn": 1.0,
+  "ego_point_accuracy": 0.3558111277972468,
+  "ego_lines_found": 0.0,
+  "both_lines_output": 0.645021645021645,
+  "offset_mae_m": 0.16535013238827964,
+  "offset_median_err_m": 0.09226641247386606,
+  "departure_agreement": 0.912751677852349,
+  "ego_point_accuracy_by_date": {
+   "0530": 0.3351761497056059,
+   "0531": 0.2935975013146259,
+   "0601": 0.4492898726005356
+  }
+ },
+ "tuned + video": {
+  "clips": 233,
+  "official_accuracy": 0.21269550367120746,
+  "official_fp": 1.0,
+  "official_fn": 1.0,
+  "ego_point_accuracy": 0.3872173478398963,
+  "ego_lines_found": 0.0,
+  "both_lines_output": 0.8441558441558441,
+  "offset_mae_m": 0.17460818395123662,
+  "offset_median_err_m": 0.08538768410115732,
+  "departure_agreement": 0.8769230769230769,
+  "ego_point_accuracy_by_date": {
+   "0530": 0.3780688794972288,
+   "0531": 0.3055488576490379,
+   "0601": 0.4827471537014631
+  }
+ },
+ "tuned + video + extended to horizon": {
+  "clips": 233,
+  "official_accuracy": 0.30601089533164166,
+  "official_fp": 0.6545064377682404,
+  "official_fn": 0.8160944206008582,
+  "ego_point_accuracy": 0.5484789804102053,
+  "ego_lines_found": 0.34698275862068967,
+  "both_lines_output": 0.8441558441558441,
+  "offset_mae_m": 0.17460818395123662,
+  "offset_median_err_m": 0.08538768410115732,
+  "departure_agreement": 0.8769230769230769,
+  "ego_point_accuracy_by_date": {
+   "0530": 0.5158127349909823,
+   "0531": 0.4082980688066353,
+   "0601": 0.7381542032550223
+  }
+ }
+}
