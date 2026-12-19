@@ -1,6 +1,7 @@
 """Download the Sapota fruit dataset and make a fruit-grouped split.
 
-    python get_data.py        # -> data/images/*.jpg, data/split.csv (path,label,split,group)
+    python get_data.py            # -> data/images/*.jpg, data/split.csv (path,label,split,group)
+    python get_data.py --avocado  # only the Hass avocado ripening set for avocado.py -> data/avocado (~1 GB)
 
 Source: Bhatt & Joshi 2025, "Dedicated dataset of Sapota (Manilkara zapota)
 fruit for machine vision applications", Data in Brief (CC BY 4.0), the copy on
@@ -96,5 +97,16 @@ def main():
         print(s, sum(r["split"] == s for r in rows))
 
 
+def get_avocado():
+    """'Hass' Avocado Ripening Photographic Dataset (Xavier et al. 2024, CC BY 4.0), HF copy."""
+    from huggingface_hub import snapshot_download
+    out = HERE / "data" / "avocado"
+    snapshot_download("c2p-cmd/hass_avocado", repo_type="dataset", local_dir=out, max_workers=8)
+    print("->", out)
+
+
 if __name__ == "__main__":
-    main()
+    if "--avocado" in sys.argv:
+        get_avocado()
+    else:
+        main()

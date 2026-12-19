@@ -10,3 +10,4 @@ torchvision>=0.17
 pandas>=2.0
 pyarrow>=15
 huggingface_hub>=0.23   # get_data.py
+openpyxl>=3.1      # avocado.py reads the dataset's .xlsx

@@ -6,6 +6,8 @@ spoilage). Two parts:
 * **Real data**: 6,010 photos of sapota fruit graded Large / Medium / Small /
   Spoiled by the dataset's authors (`sapota.py`). Size is measured from the
   segmented fruit and compared with learned graders.
+* **Ripeness and days until spoiling** on 9,899 daily photos of 331
+  avocados followed until they spoiled (`avocado.py`).
 * **Metric sizing** with a printed marker for millimetres (`sizer.py`, tested
   on synthetic photos with exact ground truth, further down).
 
@@ -85,6 +87,95 @@ python sapota.py eval -o outputs/sapota              # all graders, figures, res
 python sapota.py photo.jpg                           # measurements of one photo
 ```
 `outputs/cnn_masked/model.pt` is the background-hidden ResNet-18 (fp16).
+
+## Ripeness and days until it spoils (`avocado.py`)
+
+Sapota grades only say "spoiled" once it is too late. For selling or eating,
+the useful question is *how many days are left*. Answering it needs fruits
+that were followed until they spoiled, so this part uses a different fruit.
+
+**Data.** "'Hass' Avocado Ripening Photographic Dataset" (Xavier, Rodrigues
+& Silva 2024, Mendeley Data, CC BY 4.0, Hugging Face copy).
+
+* Avocados were photographed **every day** (both sides) in a light box until
+  they spoiled.
+* Each photo is rated on a 5-stage ripening index: 1 underripe, 2 breaking,
+  3 ripe, 4 ripe (last good day), 5 overripe.
+* **Ground truth for "days left"** is the day the fruit was first rated
+  overripe minus the day of the photo.
+
+The Hugging Face copy has 9,899 of the 14,710 photos:
+
+* all of the 10 °C cold-store group: 192 fruits, days 1–26;
+* only the first 8 days of the 20 °C group;
+* none of the room-temperature group (the original is behind a bot check).
+
+So days-left is tested on the 10 °C fruits, and stage on all photos. The
+split is **by fruit**: 83 test avocados, none of whose photos are used in
+training. The two sides of a fruit on one day are averaged.
+
+**A shortcut, removed first.** All fruits of one day were photographed in
+the same light-box session. The light-box pixels alone (no fruit) tell the
+day of the trial to about ±1.3 days, and so the days left (error 2.65 days),
+without looking at the fruit at all. Before any feature is computed, the box
+is therefore made neutral grey and painted out (`normalise()`), so only the
+fruit is seen. This cost about 2 points of stage accuracy and 0.1 day of
+error compared with the first, leaky run. The numbers below are without the
+shortcut.
+
+| Method | Stage right | Stage within 1 | Days-left error (mean) | Within 1 day | Within 2 days |
+|---|---|---|---|---|---|
+| Constant (median) | 25.5% | 58.8% | 5.53 d | 14% | 23% |
+| Colour statistics of the fruit, gradient boosting | 71.5% | 97.9% | 2.44 d | 20% | 44% |
+| ImageNet ResNet-50 features | 72.5% | 97.3% | 2.73 d | 22% | 41% |
+| **Colour + CNN features** | **74.8%** | **98.4%** | **2.36 d** | 22% | 44% |
+| Stage, then that stage's median days | 74.8% | 98.4% | 2.75 d | 31% | 51% |
+| *Reference: the expert's TRUE stage, then median days* | – | – | *2.19 d* | *41%* | *63%* |
+| *Reference: days since the trial began, no photo* | – | – | *2.10 d* | *25%* | *46%* |
+
+Error by the fruit's true stage (10 °C test fruits, best model):
+
+| Stage | Photos | True days left (10th–90th percentile) | Mean error | Within 2 days |
+|---|---|---|---|---|
+| 1 Underripe | 536 | 13–22 | 2.07 d | 49% |
+| 2 Breaking | 226 | 9–16 | 2.38 d | 40% |
+| 3 Ripe | 456 | 5–13 | 2.47 d | 45% |
+| 4 Ripe, last good | 386 | 1–7 | 2.56 d | 39% |
+| 5 Overripe | 77 | 0 | 2.74 d | 39% |
+
+**What this shows**
+
+* **Ripeness stage** is right 75% of the time and within one stage 98%.
+  The stages are a human rating of a continuous change, so neighbouring
+  stages overlap. Stage accuracy is 76% at 10 °C and 66% at 20 °C (only 8
+  days of 20 °C were available to learn from).
+* **Days left** is predicted to about ±2.4 days on average from one photo.
+  That is close to two references that each know something the photo does
+  not:
+  * the expert's exact stage gives 2.19 days, because fruits at the same
+    stage spoil at different speeds;
+  * the date the fruit came in gives 2.10 days, because fruits of one
+    harvest kept at 10 °C spoil at similar times.
+  So a photo is about as good as knowing the delivery date, which a shop
+  often does not know for a single fruit.
+* The regressor beats the stage table on the mean error. The table is more
+  often within 1–2 days but makes larger misses. A predicted stage 5 is
+  forced to 0 days left.
+* The numbers hold for fruit kept at 10 °C. Warmer storage ripens fruit
+  faster, which a photo cannot show; that needs training data from each
+  storage condition (the full Mendeley set has 20 °C and room temperature).
+
+![days left](outputs/avocado/days_left_scatter.png)
+
+![one fruit](outputs/avocado/one_fruit.jpg)
+
+*One test avocado, day by day: true stage → predicted stage, and true vs
+predicted days left.*
+
+```bash
+python get_data.py --avocado      # ~1 GB from Hugging Face
+python avocado.py                 # ResNet-50 features cached on the first run (~15 min on 4 CPU cores)
+```
 
 ## Metric sizing with a marker (`sizer.py`, synthetic test)
 

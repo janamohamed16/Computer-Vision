@@ -1,0 +1,177 @@
+{
+ "photos": 9899,
+ "fruits": 331,
+ "test_fruits": 83,
+ "fruits_reaching_overripe": 154,
+ "photos_by_storage": {
+  "T10": 8724,
+  "T20": 1175
+ },
+ "stage_counts": {
+  "1": 2660,
+  "2": 1309,
+  "3": 2248,
+  "4": 2209,
+  "5": 1473
+ },
+ "methods": {
+  "colour": {
+   "stage_acc": 0.7150706436420722,
+   "stage_within_1": 0.9791993720565149,
+   "days_mae": 2.4437496851986364,
+   "days_within_1": 0.20047590719809638,
+   "days_within_2": 0.43842950624628196,
+   "photos": 2548,
+   "photos_days": 1681
+  },
+  "CNN features": {
+   "stage_acc": 0.7252747252747253,
+   "stage_within_1": 0.9725274725274725,
+   "days_mae": 2.7308779283916342,
+   "days_within_1": 0.21534800713860797,
+   "days_within_2": 0.4116597263533611,
+   "photos": 2548,
+   "photos_days": 1681
+  },
+  "colour + CNN features": {
+   "stage_acc": 0.7480376766091051,
+   "stage_within_1": 0.9835164835164835,
+   "days_mae": 2.364601738704405,
+   "days_within_1": 0.2248661511005354,
+   "days_within_2": 0.4402141582391434,
+   "photos": 2548,
+   "photos_days": 1681
+  },
+  "stage lookup (CNN stage, median days)": {
+   "stage_acc": 0.7480376766091051,
+   "stage_within_1": 0.9835164835164835,
+   "days_mae": 2.753718024985128,
+   "days_within_1": 0.30696014277215944,
+   "days_within_2": 0.5127900059488399,
+   "photos": 2548,
+   "photos_days": 1681
+  },
+  "reference: TRUE stage, median days": {
+   "stage_acc": 1.0,
+   "stage_within_1": 1.0,
+   "days_mae": 2.1927424152290302,
+   "days_within_1": 0.4086853063652588,
+   "days_within_2": 0.6335514574657942,
+   "photos": 2548,
+   "photos_days": 1681
+  },
+  "reference: days since the trial began (no photo)": {
+   "stage_acc": 0.0,
+   "stage_within_1": 0.2664835164835165,
+   "days_mae": 2.1006711901870583,
+   "days_within_1": 0.2528256989886972,
+   "days_within_2": 0.45865556216537773,
+   "photos": 2548,
+   "photos_days": 1681
+  },
+  "constant (median days left)": {
+   "stage_acc": 0.2554945054945055,
+   "stage_within_1": 0.5879120879120879,
+   "days_mae": 5.527662105889352,
+   "days_within_1": 0.13920285544318858,
+   "days_within_2": 0.23200475907198095,
+   "photos": 2548,
+   "photos_days": 1681
+  }
+ },
+ "stage_acc_by_storage": {
+  "T10": 0.7589720868409393,
+  "T20": 0.6632302405498282
+ },
+ "days_by_true_stage": {
+  "1": {
+   "photos": 536,
+   "true_days_left_range": [
+    13.0,
+    22.0
+   ],
+   "mae": 2.071438966994691,
+   "within_2": 0.4925373134328358
+  },
+  "2": {
+   "photos": 226,
+   "true_days_left_range": [
+    9.0,
+    16.0
+   ],
+   "mae": 2.3843094327939016,
+   "within_2": 0.39823008849557523
+  },
+  "3": {
+   "photos": 456,
+   "true_days_left_range": [
+    5.0,
+    13.0
+   ],
+   "mae": 2.4737444609275254,
+   "within_2": 0.4517543859649123
+  },
+  "4": {
+   "photos": 386,
+   "true_days_left_range": [
+    1.0,
+    7.0
+   ],
+   "mae": 2.5563672734651828,
+   "within_2": 0.38860103626943004
+  },
+  "5": {
+   "photos": 77,
+   "true_days_left_range": [
+    0.0,
+    0.0
+   ],
+   "mae": 2.7398060117015173,
+   "within_2": 0.38961038961038963
+  }
+ },
+ "mae_by_true_days_left": {
+  "0-2": 2.676383066437478,
+  "3-5": 2.2207494250223534,
+  "6-10": 2.3992270824143134,
+  "11-20": 2.2194580465542955,
+  "21-40": 2.85257984206958
+ },
+ "confusion_stage_colour + CNN features": [
+  [
+   318,
+   24,
+   0,
+   0,
+   0
+  ],
+  [
+   27,
+   115,
+   24,
+   0,
+   0
+  ],
+  [
+   0,
+   19,
+   238,
+   63,
+   5
+  ],
+  [
+   0,
+   0,
+   49,
+   182,
+   32
+  ],
+  [
+   0,
+   3,
+   13,
+   66,
+   104
+  ]
+ ]
+}

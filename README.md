@@ -46,6 +46,19 @@ Everything was trained and evaluated on a 4-core CPU, without a GPU.
 
 Each README explains the numbers, including where the method fails.
 
+## Extras beyond the catalogue
+
+Five projects got an extra feature on top of the catalogue brief. Each one is
+tested on real data and has its own section in that project's README.
+
+| # | Extra | Result |
+|---|---|---|
+| 04 | [Spot fake and foreign coins](projects/04_coin_counter#spotting-fake-and-foreign-coins-fakespy) | Colour judged against the other coins in the photo catches 83% of real Indonesian coins and about 2/3 of nickel-plated or off-colour fakes, at about 4% false alarms. Classifier confidence catches 0–21%. Size fakes need a scale marker. |
+| 05 | [Erased-and-changed answers](projects/05_bubble_sheet_grader#erased-and-changed-answers-erasurespy) and [copying between students](projects/05_bubble_sheet_grader#copying-between-students-copyingpy) | CNN finds 99.7% of (synthetic, real-scan-based) erasures; a fill threshold finds 18%. On the real answers of 600 students to a 32-question test, the copying index catches 78% of students who copied half their answers (counting identical answers: 5%). |
+| 06 | [In / out line calls](projects/06_court_topdown_view#in--out-line-calls-from-the-court-geometry-line_callspy) | From the court geometry alone: calls 10 cm from the line are right 95% of the time on well-registered frames. At 1 cm only 60% are right: closer calls need a sharper camera. |
+| 08 | [Ripeness and days until spoiling](projects/08_produce_sizer#ripeness-and-days-until-it-spoils-avocadopy) | 9,899 daily photos of avocados followed until they spoiled: ripeness stage right 75% (within one stage 98%), days left to ±2.4 days from one photo. That is about as good as knowing the delivery date (±2.1). A light-box shortcut that leaked the photo date was found and removed first. |
+| 17 | [Zone alarm: where is it dangerously packed](projects/17_crowd_density#zone-alarm-where-is-it-dangerously-packed-zone_alarmpy) | A 4×4 zone grid finds 90% of dangerously packed zones (90% precision). An alarm on the whole photo's count finds 13%. |
+
 ## The projects
 
 | # | Project | Tier | Core techniques | Stretch goal |
