@@ -1,0 +1,7 @@
+reader-view crops ready in 52s; test accuracy before fine-tuning 0.8042
+epoch 1: val acc 0.8174
+epoch 2: val acc 0.5933
+epoch 3: val acc 0.3152
+epoch 4: val acc 0.8356
+epoch 5: val acc 0.8391
+TEST accuracy on reader-view crops: before 0.8042 -> after 0.8426

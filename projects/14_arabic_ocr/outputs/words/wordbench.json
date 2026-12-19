@@ -1,0 +1,23 @@
+{
+  "lines": 300,
+  "words": 749,
+  "lexicon_size": 89,
+  "components": {
+    "segmentation_correct_lines": 0.26666666666666666,
+    "char_accuracy_greedy": 0.34036606911606915,
+    "word_accuracy_greedy": 0.056074766355140186,
+    "word_accuracy_lexicon": 0.4699599465954606
+  },
+  "columns": {
+    "segmentation_correct_lines": 0.6566666666666666,
+    "char_accuracy_greedy": 0.48273637473637476,
+    "word_accuracy_greedy": 0.0774365821094793,
+    "word_accuracy_lexicon": 0.7222963951935915
+  },
+  "columns + hijja-like crops": {
+    "segmentation_correct_lines": 0.6566666666666666,
+    "char_accuracy_greedy": 0.8197356254856255,
+    "word_accuracy_greedy": 0.527369826435247,
+    "word_accuracy_lexicon": 0.8170894526034713
+  }
+}

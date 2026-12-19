@@ -1,0 +1,32 @@
+truth: قصير يد ابيض
+greedy: قصير يد ابءيض
+lexicon: قصير يد النيل
+
+truth: قطن مريض ورق
+greedy: قطعزس مريض وسرق
+lexicon: اسوان مريض ازرق
+
+truth: ضوء كتاب جديد
+greedy: ضاعء كتاد بديط
+lexicon: سماء كتاب جديد
+
+truth: اسوان نخل جبل
+greedy: اسواء نخل جبل
+lexicon: اسوان نخل جبل
+
+truth: امن صوت
+greedy: امن صوت
+lexicon: امن صوت
+
+truth: احمر النيل
+greedy: ساحمر النيل
+lexicon: مرحبا النيل
+
+truth: قصير نخل
+greedy: قصير نخل
+lexicon: قصير نخل
+
+truth: فلاح ضوء صوت
+greedy: غلاهح ضوك صوت
+lexicon: طماطم ضوء صوت
+

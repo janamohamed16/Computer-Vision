@@ -83,24 +83,60 @@ def square_crop(mask: np.ndarray, size: int = 32, pad_frac: float = 0.12) -> np.
     return cv2.resize(canvas, (size, size), interpolation=cv2.INTER_AREA)
 
 
-def segment(img: np.ndarray, size: int = 32) -> list[Glyph]:
+def group_columns(bw: np.ndarray, max_gap: int = 2) -> list[list[int]]:
+    """Group components whose column ranges overlap (or are at most ``max_gap``
+    px apart) into one letter. Returns lists of label ids, RTL order.
+
+    For hand-printed (boxed) writing every letter owns its own columns, so this
+    keeps dots, hamza and strokes that a child's pen broke apart with their
+    letter, without the size rule of ``group_glyphs``."""
+    comps, _ = components(bw)
+    spans = sorted((c[0], c[0] + c[2], c[5]) for c in comps)
+    groups, cur, end = [], [], -10**9
+    for x0, x1, k in spans:
+        if cur and x0 > end + max_gap:
+            groups.append(cur)
+            cur = []
+        cur.append(k)
+        end = max(end, x1) if len(cur) > 1 else x1
+    if cur:
+        groups.append(cur)
+    return groups[::-1]                                   # right to left
+
+
+def segment(img: np.ndarray, size: int = 32, method: str = "components", pad_frac: float = 0.12,
+            grey_crops: bool = False) -> list[Glyph]:
+    """``method``: "components" (connected components + dot merging by size,
+    also handles letters that overlap in x) or "columns" (column grouping,
+    for hand-printed letters that do not overlap)."""
     bw = binarize(img)
     _, lab = components(bw)
+    if grey_crops:
+        g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY) if img.ndim == 3 else img
+        ink = 255 - g if (bw > 0).mean() < 0.5 and g.mean() > 127 else g     # white ink on black
     out = []
-    for labels in group_glyphs(bw):
+    grouping = group_columns(bw) if method == "columns" else group_glyphs(bw)
+    for labels in grouping:
         m = np.isin(lab, labels).astype(np.uint8) * 255
         ys, xs = np.nonzero(m)
+        if grey_crops:
+            # the pen's grey levels inside (a slightly grown) letter mask: keeps the
+            # anti-aliased stroke width the CNN was trained on
+            m = np.where(cv2.dilate(m, np.ones((3, 3), np.uint8)) > 0, ink, 0).astype(np.uint8)
         out.append(Glyph(int(xs.min()), int(ys.min()), int(np.ptp(xs) + 1), int(np.ptp(ys) + 1),
-                         square_crop(m, size)))
+                         square_crop(m, size, pad_frac)))
     return out
 
 
-def split_words(glyphs: list[Glyph], gap_factor: float = 1.2) -> list[list[Glyph]]:
-    """Split an RTL glyph sequence into words where the gap is unusually wide."""
+def split_words(glyphs: list[Glyph], gap_factor: float = 2.5, min_gap: int = 8) -> list[list[Glyph]]:
+    """Split an RTL glyph sequence into words where the gap is unusually wide:
+    more than ``gap_factor`` times the median gap between letters (most gaps
+    in a line are letter gaps, not word gaps)."""
     if not glyphs:
         return []
     gaps = [g_prev.x - (g.x + g.w) for g_prev, g in zip(glyphs, glyphs[1:])]
-    thresh = gap_factor * np.median([g.w for g in glyphs])
+    pos = [g for g in gaps if g > 0]
+    thresh = max(gap_factor * float(np.median(pos)) if pos else min_gap, min_gap)
     words, cur = [], [glyphs[0]]
     for gap, g in zip(gaps, glyphs[1:]):
         if gap > thresh:

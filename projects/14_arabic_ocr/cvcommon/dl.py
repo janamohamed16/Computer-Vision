@@ -374,8 +374,11 @@ def save_checkpoint(path: str | Path, model: nn.Module, arch: str, class_names, 
 
 def load_checkpoint(path: str | Path) -> tuple[nn.Module, dict]:
     ck = torch.load(path, map_location="cpu", weights_only=False)
-    m = build_model(ck["arch"], len(ck["class_names"]), pretrained=False, freeze_backbone=False,
-                    in_chans=1 if ck.get("grayscale") else 3)
+    if ck["arch"] == "smallcnn" and ck.get("extra", {}).get("width"):
+        m = SmallCNN(len(ck["class_names"]), 1 if ck.get("grayscale") else 3, ck["extra"]["width"])
+    else:
+        m = build_model(ck["arch"], len(ck["class_names"]), pretrained=False, freeze_backbone=False,
+                        in_chans=1 if ck.get("grayscale") else 3)
     m.load_state_dict(ck["state_dict"])
     m.eval()
     return m, ck

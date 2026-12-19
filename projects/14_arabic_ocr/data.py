@@ -28,6 +28,8 @@ FOLDERS = [f"{i:02d}_{n}" for i, n in enumerate(NAMES)]
 
 
 def folder_to_letter(folder: str) -> str:
+    if folder.endswith("hamza"):
+        return "ء"
     return LETTERS[int(folder.split("_")[0])]
 
 
