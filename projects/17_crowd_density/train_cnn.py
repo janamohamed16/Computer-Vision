@@ -1,10 +1,12 @@
 """Train the CSRNet-style density regressor.
 
-    python train_cnn.py --shanghaitech data/ShanghaiTech --part part_B -o runs/csrnet --epochs 50
+    python train_cnn.py --shanghaitech data/ShanghaiTech --part part_B -o runs/csrnet_B --epochs 60
     python train_cnn.py --points-folder data/my_crowd -o runs/mine --no-pretrained
 
 Random 256x256 crops + flips; loss = pixel MSE on the (x 100 scaled) density
-map at stride 8. Reports validation MAE / RMSE of the count.
+map at stride 8. 10 % of the training images are held out for model selection
+(best validation MAE); the chosen model is then scored once on the official
+TEST split, which is never used for any decision.
 """
 from __future__ import annotations
 
@@ -75,16 +77,22 @@ def evaluate(model, ds: CrowdDataset) -> dict:
 
 
 def train(train_s, val_s, out: Path, epochs: int = 50, lr: float = 1e-4, pretrained: bool = True,
-          batch_size: int = 4, sigma: float | None = 4.0, log=print) -> dict:
+          batch_size: int = 4, sigma: float | None = 4.0, arch: str = "csrnet", max_side: int = 1024,
+          log=print) -> dict:
+    import time
     seed_everything(0)
+    torch.set_num_threads(4)
     out.mkdir(parents=True, exist_ok=True)
     dev = device()
-    model = dn.build_csrnet(pretrained).to(dev)
-    tr = DataLoader(CrowdDataset(train_s, sigma=sigma), batch_size, shuffle=True)
-    va = CrowdDataset(val_s, crop=None, train=False, sigma=sigma)
+    model = dn.build_model(arch, pretrained).to(dev)
+    tr = DataLoader(CrowdDataset(train_s, sigma=sigma, max_side=max_side), batch_size, shuffle=True,
+                    num_workers=2, persistent_workers=True)
+    va = CrowdDataset(val_s, crop=None, train=False, sigma=sigma, max_side=max_side)
+    hist = []
     opt = torch.optim.Adam(model.parameters(), lr=lr)
     best = None
     for ep in range(epochs):
+        t0 = time.time()
         model.train()
         tot = 0.0
         for x, y in tr:
@@ -93,17 +101,21 @@ def train(train_s, val_s, out: Path, epochs: int = 50, lr: float = 1e-4, pretrai
             opt.zero_grad(); loss.backward(); opt.step()
             tot += loss.item()
         m = evaluate(model, va)
-        log(f"epoch {ep + 1:3d}  loss {tot / max(len(tr), 1):.4f}  val MAE {m['mae']:.2f}  RMSE {m['rmse']:.2f}")
+        log(f"epoch {ep + 1:3d}  loss {tot / max(len(tr), 1):.4f}  val MAE {m['mae']:.2f}  RMSE {m['rmse']:.2f}"
+            f"  ({time.time() - t0:.0f}s)")
+        hist.append({"epoch": ep + 1, "loss": tot / max(len(tr), 1), **m})
         if best is None or m["mae"] < best["mae"]:
-            best = m
-            torch.save({"state_dict": model.state_dict(), "scale": SCALE, "stride": STRIDE}, out / "csrnet.pt")
-    (out / "report.json").write_text(json.dumps(best, indent=2))
+            best = {**m, "epoch": ep + 1}
+            torch.save({"state_dict": model.state_dict(), "scale": SCALE, "stride": STRIDE, "arch": arch,
+                        "max_side": max_side}, out / "model.pt")
+    (out / "history.json").write_text(json.dumps(hist, indent=2))
+    (out / "report.json").write_text(json.dumps({"best_val": best}, indent=2))
     return best
 
 
 def load_model(path: str | Path):
     ck = torch.load(path, map_location="cpu", weights_only=False)
-    m = dn.build_csrnet(pretrained=False)
+    m = dn.build_model(ck.get("arch", "csrnet"), pretrained=False)
     m.load_state_dict(ck["state_dict"])
     return m, ck["scale"]
 
@@ -114,6 +126,8 @@ def main(argv=None) -> None:
     g.add_argument("--shanghaitech")
     g.add_argument("--points-folder", help="folder with images/ and points/ (val = last 20%)")
     ap.add_argument("--part", default="part_B")
+    ap.add_argument("--arch", choices=["csrnet", "resnet18"], default="csrnet")
+    ap.add_argument("--max-side", type=int, default=1024, help="resize images so the long side is at most this")
     ap.add_argument("-o", "--out", default="runs/csrnet")
     ap.add_argument("--epochs", type=int, default=50)
     ap.add_argument("--lr", type=float, default=1e-4)
@@ -121,15 +135,16 @@ def main(argv=None) -> None:
     ap.add_argument("--adaptive-sigma", action="store_true", help="geometry-adaptive kernels (dense crowds)")
     a = ap.parse_args(argv)
     if a.shanghaitech:
-        tr = dn.load_shanghaitech(a.shanghaitech, a.part, "train_data")
-        va = dn.load_shanghaitech(a.shanghaitech, a.part, "test_data")
+        s = dn.load_shanghaitech(a.shanghaitech, a.part, "train_data")
     else:
         s = dn.load_points_folder(a.points_folder)
-        k = max(1, int(0.8 * len(s)))
-        tr, va = s[:k], s[k:]
+    rng = np.random.default_rng(0)
+    idx = rng.permutation(len(s))
+    k = max(1, int(round(0.1 * len(s))))
+    tr, va = [s[i] for i in idx[k:]], [s[i] for i in idx[:k]]
     best = train(tr, va, Path(a.out), a.epochs, a.lr, not a.no_pretrained,
-                 sigma=None if a.adaptive_sigma else 4.0)
-    print("best:", best)
+                 sigma=None if a.adaptive_sigma else 4.0, arch=a.arch, max_side=a.max_side)
+    print("best on validation:", best)
 
 
 if __name__ == "__main__":

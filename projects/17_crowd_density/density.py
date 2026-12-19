@@ -165,6 +165,27 @@ def build_csrnet(pretrained: bool = True, light: bool = True):
     return nn.Sequential(front, back)
 
 
+class ResNetDensity:
+    """Lighter alternative for CPU: ImageNet ResNet-18 up to layer3 (stride 16),
+    2x upsampling and a small conv decoder -> density at stride 8."""
+
+    @staticmethod
+    def build(pretrained: bool = True):
+        import torch.nn as nn
+        import torchvision.models as tvm
+        r = tvm.resnet18(weights="DEFAULT" if pretrained else None)
+        front = nn.Sequential(r.conv1, r.bn1, r.relu, r.maxpool, r.layer1, r.layer2, r.layer3)
+        back = nn.Sequential(nn.Upsample(scale_factor=2, mode="bilinear", align_corners=False),
+                             nn.Conv2d(256, 128, 3, padding=2, dilation=2), nn.ReLU(inplace=True),
+                             nn.Conv2d(128, 64, 3, padding=2, dilation=2), nn.ReLU(inplace=True),
+                             nn.Conv2d(64, 1, 1))
+        return nn.Sequential(front, back)
+
+
+def build_model(arch: str = "csrnet", pretrained: bool = True):
+    return ResNetDensity.build(pretrained) if arch == "resnet18" else build_csrnet(pretrained)
+
+
 def predict_density(model, img_bgr: np.ndarray) -> np.ndarray:
     import torch
     from cvcommon.dl import IMAGENET_MEAN, IMAGENET_STD
