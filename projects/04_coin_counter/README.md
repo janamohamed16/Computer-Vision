@@ -72,6 +72,98 @@ python eurocoins.py train -o runs/frcnn              # ~30 min on 2 CPU cores
 python eurocoins.py eval --model runs/frcnn/model.pt -o outputs/euro   # or the committed outputs/euro/frcnn.pt (fp16)
 ```
 
+## Spotting fake and foreign coins (`fakes.py`)
+
+A counter that only knows 8 coins will still call a foreign coin or a
+counterfeit "50 cent", and the usual guard (a low classifier confidence)
+barely helps. `fakes.py` gives every coin a **strangeness score** and sets
+coins with a high score aside for a person to check. Each coin is compared
+with the training coins of the class it was named as:
+
+* **design**: a ResNet-18 fine-tuned on *greyscale* crops, so it learns the
+  relief, numerals and stars and not the colour. Score = distance to the 5
+  closest training coins of that class. (Bonus: this CNN names the
+  denomination of **84.5%** of the test coins, against 63% for the Faster
+  R-CNN above.)
+* **colour**: the metal colour (Lab a\*, b\* of the inner disc) against that
+  class. Each phone has its own white balance, so the colour is judged
+  *relative to the other coins in the same photo*. In a first run without
+  this step, the colour check caught only 0–15% of the plated and foreign
+  coins.
+* **size**: the diameter relative to the other coins in the photo.
+* **combined**: the larger of the design and colour scores.
+
+**Data.** Genuine coins are the 220 test coins of the Eurocoin groups never
+used for training (gp1, gp7). There are three kinds of odd coins:
+
+* **Foreign:** 396 real Indonesian rupiah coins (IDR 100/200/500/1000, IDR
+  Coins Dataset on Hugging Face, MIT). Caveat: these come from another
+  camera and background, which makes them easier to separate.
+* **Unseen euro:** each denomination in turn is left out of training and
+  must be flagged. These are the same phones and backgrounds, so it is the
+  hardest case.
+* **Counterfeits:** made from the real test coins:
+  * a copper coin plated to the colour of that photo's gold coins, and the
+    reverse;
+  * nickel-plated (no colour);
+  * a 20° hue shift;
+  * a cast copy (soft relief);
+  * a coin 10% too big or too small.
+
+Thresholds are set on the training groups only (each group scored by a
+model trained on the others) to flag 5% of genuine coins. On the test
+groups they flag 0.5–3.6% of genuine coins.
+
+| Odd coins | Classifier confidence (usual guard) | Design | Colour | Size | Combined |
+|---|---|---|---|---|---|
+| Foreign: Indonesian rupiah (396) | 19% (0.82) | 6% (0.85) | **83% (0.97)** | – | 49% (0.97) |
+| Unseen euro denomination (mean of 8)* | 21% (0.76) | 21% (0.76) | 13% (0.56) | **31% (0.81)** | 15% (0.69) |
+| Copper coin plated gold (81) | 1% (0.58) | 1% (0.57) | 15% (0.90) | 0% (0.48) | 5% (0.90) |
+| Gold coin plated copper (96) | 1% (0.51) | 2% (0.52) | 1% (0.77) | 8% (0.53) | 1% (0.76) |
+| Nickel-plated (220) | 0% (0.50) | 1% (0.50) | **63% (0.92)** | 4% (0.50) | 44% (0.92) |
+| Hue shifted 20° (220) | 0% (0.50) | 1% (0.50) | **66% (0.91)** | 4% (0.49) | 57% (0.91) |
+| Cast copy, soft relief (220) | 10% (0.85) | 17% (**0.96**) | 19% (0.75) | 6% (0.68) | 13% (0.89) |
+| 10% too big (220) | 0% (0.50) | 1% (0.50) | 4% (0.50) | 8% (0.76) | 2% (0.50) |
+| 10% too small (220) | 0% (0.50) | 1% (0.50) | 4% (0.50) | 2% (0.74) | 2% (0.50) |
+
+Each cell is the share of odd coins caught, with the AUROC in brackets
+(1.0 = perfect ranking, 0.5 = chance). \*For the unseen-euro test, the
+threshold flags 5% of the known test coins, because calibrating each of
+the 8 left-out models on folds would take 8× longer.
+
+**What this shows**
+
+* The usual guard, low classifier confidence, misses nearly everything. A
+  model is confidently wrong on coins it has never seen.
+* **Colour is the strongest single check.** It catches 83% of real
+  foreign coins (their aluminium and nickel are unlike any euro metal) and
+  about two thirds of nickel-plated or off-colour fakes. It needs genuine
+  coins in the same photo to judge the white balance.
+* **Plating one euro metal to look like another** is ranked well (AUROC
+  0.77–0.90) but rarely crosses the strict threshold. Copper and "Nordic
+  gold" differ by only about 10 a\* units, close to the spread between
+  phones.
+* **Cast copies** are found by the design score (AUROC 0.96), but only
+  17% cross the strict threshold, because blurry genuine photos look
+  similar.
+* **A coin 10% too big or small cannot be caught here**, because the
+  photos have no scale. In euro coins 10% is about the gap between two
+  denominations, so a wrong-size fake just looks like its neighbour. The
+  Egyptian version below measures diameters in mm against a printed
+  marker, which is what this check needs.
+* A **new euro denomination** is the hardest case (15–31% caught):
+  different euro coins share metals and layout.
+
+![fake examples](outputs/fakes/fakes_examples.jpg)
+
+*Rows: genuine test coins; copper coins plated gold; gold coins plated
+copper; nickel-plated; cast copies; rupiah (4 most and 4 least strange).*
+
+```bash
+python get_data.py --foreign      # adds the rupiah coins (285 MB)
+python fakes.py                   # about 25 min on 4 CPU cores (14 short CNN trainings)
+```
+
 ## Egyptian coins with a scale marker (`coins.py`, generated photos)
 
 ### Pipeline (`coins.py`)

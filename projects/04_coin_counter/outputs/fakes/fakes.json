@@ -1,0 +1,504 @@
+{
+ "train_coins": 691,
+ "test_coins": 220,
+ "false_alarm_target": 0.05,
+ "thresholds": {
+  "confidence": 0.6868903636932373,
+  "neighbours": 0.15785184502601624,
+  "colour": 4.646141103253635,
+  "size": 2.16010319314103,
+  "combined": 1.1630052071787333
+ },
+ "denomination_accuracy_design_cnn": 0.8454545454545455,
+ "genuine_test_flagged": {
+  "confidence": 0.004545454545454545,
+  "neighbours": 0.013636363636363636,
+  "colour": 0.03636363636363636,
+  "size": 0.03636363636363636,
+  "combined": 0.01818181818181818
+ },
+ "foreign_rupiah": {
+  "coins": 396,
+  "confidence": {
+   "auroc": 0.8218319559228651,
+   "caught": 0.1919191919191919,
+   "genuine_flagged": 0.004545454545454545
+  },
+  "neighbours": {
+   "auroc": 0.8471074380165289,
+   "caught": 0.05555555555555555,
+   "genuine_flagged": 0.013636363636363636
+  },
+  "colour": {
+   "auroc": 0.9685032139577594,
+   "caught": 0.8257575757575758,
+   "genuine_flagged": 0.03636363636363636
+  },
+  "combined": {
+   "auroc": 0.9720615243342516,
+   "caught": 0.49242424242424243,
+   "genuine_flagged": 0.01818181818181818
+  },
+  "named_as": {
+   "10_cent": 128,
+   "1_cent": 45,
+   "1_euro": 36,
+   "20_cent": 72,
+   "2_cent": 2,
+   "50_cent": 109,
+   "5_cent": 4
+  },
+  "caught_by_coin_combined": {
+   "five_hundred_rupiah": 0.4166666666666667,
+   "one_hundred_rupiah": 0.6621621621621622,
+   "one_thousand_rupiah": 0.32857142857142857,
+   "two_hundred_rupiah": 0.7166666666666667
+  }
+ },
+ "unseen_euro": {
+  "10_cent": {
+   "confidence": {
+    "auroc": 0.9411583011583011,
+    "caught": 0.5428571428571428,
+    "genuine_flagged": 0.05405405405405406
+   },
+   "neighbours": {
+    "auroc": 0.9411583011583011,
+    "caught": 0.5714285714285714,
+    "genuine_flagged": 0.05405405405405406
+   },
+   "colour": {
+    "auroc": 0.608030888030888,
+    "caught": 0.2,
+    "genuine_flagged": 0.05405405405405406
+   },
+   "size": {
+    "auroc": 0.8046332046332046,
+    "caught": 0.42857142857142855,
+    "genuine_flagged": 0.05405405405405406
+   },
+   "combined": {
+    "auroc": 0.899150579150579,
+    "caught": 0.42857142857142855,
+    "genuine_flagged": 0.05405405405405406
+   },
+   "coins": 35
+  },
+  "1_cent": {
+   "confidence": {
+    "auroc": 0.5831037649219467,
+    "caught": 0.0,
+    "genuine_flagged": 0.050505050505050504
+   },
+   "neighbours": {
+    "auroc": 0.6473829201101928,
+    "caught": 0.045454545454545456,
+    "genuine_flagged": 0.050505050505050504
+   },
+   "colour": {
+    "auroc": 0.3083103764921947,
+    "caught": 0.0,
+    "genuine_flagged": 0.050505050505050504
+   },
+   "size": {
+    "auroc": 0.800275482093664,
+    "caught": 0.36363636363636365,
+    "genuine_flagged": 0.050505050505050504
+   },
+   "combined": {
+    "auroc": 0.4421487603305785,
+    "caught": 0.0,
+    "genuine_flagged": 0.050505050505050504
+   },
+   "coins": 22
+  },
+  "1_euro": {
+   "confidence": {
+    "auroc": 0.7051445578231292,
+    "caught": 0.08333333333333333,
+    "genuine_flagged": 0.05102040816326531
+   },
+   "neighbours": {
+    "auroc": 0.8084608843537415,
+    "caught": 0.2916666666666667,
+    "genuine_flagged": 0.05102040816326531
+   },
+   "colour": {
+    "auroc": 0.814625850340136,
+    "caught": 0.4166666666666667,
+    "genuine_flagged": 0.05102040816326531
+   },
+   "size": {
+    "auroc": 0.7978316326530612,
+    "caught": 0.20833333333333334,
+    "genuine_flagged": 0.05102040816326531
+   },
+   "combined": {
+    "auroc": 0.8424744897959183,
+    "caught": 0.2916666666666667,
+    "genuine_flagged": 0.05102040816326531
+   },
+   "coins": 24
+  },
+  "20_cent": {
+   "confidence": {
+    "auroc": 0.7973333333333333,
+    "caught": 0.28,
+    "genuine_flagged": 0.05128205128205128
+   },
+   "neighbours": {
+    "auroc": 0.7655384615384615,
+    "caught": 0.2,
+    "genuine_flagged": 0.05128205128205128
+   },
+   "colour": {
+    "auroc": 0.4457435897435898,
+    "caught": 0.0,
+    "genuine_flagged": 0.05128205128205128
+   },
+   "size": {
+    "auroc": 0.8548717948717949,
+    "caught": 0.12,
+    "genuine_flagged": 0.05128205128205128
+   },
+   "combined": {
+    "auroc": 0.6408205128205129,
+    "caught": 0.04,
+    "genuine_flagged": 0.05128205128205128
+   },
+   "coins": 25
+  },
+  "2_cent": {
+   "confidence": {
+    "auroc": 0.8832908163265306,
+    "caught": 0.25,
+    "genuine_flagged": 0.05102040816326531
+   },
+   "neighbours": {
+    "auroc": 0.8142006802721089,
+    "caught": 0.125,
+    "genuine_flagged": 0.05102040816326531
+   },
+   "colour": {
+    "auroc": 0.5533588435374149,
+    "caught": 0.041666666666666664,
+    "genuine_flagged": 0.05102040816326531
+   },
+   "size": {
+    "auroc": 0.7784863945578231,
+    "caught": 0.08333333333333333,
+    "genuine_flagged": 0.05102040816326531
+   },
+   "combined": {
+    "auroc": 0.7008928571428572,
+    "caught": 0.0,
+    "genuine_flagged": 0.05102040816326531
+   },
+   "coins": 24
+  },
+  "2_euro": {
+   "confidence": {
+    "auroc": 0.8138256087981147,
+    "caught": 0.3157894736842105,
+    "genuine_flagged": 0.04975124378109453
+   },
+   "neighbours": {
+    "auroc": 0.8373919874312648,
+    "caught": 0.2631578947368421,
+    "genuine_flagged": 0.04975124378109453
+   },
+   "colour": {
+    "auroc": 0.5810421576328882,
+    "caught": 0.15789473684210525,
+    "genuine_flagged": 0.04975124378109453
+   },
+   "size": {
+    "auroc": 0.8256087981146897,
+    "caught": 0.5789473684210527,
+    "genuine_flagged": 0.04975124378109453
+   },
+   "combined": {
+    "auroc": 0.7771667975909924,
+    "caught": 0.21052631578947367,
+    "genuine_flagged": 0.04975124378109453
+   },
+   "coins": 19
+  },
+  "50_cent": {
+   "confidence": {
+    "auroc": 0.7442632850241546,
+    "caught": 0.16666666666666666,
+    "genuine_flagged": 0.05434782608695652
+   },
+   "neighbours": {
+    "auroc": 0.730072463768116,
+    "caught": 0.19444444444444445,
+    "genuine_flagged": 0.05434782608695652
+   },
+   "colour": {
+    "auroc": 0.5301932367149758,
+    "caught": 0.08333333333333333,
+    "genuine_flagged": 0.05434782608695652
+   },
+   "size": {
+    "auroc": 0.8882850241545894,
+    "caught": 0.5555555555555556,
+    "genuine_flagged": 0.05434782608695652
+   },
+   "combined": {
+    "auroc": 0.6251509661835749,
+    "caught": 0.16666666666666666,
+    "genuine_flagged": 0.05434782608695652
+   },
+   "coins": 36
+  },
+  "5_cent": {
+   "confidence": {
+    "auroc": 0.5942857142857143,
+    "caught": 0.05714285714285714,
+    "genuine_flagged": 0.05405405405405406
+   },
+   "neighbours": {
+    "auroc": 0.547027027027027,
+    "caught": 0.02857142857142857,
+    "genuine_flagged": 0.05405405405405406
+   },
+   "colour": {
+    "auroc": 0.6281081081081081,
+    "caught": 0.14285714285714285,
+    "genuine_flagged": 0.05405405405405406
+   },
+   "size": {
+    "auroc": 0.766023166023166,
+    "caught": 0.11428571428571428,
+    "genuine_flagged": 0.05405405405405406
+   },
+   "combined": {
+    "auroc": 0.5652509652509652,
+    "caught": 0.08571428571428572,
+    "genuine_flagged": 0.05405405405405406
+   },
+   "coins": 35
+  }
+ },
+ "unseen_euro_mean": {
+  "confidence": {
+   "auroc": 0.7578006727089031,
+   "caught": 0.21197368421052631
+  },
+  "neighbours": {
+   "auroc": 0.7614040907074017,
+   "caught": 0.21496544391281233
+  },
+  "colour": {
+   "auroc": 0.5586766313250244,
+   "caught": 0.13030231829573935
+  },
+  "size": {
+   "auroc": 0.8145019371377491,
+   "caught": 0.3065828871420977
+  },
+  "combined": {
+   "auroc": 0.6866319910332473,
+   "caught": 0.15289317042606515
+  }
+ },
+ "counterfeits": {
+  "copper coin plated gold": {
+   "confidence": {
+    "auroc": 0.5755331088664422,
+    "caught": 0.012345679012345678,
+    "genuine_flagged": 0.004545454545454545
+   },
+   "neighbours": {
+    "auroc": 0.5674523007856341,
+    "caught": 0.012345679012345678,
+    "genuine_flagged": 0.013636363636363636
+   },
+   "colour": {
+    "auroc": 0.900729517396184,
+    "caught": 0.14814814814814814,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "size": {
+    "auroc": 0.4801907968574636,
+    "caught": 0.0,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "combined": {
+    "auroc": 0.8960718294051627,
+    "caught": 0.04938271604938271,
+    "genuine_flagged": 0.01818181818181818
+   },
+   "coins": 81
+  },
+  "gold coin plated copper": {
+   "confidence": {
+    "auroc": 0.5112689393939394,
+    "caught": 0.010416666666666666,
+    "genuine_flagged": 0.004545454545454545
+   },
+   "neighbours": {
+    "auroc": 0.5225852272727273,
+    "caught": 0.020833333333333332,
+    "genuine_flagged": 0.013636363636363636
+   },
+   "colour": {
+    "auroc": 0.7690814393939395,
+    "caught": 0.010416666666666666,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "size": {
+    "auroc": 0.5337121212121213,
+    "caught": 0.08333333333333333,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "combined": {
+    "auroc": 0.7628314393939393,
+    "caught": 0.010416666666666666,
+    "genuine_flagged": 0.01818181818181818
+   },
+   "coins": 96
+  },
+  "nickel-plated (no colour)": {
+   "confidence": {
+    "auroc": 0.49927685950413225,
+    "caught": 0.004545454545454545,
+    "genuine_flagged": 0.004545454545454545
+   },
+   "neighbours": {
+    "auroc": 0.500413223140496,
+    "caught": 0.00909090909090909,
+    "genuine_flagged": 0.013636363636363636
+   },
+   "colour": {
+    "auroc": 0.9220661157024793,
+    "caught": 0.6272727272727273,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "size": {
+    "auroc": 0.5041838842975206,
+    "caught": 0.03636363636363636,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "combined": {
+    "auroc": 0.9158677685950414,
+    "caught": 0.43636363636363634,
+    "genuine_flagged": 0.01818181818181818
+   },
+   "coins": 220
+  },
+  "hue shifted 20 degrees": {
+   "confidence": {
+    "auroc": 0.4992148760330579,
+    "caught": 0.004545454545454545,
+    "genuine_flagged": 0.004545454545454545
+   },
+   "neighbours": {
+    "auroc": 0.5048863636363636,
+    "caught": 0.013636363636363636,
+    "genuine_flagged": 0.013636363636363636
+   },
+   "colour": {
+    "auroc": 0.9133057851239669,
+    "caught": 0.6590909090909091,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "size": {
+    "auroc": 0.49314049586776865,
+    "caught": 0.03636363636363636,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "combined": {
+    "auroc": 0.9099793388429753,
+    "caught": 0.5727272727272728,
+    "genuine_flagged": 0.01818181818181818
+   },
+   "coins": 220
+  },
+  "cast copy (soft relief)": {
+   "confidence": {
+    "auroc": 0.8526446280991735,
+    "caught": 0.10454545454545454,
+    "genuine_flagged": 0.004545454545454545
+   },
+   "neighbours": {
+    "auroc": 0.9637396694214876,
+    "caught": 0.16818181818181818,
+    "genuine_flagged": 0.013636363636363636
+   },
+   "colour": {
+    "auroc": 0.7479752066115704,
+    "caught": 0.18636363636363637,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "size": {
+    "auroc": 0.6815185950413224,
+    "caught": 0.05909090909090909,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "combined": {
+    "auroc": 0.8928099173553719,
+    "caught": 0.12727272727272726,
+    "genuine_flagged": 0.01818181818181818
+   },
+   "coins": 220
+  },
+  "10% too big": {
+   "confidence": {
+    "auroc": 0.5,
+    "caught": 0.004545454545454545,
+    "genuine_flagged": 0.004545454545454545
+   },
+   "neighbours": {
+    "auroc": 0.5,
+    "caught": 0.013636363636363636,
+    "genuine_flagged": 0.013636363636363636
+   },
+   "colour": {
+    "auroc": 0.5,
+    "caught": 0.03636363636363636,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "size": {
+    "auroc": 0.7574173553719009,
+    "caught": 0.07727272727272727,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "combined": {
+    "auroc": 0.5,
+    "caught": 0.01818181818181818,
+    "genuine_flagged": 0.01818181818181818
+   },
+   "coins": 220
+  },
+  "10% too small": {
+   "confidence": {
+    "auroc": 0.5,
+    "caught": 0.004545454545454545,
+    "genuine_flagged": 0.004545454545454545
+   },
+   "neighbours": {
+    "auroc": 0.5,
+    "caught": 0.013636363636363636,
+    "genuine_flagged": 0.013636363636363636
+   },
+   "colour": {
+    "auroc": 0.5,
+    "caught": 0.03636363636363636,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "size": {
+    "auroc": 0.7412603305785124,
+    "caught": 0.022727272727272728,
+    "genuine_flagged": 0.03636363636363636
+   },
+   "combined": {
+    "auroc": 0.5,
+    "caught": 0.01818181818181818,
+    "genuine_flagged": 0.01818181818181818
+   },
+   "coins": 220
+  }
+ }
+}
