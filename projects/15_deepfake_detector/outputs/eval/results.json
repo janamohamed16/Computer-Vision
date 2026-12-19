@@ -1,0 +1,43 @@
+{
+ "frames": {
+  "n": 2317,
+  "auc": 0.8591278440396393,
+  "acc@0.5": 0.753992231333621,
+  "bal_acc@0.5": 0.7715852575402155,
+  "threshold_from_val": 0.46315300107002266,
+  "bal_acc@val_thr": 0.7680481244448936
+ },
+ "videos": {
+  "n": 232,
+  "auc": 0.9010658914728682,
+  "threshold_from_val": 0.6327958917617797,
+  "bal_acc@val_thr": 0.8063953488372093,
+  "caught_by_method": {
+   "Deepfakes": 0.8604651162790697,
+   "Face2Face": 0.627906976744186,
+   "FaceSwap": 0.5813953488372093,
+   "NeuralTextures": 0.5813953488372093
+  },
+  "real_passed": 0.95,
+  "auc_by_method": {
+   "Deepfakes": 0.9616279069767443,
+   "Face2Face": 0.8953488372093024,
+   "FaceSwap": 0.8755813953488373,
+   "NeuralTextures": 0.8717054263565891
+  }
+ },
+ "unseen_methods_frozen_head": {
+  "all four methods": {
+   "Deepfakes": 0.7414666373045584,
+   "Face2Face": 0.6708304952807238,
+   "FaceSwap": 0.6217524569426875,
+   "NeuralTextures": 0.6291565734419731
+  },
+  "Deepfakes + Face2Face only": {
+   "Deepfakes": 0.7753309354278303,
+   "Face2Face": 0.7143621679478447,
+   "FaceSwap": 0.5408071421621095,
+   "NeuralTextures": 0.5989747730553721
+  }
+ }
+}
