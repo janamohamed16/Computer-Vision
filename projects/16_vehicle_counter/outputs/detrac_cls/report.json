@@ -1,0 +1,82 @@
+{
+  "n": 8765,
+  "accuracy": 0.8122076440387906,
+  "balanced_accuracy": 0.722103717705038,
+  "macro_f1": 0.576814583745363,
+  "per_class": {
+    "car": {
+      "precision": 0.9727243382827631,
+      "recall": 0.8197769314472253,
+      "f1": 0.8897254207263064,
+      "support": 7352
+    },
+    "van": {
+      "precision": 0.2913732394366197,
+      "recall": 0.6824742268041237,
+      "f1": 0.4083898827884022,
+      "support": 485
+    },
+    "bus": {
+      "precision": 0.6429889298892989,
+      "recall": 0.8658385093167702,
+      "f1": 0.7379565907887772,
+      "support": 805
+    },
+    "others": {
+      "precision": 0.1833810888252149,
+      "recall": 0.5203252032520326,
+      "f1": 0.2711864406779661,
+      "support": 123
+    }
+  },
+  "confusion_matrix": [
+    [
+      6027,
+      772,
+      337,
+      216
+    ],
+    [
+      109,
+      331,
+      21,
+      24
+    ],
+    [
+      41,
+      22,
+      697,
+      45
+    ],
+    [
+      19,
+      11,
+      29,
+      64
+    ]
+  ],
+  "class_names": [
+    "car",
+    "van",
+    "bus",
+    "others"
+  ],
+  "arch": "resnet18",
+  "img_size": 112,
+  "head_epochs": 40,
+  "fine_tune_epochs": 2,
+  "unfreeze_blocks": 1,
+  "balance": "loss",
+  "split_sizes": {
+    "train": 8219,
+    "val": 3123,
+    "test": 8765
+  },
+  "train_minutes": 3.2,
+  "head_minutes": 0.6,
+  "frozen_backbone_test": {
+    "accuracy": 0.7747860810039932,
+    "balanced_accuracy": 0.7196008208746736,
+    "macro_f1": 0.5439759644107819
+  }
+}

@@ -1,0 +1,1671 @@
+{
+ "MVI_39051": {
+  "weather": "sunny",
+  "frames": 1120,
+  "line": [
+   [
+    1282.9088348280895,
+    2265.2743311300837
+   ],
+   [
+    194.59116517191046,
+    -1417.2743311300837
+   ]
+  ],
+  "true": {
+   "car": 25,
+   "van": 2,
+   "bus": 1
+  },
+  "counted": {
+   "car": 21,
+   "others": 3,
+   "van": 4,
+   "bus": 3
+  },
+  "true_total": 28,
+  "counted_total": 31,
+  "event_precision": 0.8064516129032258,
+  "event_recall": 0.8928571428571429,
+  "class_acc_matched": 0.72,
+  "matched_pairs": [
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "van"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "bus",
+    "van"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ]
+  ],
+  "det_precision": 0.401840490797546,
+  "det_recall": 0.524
+ },
+ "MVI_39271": {
+  "weather": "sunny",
+  "frames": 1570,
+  "line": [
+   [
+    1268.6391734365043,
+    2147.2729718160385
+   ],
+   [
+    124.36082656349572,
+    -1518.2729718160385
+   ]
+  ],
+  "true": {
+   "car": 40,
+   "van": 3,
+   "bus": 2
+  },
+  "counted": {
+   "car": 27,
+   "van": 3,
+   "others": 2,
+   "bus": 2
+  },
+  "true_total": 45,
+  "counted_total": 34,
+  "event_precision": 0.9411764705882353,
+  "event_recall": 0.7111111111111111,
+  "class_acc_matched": 0.84375,
+  "matched_pairs": [
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "van"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "car",
+    "van"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "van"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ]
+  ],
+  "det_precision": 0.5316846986089645,
+  "det_recall": 0.3990719257540603
+ },
+ "MVI_40701": {
+  "weather": "cloudy",
+  "frames": 1130,
+  "line": [
+   [
+    -353.79236593387645,
+    1898.5954748576075
+   ],
+   [
+    1676.7923659338765,
+    -1360.5954748576075
+   ]
+  ],
+  "true": {
+   "car": 48,
+   "bus": 5,
+   "van": 5,
+   "others": 1
+  },
+  "counted": {
+   "car": 31,
+   "bus": 11,
+   "others": 5,
+   "van": 6
+  },
+  "true_total": 59,
+  "counted_total": 53,
+  "event_precision": 0.7735849056603774,
+  "event_recall": 0.6949152542372882,
+  "class_acc_matched": 0.5365853658536586,
+  "matched_pairs": [
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "van",
+    "van"
+   ],
+   [
+    "others",
+    "others"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "van"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "van"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "van"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ]
+  ],
+  "det_precision": 0.3164652567975831,
+  "det_recall": 0.266031746031746
+ },
+ "MVI_40854": {
+  "weather": "cloudy",
+  "frames": 1195,
+  "line": [
+   [
+    2526.70493195395,
+    541.4262406991063
+   ],
+   [
+    -1272.7049319539503,
+    -15.426240699106359
+   ]
+  ],
+  "true": {
+   "car": 62,
+   "bus": 8,
+   "van": 2
+  },
+  "counted": {
+   "car": 50,
+   "bus": 11,
+   "van": 6
+  },
+  "true_total": 72,
+  "counted_total": 67,
+  "event_precision": 0.8208955223880597,
+  "event_recall": 0.7638888888888888,
+  "class_acc_matched": 0.8,
+  "matched_pairs": [
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "van",
+    "van"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ]
+  ],
+  "det_precision": 0.5817888799355359,
+  "det_recall": 0.35619141588554515
+ },
+ "MVI_40864": {
+  "weather": "rainy",
+  "frames": 1515,
+  "line": [
+   [
+    -35.04871135039923,
+    2101.550181036073
+   ],
+   [
+    758.5487113503992,
+    -1655.550181036073
+   ]
+  ],
+  "true": {
+   "car": 45,
+   "bus": 7,
+   "van": 2,
+   "others": 1
+  },
+  "counted": {
+   "bus": 20,
+   "others": 5,
+   "car": 37,
+   "van": 4
+  },
+  "true_total": 55,
+  "counted_total": 66,
+  "event_precision": 0.6515151515151515,
+  "event_recall": 0.7818181818181819,
+  "class_acc_matched": 0.6744186046511628,
+  "matched_pairs": [
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "van"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "van"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "others"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ]
+  ],
+  "det_precision": 0.30585683297180044,
+  "det_recall": 0.09567971047274372
+ },
+ "MVI_40892": {
+  "weather": "rainy",
+  "frames": 1790,
+  "line": [
+   [
+    1493.2836940647858,
+    1916.448191228673
+   ],
+   [
+    -431.2836940647859,
+    -1406.448191228673
+   ]
+  ],
+  "true": {
+   "bus": 6,
+   "car": 57,
+   "van": 6
+  },
+  "counted": {
+   "bus": 9,
+   "others": 4,
+   "car": 25,
+   "van": 11
+  },
+  "true_total": 69,
+  "counted_total": 49,
+  "event_precision": 0.7551020408163265,
+  "event_recall": 0.5362318840579711,
+  "class_acc_matched": 0.6216216216216216,
+  "matched_pairs": [
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "others",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "van"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "van",
+    "van"
+   ],
+   [
+    "car",
+    "van"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "van"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "van"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ]
+  ],
+  "det_precision": 0.4010416666666667,
+  "det_recall": 0.1857099788965933
+ },
+ "MVI_40743": {
+  "weather": "night",
+  "frames": 1630,
+  "line": [
+   [
+    -213.5432105569746,
+    2095.1646495559407
+   ],
+   [
+    1105.5432105569746,
+    -1511.164649555941
+   ]
+  ],
+  "true": {
+   "car": 56,
+   "bus": 8,
+   "van": 3
+  },
+  "counted": {
+   "bus": 18,
+   "car": 49,
+   "others": 5,
+   "van": 1
+  },
+  "true_total": 67,
+  "counted_total": 73,
+  "event_precision": 0.7945205479452054,
+  "event_recall": 0.8656716417910447,
+  "class_acc_matched": 0.7068965517241379,
+  "matched_pairs": [
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "others",
+    "van"
+   ],
+   [
+    "others",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "van"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "van"
+   ],
+   [
+    "car",
+    "car"
+   ]
+  ],
+  "det_precision": 0.41852117731514715,
+  "det_recall": 0.42246376811594205
+ },
+ "MVI_40793": {
+  "weather": "night",
+  "frames": 1960,
+  "line": [
+   [
+    450.7957523840436,
+    2159.9979645219955
+   ],
+   [
+    445.2042476159564,
+    -1679.9979645219958
+   ]
+  ],
+  "true": {
+   "car": 68,
+   "bus": 9,
+   "van": 2
+  },
+  "counted": {
+   "car": 58,
+   "van": 4,
+   "bus": 20,
+   "others": 2
+  },
+  "true_total": 79,
+  "counted_total": 84,
+  "event_precision": 0.6904761904761905,
+  "event_recall": 0.7341772151898734,
+  "class_acc_matched": 0.6724137931034483,
+  "matched_pairs": [
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "bus",
+    "van"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "bus"
+   ],
+   [
+    "bus",
+    "van"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "van",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "bus"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "bus",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ],
+   [
+    "car",
+    "car"
+   ]
+  ],
+  "det_precision": 0.25231788079470197,
+  "det_recall": 0.20116156282998943
+ }
+}
