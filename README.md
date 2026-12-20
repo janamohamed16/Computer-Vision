@@ -21,6 +21,42 @@ Every project:
 
 Everything was trained and evaluated on a 4-core CPU, without a GPU.
 
+## The projects
+
+| # | Project | Tier | Core techniques | Stretch goal |
+|---|---------|------|-----------------|--------------|
+| 01 | [Document & ID scanner](projects/01_document_scanner) | 1 | Canny, contour quad, homography, adaptive threshold | Hough-line corners, batch to (searchable) PDF |
+| 02 | [Ring-Road lane detector](projects/02_lane_detector) | 1 | Canny, ROI, HoughLinesP, slope split, EMA smoothing | Lane-departure warning, day/night robustness report |
+| 03 | [Panorama stitcher](projects/03_panorama_stitcher) | 1 | SIFT/ORB, ratio test, RANSAC homography, multi-band blending | N images with automatic ordering |
+| 04 | [Egyptian coin counter](projects/04_coin_counter) | 1 | HoughCircles, ArUco scale calibration, size binning | Colour check (gold / silver / bimetal) |
+| 05 | [Bubble-sheet grader](projects/05_bubble_sheet_grader) | 1 | Marker homography, adaptive threshold, contours, fill ratio | Flags blank / multiple / ambiguous marks; item analysis |
+| 06 | [Court top-down view](projects/06_court_topdown_view) | 1 | Line segmentation, Hough, template matching, homography | Project players onto the tactical diagram |
+| 07 | [Smart parking counter](projects/07_parking_occupancy) | 2 | Bay ROIs, edge density, MOG2, temporal hysteresis | Occupancy log + occupancy-rate chart |
+| 08 | [Produce sizer](projects/08_produce_sizer) | 2 | Calibration, metric plane homography, Otsu + GrabCut | Ripeness grade by colour |
+| 09 | [ID & luggage-tag rectifier](projects/09_id_tag_rectifier) | 2 | Rectification + white balance, illumination flattening, CLAHE | Tesseract OCR + character accuracy |
+| 10 | [HDR fusion](projects/10_hdr_fusion) | 2 | Linearisation, weighted radiance merge, Reinhard & Durand tone mapping | Ghost removal |
+| 11 | [Build-your-own ISP](projects/11_isp_demo) | 2 | Black level, demosaic, white balance, CCM, gamma; Streamlit app | Side-by-side with the phone JPEG |
+| 12 | [AR exhibit guide](projects/12_ar_exhibit_guide) | 2 | ArUco, solvePnP (IPPE), projected info cards | Multiple markers with different content |
+| 13 | [Leaf-disease classifier](projects/13_leaf_disease_classifier) | 3 | Colour/LBP/GLCM + kNN vs frozen-backbone CNN | Gradio app for Hugging Face Spaces |
+| 14 | [Arabic OCR](projects/14_arabic_ocr) | 3 | Binarisation, connected components with dot merging, CNN (Hijja) | Full-word reader with word accuracy |
+| 15 | [Deepfake frame detector](projects/15_deepfake_detector) | 3 | Face crops, transfer CNN, video-level majority vote | Grad-CAM and occlusion maps |
+| 16 | [Junction vehicle counter](projects/16_vehicle_counter) | 3 | MOG2, morphology, tracking, line crossing, crop CNN | Speed from the calibrated ground plane |
+| 17 | [Crowd density estimator](projects/17_crowd_density) | 3 | Texture regression, LoG blobs, CSRNet density regression | Rate-of-increase alarm on video |
+| 18 | [Medical screening classifier](projects/18_medical_screening) | 3 | Transfer CNN, class weighting, P/R, ROC, threshold choice | Recall stratified by severity grade; occlusion maps |
+
+## Extras beyond the catalogue
+
+Five projects got an extra feature on top of the catalogue brief. Each one is
+tested on real data and has its own section in that project's README.
+
+| # | Extra | Result |
+|---|---|---|
+| 04 | [Spot fake and foreign coins](projects/04_coin_counter#spotting-fake-and-foreign-coins-fakespy) | Colour judged against the other coins in the photo catches 83% of real Indonesian coins and about 2/3 of nickel-plated or off-colour fakes, at about 4% false alarms. Classifier confidence catches 0–21%. Size fakes need a scale marker. |
+| 05 | [Erased-and-changed answers](projects/05_bubble_sheet_grader#erased-and-changed-answers-erasurespy) and [copying between students](projects/05_bubble_sheet_grader#copying-between-students-copyingpy) | CNN finds 99.7% of (synthetic, real-scan-based) erasures; a fill threshold finds 18%. On the real answers of 600 students to a 32-question test, the copying index catches 78% of students who copied half their answers (counting identical answers: 5%). |
+| 06 | [In / out line calls](projects/06_court_topdown_view#in--out-line-calls-from-the-court-geometry-line_callspy) | From the court geometry alone: calls 10 cm from the line are right 95% of the time on well-registered frames. At 1 cm only 60% are right: closer calls need a sharper camera. |
+| 08 | [Ripeness and days until spoiling](projects/08_produce_sizer#ripeness-and-days-until-it-spoils-avocadopy) | 9,899 daily photos of avocados followed until they spoiled: ripeness stage right 75% (within one stage 98%), days left to ±2.4 days from one photo. That is about as good as knowing the delivery date (±2.1). A light-box shortcut that leaked the photo date was found and removed first. |
+| 17 | [Zone alarm: where is it dangerously packed](projects/17_crowd_density#zone-alarm-where-is-it-dangerously-packed-zone_alarmpy) | A 4×4 zone grid finds 90% of dangerously packed zones (90% precision). An alarm on the whole photo's count finds 13%. |
+
 ## Results on real data
 
 | # | Project | Dataset (test set) | Headline result |
@@ -45,42 +81,6 @@ Everything was trained and evaluated on a 4-core CPU, without a GPU.
 | 18 | Medical screening | APTOS 2019 retina photos | sensitivity 95.0% at 97.8% specificity |
 
 Each README explains the numbers, including where the method fails.
-
-## Extras beyond the catalogue
-
-Five projects got an extra feature on top of the catalogue brief. Each one is
-tested on real data and has its own section in that project's README.
-
-| # | Extra | Result |
-|---|---|---|
-| 04 | [Spot fake and foreign coins](projects/04_coin_counter#spotting-fake-and-foreign-coins-fakespy) | Colour judged against the other coins in the photo catches 83% of real Indonesian coins and about 2/3 of nickel-plated or off-colour fakes, at about 4% false alarms. Classifier confidence catches 0–21%. Size fakes need a scale marker. |
-| 05 | [Erased-and-changed answers](projects/05_bubble_sheet_grader#erased-and-changed-answers-erasurespy) and [copying between students](projects/05_bubble_sheet_grader#copying-between-students-copyingpy) | CNN finds 99.7% of (synthetic, real-scan-based) erasures; a fill threshold finds 18%. On the real answers of 600 students to a 32-question test, the copying index catches 78% of students who copied half their answers (counting identical answers: 5%). |
-| 06 | [In / out line calls](projects/06_court_topdown_view#in--out-line-calls-from-the-court-geometry-line_callspy) | From the court geometry alone: calls 10 cm from the line are right 95% of the time on well-registered frames. At 1 cm only 60% are right: closer calls need a sharper camera. |
-| 08 | [Ripeness and days until spoiling](projects/08_produce_sizer#ripeness-and-days-until-it-spoils-avocadopy) | 9,899 daily photos of avocados followed until they spoiled: ripeness stage right 75% (within one stage 98%), days left to ±2.4 days from one photo. That is about as good as knowing the delivery date (±2.1). A light-box shortcut that leaked the photo date was found and removed first. |
-| 17 | [Zone alarm: where is it dangerously packed](projects/17_crowd_density#zone-alarm-where-is-it-dangerously-packed-zone_alarmpy) | A 4×4 zone grid finds 90% of dangerously packed zones (90% precision). An alarm on the whole photo's count finds 13%. |
-
-## The projects
-
-| # | Project | Tier | Core techniques | Stretch goal |
-|---|---------|------|-----------------|--------------|
-| 01 | [Document & ID scanner](projects/01_document_scanner) | 1 | Canny, contour quad, homography, adaptive threshold | Hough-line corners, batch to (searchable) PDF |
-| 02 | [Ring-Road lane detector](projects/02_lane_detector) | 1 | Canny, ROI, HoughLinesP, slope split, EMA smoothing | Lane-departure warning, day/night robustness report |
-| 03 | [Panorama stitcher](projects/03_panorama_stitcher) | 1 | SIFT/ORB, ratio test, RANSAC homography, multi-band blending | N images with automatic ordering |
-| 04 | [Egyptian coin counter](projects/04_coin_counter) | 1 | HoughCircles, ArUco scale calibration, size binning | Colour check (gold / silver / bimetal) |
-| 05 | [Bubble-sheet grader](projects/05_bubble_sheet_grader) | 1 | Marker homography, adaptive threshold, contours, fill ratio | Flags blank / multiple / ambiguous marks; item analysis |
-| 06 | [Court top-down view](projects/06_court_topdown_view) | 1 | Line segmentation, Hough, template matching, homography | Project players onto the tactical diagram |
-| 07 | [Smart parking counter](projects/07_parking_occupancy) | 2 | Bay ROIs, edge density, MOG2, temporal hysteresis | Occupancy log + occupancy-rate chart |
-| 08 | [Produce sizer](projects/08_produce_sizer) | 2 | Calibration, metric plane homography, Otsu + GrabCut | Ripeness grade by colour |
-| 09 | [ID & luggage-tag rectifier](projects/09_id_tag_rectifier) | 2 | Rectification + white balance, illumination flattening, CLAHE | Tesseract OCR + character accuracy |
-| 10 | [HDR fusion](projects/10_hdr_fusion) | 2 | Linearisation, weighted radiance merge, Reinhard & Durand tone mapping | Ghost removal |
-| 11 | [Build-your-own ISP](projects/11_isp_demo) | 2 | Black level, demosaic, white balance, CCM, gamma; Streamlit app | Side-by-side with the phone JPEG |
-| 12 | [AR exhibit guide](projects/12_ar_exhibit_guide) | 2 | ArUco, solvePnP (IPPE), projected info cards | Multiple markers with different content |
-| 13 | [Leaf-disease classifier](projects/13_leaf_disease_classifier) | 3 | Colour/LBP/GLCM + kNN vs frozen-backbone CNN | Gradio app for Hugging Face Spaces |
-| 14 | [Arabic OCR](projects/14_arabic_ocr) | 3 | Binarisation, connected components with dot merging, CNN (Hijja) | Full-word reader with word accuracy |
-| 15 | [Deepfake frame detector](projects/15_deepfake_detector) | 3 | Face crops, transfer CNN, video-level majority vote | Grad-CAM and occlusion maps |
-| 16 | [Junction vehicle counter](projects/16_vehicle_counter) | 3 | MOG2, morphology, tracking, line crossing, crop CNN | Speed from the calibrated ground plane |
-| 17 | [Crowd density estimator](projects/17_crowd_density) | 3 | Texture regression, LoG blobs, CSRNet density regression | Rate-of-increase alarm on video |
-| 18 | [Medical screening classifier](projects/18_medical_screening) | 3 | Transfer CNN, class weighting, P/R, ROC, threshold choice | Recall stratified by severity grade; occlusion maps |
 
 ## Quick start
 
